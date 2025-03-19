@@ -18,8 +18,9 @@ const Logo = ({ className }: LogoProps) => {
       className={cn("text-primary", className)}
     >
       <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z" />
-      <path d="M12 2v10l6.5 6.5" />
-      <path d="M12 2v10l-6.5 6.5" />
+      <path d="M12 7v6l3 3" />
+      <path d="M8 10h8" />
+      <path d="M10 14l4-4" />
     </svg>
   );
 };

@@ -15,6 +15,7 @@ import Vulnerabilities from "./pages/Vulnerabilities";
 import Awareness from "./pages/Awareness";
 import Settings from "./pages/Settings";
 import NotFound from "./pages/NotFound";
+import Chat from "./pages/Chat";
 
 const queryClient = new QueryClient();
 
@@ -33,6 +34,7 @@ const App = () => (
             <Route path="/vulnerabilities" element={<Vulnerabilities />} />
             <Route path="/awareness" element={<Awareness />} />
             <Route path="/settings" element={<Settings />} />
+            <Route path="/chat" element={<Chat />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </AnimatePresence>

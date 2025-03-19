@@ -11,7 +11,8 @@ import {
   Menu, 
   X, 
   LogOut,
-  Home
+  Home,
+  MessageCircle
 } from "lucide-react";
 import { motion } from "framer-motion";
 import Logo from "../ui/Logo";
@@ -36,6 +37,7 @@ const Sidebar = ({ open, toggleSidebar }: SidebarProps) => {
     { name: "Incident Response", path: "/incidents", icon: <AlertTriangle size={20} /> },
     { name: "Vulnerability", path: "/vulnerabilities", icon: <Layers size={20} /> },
     { name: "Awareness", path: "/awareness", icon: <BookOpen size={20} /> },
+    { name: "Chat Assistant", path: "/chat", icon: <MessageCircle size={20} /> },
     { name: "Settings", path: "/settings", icon: <Settings size={20} /> },
   ];
 
