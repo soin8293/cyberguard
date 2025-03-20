@@ -6,7 +6,7 @@ import IncidentDetailPanel from "@/components/incidents/IncidentDetailPanel";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { motion } from "framer-motion";
 
-const incidentData: Incident[] = [
+const initialIncidentData: Incident[] = [
   {
     id: "1",
     title: "Unauthorized Access Attempt",
@@ -46,12 +46,30 @@ const incidentData: Incident[] = [
 ];
 
 const Incidents = () => {
+  const [incidentData, setIncidentData] = useState<Incident[]>(initialIncidentData);
   const [selectedIncident, setSelectedIncident] = useState<Incident | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   
   const handleSelectIncident = (incident: Incident) => {
-    setSelectedIncident(incident);
+    // Find the most up-to-date version of the incident
+    const updatedIncident = incidentData.find(i => i.id === incident.id) || incident;
+    setSelectedIncident(updatedIncident);
     setIsDialogOpen(true);
+  };
+  
+  const handleUpdateIncident = (incidentId: string, status: Incident['status']) => {
+    setIncidentData(prevIncidents => 
+      prevIncidents.map(incident => 
+        incident.id === incidentId 
+          ? { ...incident, status } 
+          : incident
+      )
+    );
+    
+    // Update the selected incident if it's currently displayed
+    if (selectedIncident && selectedIncident.id === incidentId) {
+      setSelectedIncident(prev => prev ? { ...prev, status } : null);
+    }
   };
   
   return (
@@ -91,6 +109,7 @@ const Incidents = () => {
         incident={selectedIncident}
         open={isDialogOpen}
         onClose={() => setIsDialogOpen(false)}
+        onUpdateIncident={handleUpdateIncident}
       />
     </DashboardLayout>
   );

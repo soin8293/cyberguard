@@ -1,18 +1,22 @@
 
+import { useState } from "react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from "../ui/dialog";
 import { Badge } from "../ui/badge";
 import { Button } from "../ui/button";
 import { Incident } from "./IncidentTimeline";
 import { cn } from "@/lib/utils";
-import { AlertTriangle, Shield, Clock, Zap, ArrowRight, Waypoints } from "lucide-react";
+import { AlertTriangle, Shield, Clock, Zap, CheckCircle, Loader2 } from "lucide-react";
 
 interface IncidentDetailPanelProps {
   incident: Incident | null;
   open: boolean;
   onClose: () => void;
+  onUpdateIncident?: (incidentId: string, status: Incident['status']) => void;
 }
 
-const IncidentDetailPanel = ({ incident, open, onClose }: IncidentDetailPanelProps) => {
+const IncidentDetailPanel = ({ incident, open, onClose, onUpdateIncident }: IncidentDetailPanelProps) => {
+  const [isLoading, setIsLoading] = useState(false);
+  
   if (!incident) return null;
 
   const getSeverityIcon = (severity: string) => {
@@ -56,6 +60,48 @@ const IncidentDetailPanel = ({ incident, open, onClose }: IncidentDetailPanelPro
         return "bg-danger text-white border-danger";
       default:
         return "bg-muted text-muted-foreground";
+    }
+  };
+
+  const handleMitigation = () => {
+    setIsLoading(true);
+    
+    // Simulate processing time
+    setTimeout(() => {
+      // Move to next state based on current status
+      let nextStatus: Incident['status'] = "resolved";
+      
+      if (incident.status === "detected") {
+        nextStatus = "investigating";
+      } else if (incident.status === "investigating") {
+        nextStatus = "mitigating";
+      } else if (incident.status === "mitigating") {
+        nextStatus = "resolved";
+      }
+      
+      // Update incident status
+      if (onUpdateIncident) {
+        onUpdateIncident(incident.id, nextStatus);
+      }
+      
+      setIsLoading(false);
+    }, 1500);
+  };
+
+  const getActionButtonText = () => {
+    if (isLoading) return "Processing...";
+    
+    switch(incident.status) {
+      case "detected": 
+        return "Begin Investigation";
+      case "investigating": 
+        return "Start Mitigation";
+      case "mitigating": 
+        return "Resolve Incident";
+      case "resolved": 
+        return "Incident Resolved";
+      default: 
+        return "Process Incident";
     }
   };
 
@@ -118,11 +164,25 @@ const IncidentDetailPanel = ({ incident, open, onClose }: IncidentDetailPanelPro
         </div>
 
         <DialogFooter className="flex-col sm:flex-row gap-2">
-          <Button variant="outline" onClick={onClose}>Close</Button>
-          <Button disabled={incident.status === "resolved"}>
-            {incident.status === "detected" ? "Begin Investigation" : 
-              incident.status === "investigating" ? "Start Mitigation" : 
-              incident.status === "mitigating" ? "Resolve Incident" : "Incident Resolved"}
+          <Button variant="outline" onClick={onClose} disabled={isLoading}>Close</Button>
+          <Button 
+            onClick={handleMitigation} 
+            disabled={incident.status === "resolved" || isLoading}
+            className={isLoading ? "opacity-80" : ""}
+          >
+            {isLoading ? (
+              <>
+                <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                {getActionButtonText()}
+              </>
+            ) : (
+              <>
+                {incident.status === "resolved" ? (
+                  <CheckCircle className="mr-2 h-4 w-4" />
+                ) : null}
+                {getActionButtonText()}
+              </>
+            )}
           </Button>
         </DialogFooter>
       </DialogContent>
