@@ -15,7 +15,7 @@ const Chat = () => {
         >
           <h1 className="text-2xl font-bold">Security Assistant</h1>
           <p className="text-muted-foreground">
-            Ask questions about cybersecurity, and receive explanations in simple terms.
+            Ask questions about cybersecurity, and our AI will explain concepts in simple terms.
           </p>
         </motion.div>
         
