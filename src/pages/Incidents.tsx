@@ -3,9 +3,8 @@ import { useState, useEffect } from "react";
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import IncidentTimeline, { Incident } from "@/components/incidents/IncidentTimeline";
 import IncidentDetailPanel from "@/components/incidents/IncidentDetailPanel";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { motion } from "framer-motion";
-import { useTestMode } from "@/contexts/TestModeContext";
+import { useTestMode, SimulatedIncident } from "@/contexts/TestModeContext";
 import { useToast } from "@/hooks/use-toast";
 
 const initialIncidentData: Incident[] = [
@@ -71,13 +70,42 @@ const Incidents = () => {
   const [incidentData, setIncidentData] = useState<Incident[]>(initialIncidentData);
   const [selectedIncident, setSelectedIncident] = useState<Incident | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
-  const { testMode, setTestMode } = useTestMode();
+  const { testMode, simulatedIncidents, simulateAttack } = useTestMode();
   const { toast } = useToast();
+  
+  // Combine real incidents with simulated ones
+  const allIncidents = [...simulatedIncidents, ...incidentData];
+  
+  useEffect(() => {
+    // Listen for simulation events
+    const handleSimulateAttack = () => {
+      simulateAttack();
+    };
+    
+    document.addEventListener('simulate-attack', handleSimulateAttack);
+    return () => document.removeEventListener('simulate-attack', handleSimulateAttack);
+  }, [simulateAttack]);
+  
+  // Set up automatic attack simulation in test mode
+  useEffect(() => {
+    if (testMode) {
+      // Initial simulation when test mode is turned on
+      setTimeout(() => {
+        document.dispatchEvent(new CustomEvent('simulate-attack'));
+      }, 3000);
+      
+      const interval = setInterval(() => {
+        document.dispatchEvent(new CustomEvent('simulate-attack'));
+      }, 20000); // Simulate a new attack every 20 seconds
+      
+      return () => clearInterval(interval);
+    }
+  }, [testMode]);
   
   useEffect(() => {
     // Automated response for incidents in test mode
     if (testMode) {
-      const detectedIncidents = incidentData.filter(incident => incident.status === "detected");
+      const detectedIncidents = [...simulatedIncidents, ...incidentData].filter(incident => incident.status === "detected");
       
       if (detectedIncidents.length > 0) {
         // Process one incident at a time
@@ -119,16 +147,17 @@ const Incidents = () => {
         }
       }
     }
-  }, [testMode, incidentData]);
+  }, [testMode, incidentData, simulatedIncidents, toast]);
   
-  const handleSelectIncident = (incident: Incident) => {
+  const handleSelectIncident = (incident: Incident | SimulatedIncident) => {
     // Find the most up-to-date version of the incident
-    const updatedIncident = incidentData.find(i => i.id === incident.id) || incident;
-    setSelectedIncident(updatedIncident);
+    const updatedIncident = allIncidents.find(i => i.id === incident.id) || incident;
+    setSelectedIncident(updatedIncident as Incident);
     setIsDialogOpen(true);
   };
   
   const handleUpdateIncident = (incidentId: string, status: Incident['status']) => {
+    // Update local incident data
     setIncidentData(prevIncidents => 
       prevIncidents.map(incident => 
         incident.id === incidentId 
@@ -142,34 +171,6 @@ const Incidents = () => {
       setSelectedIncident(prev => prev ? { ...prev, status } : null);
     }
   };
-  
-  // Simulate a new attack when test mode is activated
-  useEffect(() => {
-    if (testMode) {
-      // Set a timer to simulate a new attack in test mode
-      const timer = setTimeout(() => {
-        const newIncident: Incident = {
-          id: Date.now().toString(),
-          title: "Unauthorized Access Attempt",
-          description: "Multiple login attempts with invalid credentials from IP 185.143.223.78 targeting admin accounts.",
-          timestamp: "Just now",
-          status: "detected",
-          severity: "high",
-          response: "Automated response pending..."
-        };
-        
-        setIncidentData(prev => [newIncident, ...prev]);
-        
-        toast({
-          title: "New Security Incident Detected",
-          description: "Unauthorized access attempt detected. Automated response initiated.",
-          duration: 5000,
-        });
-      }, 10000); // Simulate new attack after 10 seconds in test mode
-      
-      return () => clearTimeout(timer);
-    }
-  }, [testMode]);
   
   return (
     <DashboardLayout>
@@ -199,7 +200,7 @@ const Incidents = () => {
           transition={{ duration: 0.3, delay: 0.2 }}
         >
           <div className="grid grid-cols-1 gap-6">
-            <IncidentTimeline incidents={incidentData} onSelectIncident={handleSelectIncident} />
+            <IncidentTimeline incidents={allIncidents} onSelectIncident={handleSelectIncident} />
           </div>
         </motion.div>
       </div>

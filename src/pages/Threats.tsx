@@ -1,9 +1,10 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import ThreatCard, { Threat } from "@/components/threats/ThreatCard";
 import ThreatDetailCard from "@/components/threats/ThreatDetailCard";
 import { motion } from "framer-motion";
+import { useTestMode, SimulatedThreat } from "@/contexts/TestModeContext";
 
 const threatData: Threat[] = [
   {
@@ -65,9 +66,36 @@ const threatData: Threat[] = [
 const Threats = () => {
   const [selectedThreat, setSelectedThreat] = useState<Threat | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
+  const { simulatedThreats, testMode } = useTestMode();
   
-  const handleThreatSelect = (threat: Threat) => {
-    setSelectedThreat(threat);
+  // Combine real threats with simulated ones
+  const allThreats = [...simulatedThreats, ...threatData];
+  
+  // Set up automatic attack simulation in test mode
+  useEffect(() => {
+    if (testMode) {
+      const interval = setInterval(() => {
+        // This will trigger a simulated attack every 20 seconds in test mode
+        // The actual simulation happens in the context
+        document.dispatchEvent(new CustomEvent('simulate-attack'));
+      }, 20000);
+      
+      return () => clearInterval(interval);
+    }
+  }, [testMode]);
+  
+  // Listen for the simulate-attack event
+  useEffect(() => {
+    const handleSimulateAttack = () => {
+      // This event is listened for in App.tsx
+    };
+    
+    document.addEventListener('simulate-attack', handleSimulateAttack);
+    return () => document.removeEventListener('simulate-attack', handleSimulateAttack);
+  }, []);
+  
+  const handleThreatSelect = (threat: Threat | SimulatedThreat) => {
+    setSelectedThreat(threat as Threat);
     setIsDialogOpen(true);
   };
   
@@ -94,7 +122,7 @@ const Threats = () => {
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {threatData.map((threat, index) => (
+          {allThreats.map((threat, index) => (
             <motion.div
               key={threat.id}
               initial={{ opacity: 0, y: 20 }}

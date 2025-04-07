@@ -24,11 +24,18 @@ interface TopBarProps {
 
 const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
   const navigate = useNavigate();
-  const { testMode, setTestMode } = useTestMode();
+  const { testMode, setTestMode, simulatedThreats, simulatedIncidents } = useTestMode();
   const { toast } = useToast();
   
   const handleTestModeToggle = (checked: boolean) => {
     setTestMode(checked);
+    
+    if (checked) {
+      // If turning on, trigger immediate simulation
+      setTimeout(() => {
+        document.dispatchEvent(new CustomEvent('simulate-attack'));
+      }, 1000);
+    }
     
     toast({
       title: checked ? "Test Mode Activated" : "Test Mode Deactivated",
@@ -38,6 +45,9 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
       duration: 3000,
     });
   };
+  
+  // Calculate notification count (real + simulated)
+  const notificationCount = 3 + (testMode ? simulatedThreats.length + simulatedIncidents.length : 0);
   
   return (
     <header className="sticky top-0 z-10 w-full bg-background/80 backdrop-blur-sm border-b border-border">
@@ -65,7 +75,7 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
         
         <div className="flex items-center space-x-3">
           <div className="flex items-center gap-2">
-            <ShieldAlert size={18} className="text-primary" />
+            <ShieldAlert size={18} className={testMode ? "text-primary animate-pulse" : "text-primary"} />
             <span className="text-sm font-medium mr-2">Test Mode</span>
             <Switch 
               checked={testMode} 
@@ -79,7 +89,7 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
               <Button variant="ghost" size="icon" className="relative">
                 <Bell size={20} />
                 <Badge className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full p-0 text-xs">
-                  3
+                  {notificationCount}
                 </Badge>
               </Button>
             </DropdownMenuTrigger>
@@ -87,6 +97,22 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
               <DropdownMenuLabel>Notifications</DropdownMenuLabel>
               <DropdownMenuSeparator />
               <div className="max-h-[300px] overflow-y-auto">
+                {testMode && simulatedThreats.length > 0 && (
+                  <NotificationItem 
+                    title={simulatedThreats[0].name} 
+                    desc={simulatedThreats[0].description} 
+                    time="Just now" 
+                    type="threat"
+                  />
+                )}
+                {testMode && simulatedIncidents.length > 0 && (
+                  <NotificationItem 
+                    title={`Incident: ${simulatedIncidents[0].title}`} 
+                    desc={simulatedIncidents[0].description} 
+                    time="Just now" 
+                    type="threat"
+                  />
+                )}
                 <NotificationItem 
                   title="New threat detected" 
                   desc="Suspicious login attempt from unknown device" 
