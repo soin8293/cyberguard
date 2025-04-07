@@ -1,3 +1,4 @@
+
 import { createContext, useContext, useState, ReactNode } from "react";
 import { useToast } from "@/hooks/use-toast";
 
@@ -29,6 +30,7 @@ interface TestModeContextType {
   simulatedThreats: SimulatedThreat[];
   simulatedIncidents: SimulatedIncident[];
   convertThreatToIncident: (threat: SimulatedThreat) => void;
+  updateSimulatedIncident: (incidentId: string, status: SimulatedIncident['status']) => void;
 }
 
 const TestModeContext = createContext<TestModeContextType | undefined>(undefined);
@@ -164,6 +166,27 @@ export function TestModeProvider({ children }: { children: ReactNode }) {
     setSimulatedIncidents(prev => [newIncident, ...prev]);
   };
 
+  const updateSimulatedIncident = (incidentId: string, status: SimulatedIncident['status']) => {
+    // Update the status of a simulated incident
+    setSimulatedIncidents(prev => 
+      prev.map(incident => 
+        incident.id === incidentId 
+          ? { ...incident, status } 
+          : incident
+      )
+    );
+    
+    // Show a notification for status change
+    const incident = simulatedIncidents.find(i => i.id === incidentId);
+    if (incident) {
+      toast({
+        title: `Incident Status Updated`,
+        description: `${incident.title} is now ${status}`,
+        duration: 3000,
+      });
+    }
+  };
+
   return (
     <TestModeContext.Provider value={{ 
       testMode, 
@@ -171,7 +194,8 @@ export function TestModeProvider({ children }: { children: ReactNode }) {
       simulateAttack,
       simulatedThreats,
       simulatedIncidents,
-      convertThreatToIncident
+      convertThreatToIncident,
+      updateSimulatedIncident
     }}>
       {children}
     </TestModeContext.Provider>

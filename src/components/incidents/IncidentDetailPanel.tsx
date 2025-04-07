@@ -6,6 +6,7 @@ import { Button } from "../ui/button";
 import { Incident } from "./IncidentTimeline";
 import { cn } from "@/lib/utils";
 import { AlertTriangle, Shield, Clock, Zap, CheckCircle, Loader2 } from "lucide-react";
+import { Progress } from "../ui/progress"; 
 
 interface IncidentDetailPanelProps {
   incident: Incident | null;
@@ -16,6 +17,7 @@ interface IncidentDetailPanelProps {
 
 const IncidentDetailPanel = ({ incident, open, onClose, onUpdateIncident }: IncidentDetailPanelProps) => {
   const [isLoading, setIsLoading] = useState(false);
+  const [progress, setProgress] = useState(0);
   
   if (!incident) return null;
 
@@ -64,28 +66,38 @@ const IncidentDetailPanel = ({ incident, open, onClose, onUpdateIncident }: Inci
   };
 
   const handleMitigation = () => {
-    setIsLoading(true);
+    if (!onUpdateIncident) return;
     
-    // Simulate processing time
-    setTimeout(() => {
-      // Move to next state based on current status
-      let nextStatus: Incident['status'] = "resolved";
-      
-      if (incident.status === "detected") {
-        nextStatus = "investigating";
-      } else if (incident.status === "investigating") {
-        nextStatus = "mitigating";
-      } else if (incident.status === "mitigating") {
-        nextStatus = "resolved";
-      }
-      
-      // Update incident status
-      if (onUpdateIncident) {
-        onUpdateIncident(incident.id, nextStatus);
-      }
-      
-      setIsLoading(false);
-    }, 1500);
+    setIsLoading(true);
+    setProgress(0);
+    
+    // Simulate progress with intervals
+    const interval = setInterval(() => {
+      setProgress(prev => {
+        const newProgress = prev + 20;
+        if (newProgress >= 100) {
+          clearInterval(interval);
+          
+          // Determine next status based on current status
+          let nextStatus: Incident['status'] = "resolved";
+          
+          if (incident.status === "detected") {
+            nextStatus = "investigating";
+          } else if (incident.status === "investigating") {
+            nextStatus = "mitigating";
+          } else if (incident.status === "mitigating") {
+            nextStatus = "resolved";
+          }
+          
+          // Update incident status after progress completes
+          setTimeout(() => {
+            onUpdateIncident(incident.id, nextStatus);
+            setIsLoading(false);
+          }, 500);
+        }
+        return newProgress;
+      });
+    }, 300);
   };
 
   const getActionButtonText = () => {
@@ -161,6 +173,16 @@ const IncidentDetailPanel = ({ incident, open, onClose, onUpdateIncident }: Inci
               <Badge variant="outline">User Database</Badge>
             </div>
           </div>
+          
+          {isLoading && (
+            <div className="space-y-2">
+              <div className="flex justify-between text-sm">
+                <span>Processing mitigation steps</span>
+                <span>{progress}%</span>
+              </div>
+              <Progress value={progress} className="h-2" />
+            </div>
+          )}
         </div>
 
         <DialogFooter className="flex-col sm:flex-row gap-2">

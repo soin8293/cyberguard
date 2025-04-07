@@ -49,20 +49,28 @@ const initialIncidentData: Incident[] = [
 
 const Incidents = () => {
   const [incidentData, setIncidentData] = useState<Incident[]>(initialIncidentData);
-  const { testMode, simulatedIncidents, simulateAttack } = useTestMode();
+  const { testMode, simulatedIncidents, simulateAttack, updateSimulatedIncident } = useTestMode();
   
   // Combine real incidents with simulated ones
   const allIncidents = [...simulatedIncidents, ...incidentData];
   
   const handleUpdateIncident = (incidentId: string, status: Incident['status']) => {
-    // Update local incident data
-    setIncidentData(prevIncidents => 
-      prevIncidents.map(incident => 
-        incident.id === incidentId 
-          ? { ...incident, status } 
-          : incident
-      )
-    );
+    // Check if this is a simulated incident
+    const isSimulated = simulatedIncidents.some(incident => incident.id === incidentId);
+    
+    if (isSimulated) {
+      // Update simulated incident status through context
+      updateSimulatedIncident(incidentId, status);
+    } else {
+      // Update local incident data
+      setIncidentData(prevIncidents => 
+        prevIncidents.map(incident => 
+          incident.id === incidentId 
+            ? { ...incident, status } 
+            : incident
+        )
+      );
+    }
   };
   
   return (
