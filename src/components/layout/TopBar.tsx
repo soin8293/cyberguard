@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { Bell, Search, Menu, User } from "lucide-react";
+import { Bell, Search, Menu, User, ShieldAlert } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { 
   DropdownMenu,
@@ -13,6 +13,9 @@ import {
 import { Avatar, AvatarFallback, AvatarImage } from "../ui/avatar";
 import { Button } from "../ui/button";
 import { Badge } from "../ui/badge";
+import { Switch } from "../ui/switch";
+import { useTestMode } from "@/contexts/TestModeContext";
+import { useToast } from "@/hooks/use-toast";
 
 interface TopBarProps {
   toggleSidebar: () => void;
@@ -21,6 +24,20 @@ interface TopBarProps {
 
 const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
   const navigate = useNavigate();
+  const { testMode, setTestMode } = useTestMode();
+  const { toast } = useToast();
+  
+  const handleTestModeToggle = (checked: boolean) => {
+    setTestMode(checked);
+    
+    toast({
+      title: checked ? "Test Mode Activated" : "Test Mode Deactivated",
+      description: checked 
+        ? "Simulated attacks and automated responses are now enabled." 
+        : "Returning to normal operation mode.",
+      duration: 3000,
+    });
+  };
   
   return (
     <header className="sticky top-0 z-10 w-full bg-background/80 backdrop-blur-sm border-b border-border">
@@ -47,6 +64,16 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
         </div>
         
         <div className="flex items-center space-x-3">
+          <div className="flex items-center gap-2">
+            <ShieldAlert size={18} className="text-primary" />
+            <span className="text-sm font-medium mr-2">Test Mode</span>
+            <Switch 
+              checked={testMode} 
+              onCheckedChange={handleTestModeToggle} 
+              className="data-[state=checked]:bg-primary"
+            />
+          </div>
+
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" size="icon" className="relative">

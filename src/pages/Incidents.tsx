@@ -1,10 +1,12 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import IncidentTimeline, { Incident } from "@/components/incidents/IncidentTimeline";
 import IncidentDetailPanel from "@/components/incidents/IncidentDetailPanel";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { motion } from "framer-motion";
+import { useTestMode } from "@/contexts/TestModeContext";
+import { useToast } from "@/hooks/use-toast";
 
 const initialIncidentData: Incident[] = [
   {
@@ -45,10 +47,79 @@ const initialIncidentData: Incident[] = [
   }
 ];
 
+// Automated response playbooks based on incident type
+const automatedResponses = {
+  "Unauthorized Access Attempt": {
+    action: "Blocking unauthorized IP and enforcing additional authentication",
+    description: "Blocked IP 203.0.113.42 and required MFA for all admin accounts"
+  },
+  "Potential Data Exfiltration": {
+    action: "Isolating compromised account",
+    description: "User john.doe@company.com account suspended and data transfer blocked"
+  },
+  "Malware Infection": {
+    action: "Quarantining infected system",
+    description: "Workstation DEV-WS-104 isolated from network and malware removal initiated"
+  },
+  "DDoS Attack": {
+    action: "Activating DDoS protection",
+    description: "Traffic scrubbing activated and additional resources allocated to maintain service availability"
+  }
+};
+
 const Incidents = () => {
   const [incidentData, setIncidentData] = useState<Incident[]>(initialIncidentData);
   const [selectedIncident, setSelectedIncident] = useState<Incident | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
+  const { testMode, setTestMode } = useTestMode();
+  const { toast } = useToast();
+  
+  useEffect(() => {
+    // Automated response for incidents in test mode
+    if (testMode) {
+      const detectedIncidents = incidentData.filter(incident => incident.status === "detected");
+      
+      if (detectedIncidents.length > 0) {
+        // Process one incident at a time
+        const currentIncident = detectedIncidents[0];
+        
+        // Get response for the specific incident type
+        const response = automatedResponses[currentIncident.title as keyof typeof automatedResponses];
+        
+        if (response) {
+          // Show automated response notification
+          toast({
+            title: "Automated Response Activated",
+            description: `${response.action} for incident: ${currentIncident.title}`,
+            duration: 5000,
+          });
+          
+          // Update incident status after a delay to simulate processing
+          setTimeout(() => {
+            handleUpdateIncident(currentIncident.id, "mitigating");
+            
+            // Show details of what was done
+            toast({
+              title: "Security Playbook Executed",
+              description: response.description,
+              duration: 5000,
+            });
+            
+            // Resolve the incident after another delay
+            setTimeout(() => {
+              handleUpdateIncident(currentIncident.id, "resolved");
+              
+              toast({
+                title: "Incident Resolved",
+                description: `${currentIncident.title} has been successfully mitigated`,
+                duration: 5000,
+              });
+            }, 8000);
+          }, 3000);
+        }
+      }
+    }
+  }, [testMode, incidentData]);
   
   const handleSelectIncident = (incident: Incident) => {
     // Find the most up-to-date version of the incident
@@ -71,6 +142,34 @@ const Incidents = () => {
       setSelectedIncident(prev => prev ? { ...prev, status } : null);
     }
   };
+  
+  // Simulate a new attack when test mode is activated
+  useEffect(() => {
+    if (testMode) {
+      // Set a timer to simulate a new attack in test mode
+      const timer = setTimeout(() => {
+        const newIncident: Incident = {
+          id: Date.now().toString(),
+          title: "Unauthorized Access Attempt",
+          description: "Multiple login attempts with invalid credentials from IP 185.143.223.78 targeting admin accounts.",
+          timestamp: "Just now",
+          status: "detected",
+          severity: "high",
+          response: "Automated response pending..."
+        };
+        
+        setIncidentData(prev => [newIncident, ...prev]);
+        
+        toast({
+          title: "New Security Incident Detected",
+          description: "Unauthorized access attempt detected. Automated response initiated.",
+          duration: 5000,
+        });
+      }, 10000); // Simulate new attack after 10 seconds in test mode
+      
+      return () => clearTimeout(timer);
+    }
+  }, [testMode]);
   
   return (
     <DashboardLayout>
