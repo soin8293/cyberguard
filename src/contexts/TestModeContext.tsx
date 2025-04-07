@@ -1,4 +1,3 @@
-
 import { createContext, useContext, useState, ReactNode } from "react";
 import { useToast } from "@/hooks/use-toast";
 
@@ -29,6 +28,7 @@ interface TestModeContextType {
   simulateAttack: () => void;
   simulatedThreats: SimulatedThreat[];
   simulatedIncidents: SimulatedIncident[];
+  convertThreatToIncident: (threat: SimulatedThreat) => void;
 }
 
 const TestModeContext = createContext<TestModeContextType | undefined>(undefined);
@@ -83,6 +83,15 @@ const incidentTemplates = [
   }
 ];
 
+// Map threat types to response actions
+const threatResponseMap: Record<string, string> = {
+  "Authentication": "Blocked suspicious IP address and enforced additional authentication for affected accounts",
+  "Social Engineering": "Isolated affected emails and deployed additional phishing protection measures",
+  "Endpoint Threat": "Quarantined affected system and deployed emergency security patches",
+  "Data Exfiltration": "Blocked suspicious data transfers and isolated affected user accounts",
+  "Network Threat": "Activated DDoS protection and implemented additional traffic filtering rules"
+};
+
 export function TestModeProvider({ children }: { children: ReactNode }) {
   const [testMode, setTestMode] = useState(false);
   const [simulatedThreats, setSimulatedThreats] = useState<SimulatedThreat[]>([]);
@@ -133,13 +142,36 @@ export function TestModeProvider({ children }: { children: ReactNode }) {
     });
   };
 
+  const convertThreatToIncident = (threat: SimulatedThreat) => {
+    // Remove the threat from the list
+    setSimulatedThreats(prev => prev.filter(t => t.id !== threat.id));
+    
+    // Create a resolved incident from the threat
+    const responseAction = threatResponseMap[threat.type] || 
+      "Applied security measures to mitigate the threat";
+    
+    const newIncident: SimulatedIncident = {
+      id: `resolved-${threat.id}`,
+      title: threat.name,
+      description: threat.description,
+      timestamp: new Date().toLocaleTimeString(),
+      status: "resolved", // Already resolved
+      severity: threat.severity,
+      response: responseAction
+    };
+    
+    // Add to the incidents list
+    setSimulatedIncidents(prev => [newIncident, ...prev]);
+  };
+
   return (
     <TestModeContext.Provider value={{ 
       testMode, 
       setTestMode, 
       simulateAttack,
       simulatedThreats,
-      simulatedIncidents
+      simulatedIncidents,
+      convertThreatToIncident
     }}>
       {children}
     </TestModeContext.Provider>

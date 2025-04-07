@@ -66,17 +66,17 @@ const threatData: Threat[] = [
 const Threats = () => {
   const [selectedThreat, setSelectedThreat] = useState<Threat | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
+  const [localThreats, setLocalThreats] = useState<Threat[]>(threatData);
   const { simulatedThreats, testMode } = useTestMode();
   
   // Combine real threats with simulated ones
-  const allThreats = [...simulatedThreats, ...threatData];
+  const allThreats = [...simulatedThreats, ...localThreats];
   
   // Set up automatic attack simulation in test mode
   useEffect(() => {
     if (testMode) {
+      // This will trigger a simulated attack every 20 seconds in test mode
       const interval = setInterval(() => {
-        // This will trigger a simulated attack every 20 seconds in test mode
-        // The actual simulation happens in the context
         document.dispatchEvent(new CustomEvent('simulate-attack'));
       }, 20000);
       
@@ -97,6 +97,13 @@ const Threats = () => {
   const handleThreatSelect = (threat: Threat | SimulatedThreat) => {
     setSelectedThreat(threat as Threat);
     setIsDialogOpen(true);
+  };
+  
+  const handleResolveThreat = (threatId: string) => {
+    // Remove from local threats
+    setLocalThreats(prev => prev.filter(threat => threat.id !== threatId));
+    
+    // The simulated threats are handled by the TestModeContext
   };
   
   return (
@@ -122,16 +129,27 @@ const Threats = () => {
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {allThreats.map((threat, index) => (
+          {allThreats.length === 0 ? (
             <motion.div
-              key={threat.id}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3, delay: 0.1 + (index * 0.05) }}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              className="col-span-full text-center py-8"
             >
-              <ThreatCard threat={threat} onClick={handleThreatSelect} />
+              <p className="text-muted-foreground">No active threats detected</p>
             </motion.div>
-          ))}
+          ) : (
+            allThreats.map((threat, index) => (
+              <motion.div
+                key={threat.id}
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.9 }}
+                transition={{ duration: 0.3, delay: 0.1 + (index * 0.05) }}
+              >
+                <ThreatCard threat={threat} onClick={handleThreatSelect} />
+              </motion.div>
+            ))
+          )}
         </div>
       </div>
       
@@ -139,6 +157,7 @@ const Threats = () => {
         threat={selectedThreat}
         open={isDialogOpen}
         onClose={() => setIsDialogOpen(false)}
+        onResolveThreat={handleResolveThreat}
       />
     </DashboardLayout>
   );
