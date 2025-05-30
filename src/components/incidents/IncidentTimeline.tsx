@@ -9,10 +9,14 @@ import {
   Zap,
   Lock,
   ServerCrash,
-  MoveRight
+  MoveRight,
+  User,
+  Timer,
+  Flag
 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import { Badge } from "../ui/badge";
+import { Button } from "../ui/button";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
@@ -24,14 +28,26 @@ export interface Incident {
   status: "detected" | "investigating" | "mitigating" | "resolved";
   severity: "low" | "medium" | "high" | "critical";
   response: string;
+  assignee?: string;
+  priority?: "low" | "medium" | "high" | "urgent";
+  estimatedResolutionTime?: string;
+  affectedSystems?: string[];
+  responseTime?: string;
 }
 
 interface IncidentTimelineProps {
   incidents: Incident[];
   onSelectIncident: (incident: Incident) => void;
+  onAssignIncident?: (incidentId: string, assignee: string) => void;
+  onEscalateIncident?: (incidentId: string) => void;
 }
 
-const IncidentTimeline = ({ incidents, onSelectIncident }: IncidentTimelineProps) => {
+const IncidentTimeline = ({ 
+  incidents, 
+  onSelectIncident, 
+  onAssignIncident,
+  onEscalateIncident 
+}: IncidentTimelineProps) => {
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
   const getIncidentIcon = (incident: Incident) => {
@@ -79,9 +95,37 @@ const IncidentTimeline = ({ incidents, onSelectIncident }: IncidentTimelineProps
     }
   };
 
+  const getPriorityColor = (priority?: string) => {
+    switch (priority) {
+      case "low":
+        return "bg-slate-100 text-slate-700 border-slate-300";
+      case "medium":
+        return "bg-blue-100 text-blue-700 border-blue-300";
+      case "high":
+        return "bg-orange-100 text-orange-700 border-orange-300";
+      case "urgent":
+        return "bg-red-100 text-red-700 border-red-300";
+      default:
+        return "bg-muted text-muted-foreground";
+    }
+  };
+
   const handleSelectIncident = (incident: Incident) => {
     setSelectedId(incident.id);
     onSelectIncident(incident);
+  };
+
+  const handleAssignIncident = (incidentId: string, e: React.MouseEvent) => {
+    e.stopPropagation();
+    // For demo purposes, assign to a random analyst
+    const analysts = ["John Doe", "Jane Smith", "Mike Johnson", "Sarah Wilson"];
+    const randomAnalyst = analysts[Math.floor(Math.random() * analysts.length)];
+    onAssignIncident?.(incidentId, randomAnalyst);
+  };
+
+  const handleEscalateIncident = (incidentId: string, e: React.MouseEvent) => {
+    e.stopPropagation();
+    onEscalateIncident?.(incidentId);
   };
 
   return (
@@ -126,19 +170,47 @@ const IncidentTimeline = ({ incidents, onSelectIncident }: IncidentTimelineProps
                   <p className="text-xs text-muted-foreground">{incident.timestamp}</p>
                 </div>
 
-                <div className="flex items-center mt-2 sm:mt-0 space-x-2">
+                <div className="flex items-center mt-2 sm:mt-0 space-x-2 flex-wrap gap-1">
                   <Badge variant="outline" className={getStatusColor(incident.status)}>
                     {incident.status.charAt(0).toUpperCase() + incident.status.slice(1)}
                   </Badge>
                   <Badge variant="outline" className={getSeverityColor(incident.severity)}>
                     {incident.severity.charAt(0).toUpperCase() + incident.severity.slice(1)}
                   </Badge>
+                  {incident.priority && (
+                    <Badge variant="outline" className={getPriorityColor(incident.priority)}>
+                      <Flag className="h-3 w-3 mr-1" />
+                      {incident.priority.charAt(0).toUpperCase() + incident.priority.slice(1)}
+                    </Badge>
+                  )}
                 </div>
+              </div>
+
+              {/* Assignee and timing info */}
+              <div className="flex items-center space-x-4 mb-2 text-xs text-muted-foreground">
+                {incident.assignee && (
+                  <div className="flex items-center">
+                    <User className="h-3 w-3 mr-1" />
+                    {incident.assignee}
+                  </div>
+                )}
+                {incident.responseTime && (
+                  <div className="flex items-center">
+                    <Timer className="h-3 w-3 mr-1" />
+                    Response: {incident.responseTime}
+                  </div>
+                )}
+                {incident.estimatedResolutionTime && incident.status !== "resolved" && (
+                  <div className="flex items-center">
+                    <Clock className="h-3 w-3 mr-1" />
+                    ETA: {incident.estimatedResolutionTime}
+                  </div>
+                )}
               </div>
 
               <p className="text-sm text-muted-foreground mb-4">{incident.description}</p>
 
-              <div className="bg-muted/30 p-3 rounded-lg border border-border">
+              <div className="bg-muted/30 p-3 rounded-lg border border-border mb-4">
                 <div className="flex items-center mb-2">
                   <Zap className="h-4 w-4 text-primary mr-2" />
                   <p className="text-sm font-medium">Automated Response</p>
@@ -146,7 +218,33 @@ const IncidentTimeline = ({ incidents, onSelectIncident }: IncidentTimelineProps
                 <p className="text-sm text-muted-foreground">{incident.response}</p>
               </div>
 
-              <div className="mt-4 flex justify-end">
+              {/* Action buttons */}
+              <div className="flex items-center justify-between">
+                <div className="flex space-x-2">
+                  {!incident.assignee && (
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      onClick={(e) => handleAssignIncident(incident.id, e)}
+                      className="text-xs"
+                    >
+                      <User className="h-3 w-3 mr-1" />
+                      Assign
+                    </Button>
+                  )}
+                  {incident.status !== "resolved" && incident.severity !== "critical" && (
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      onClick={(e) => handleEscalateIncident(incident.id, e)}
+                      className="text-xs text-orange-600 border-orange-200 hover:bg-orange-50"
+                    >
+                      <AlertTriangle className="h-3 w-3 mr-1" />
+                      Escalate
+                    </Button>
+                  )}
+                </div>
+
                 <motion.button
                   whileHover={{ x: 5 }}
                   className="text-sm text-primary flex items-center"

@@ -9,9 +9,18 @@ import { SimulatedIncident } from "@/contexts/TestModeContext";
 interface IncidentContentProps {
   allIncidents: (Incident | SimulatedIncident)[];
   handleUpdateIncident: (incidentId: string, status: Incident['status']) => void;
+  handleAssignIncident?: (incidentId: string, assignee: string) => void;
+  handleEscalateIncident?: (incidentId: string) => void;
+  handleAddComment?: (incidentId: string, comment: string) => void;
 }
 
-const IncidentContent = ({ allIncidents, handleUpdateIncident }: IncidentContentProps) => {
+const IncidentContent = ({ 
+  allIncidents, 
+  handleUpdateIncident,
+  handleAssignIncident,
+  handleEscalateIncident,
+  handleAddComment 
+}: IncidentContentProps) => {
   const [selectedIncident, setSelectedIncident] = useState<Incident | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
 
@@ -32,7 +41,9 @@ const IncidentContent = ({ allIncidents, handleUpdateIncident }: IncidentContent
         <div className="grid grid-cols-1 gap-6">
           <IncidentTimeline 
             incidents={allIncidents as Incident[]} 
-            onSelectIncident={handleSelectIncident} 
+            onSelectIncident={handleSelectIncident}
+            onAssignIncident={handleAssignIncident}
+            onEscalateIncident={handleEscalateIncident}
           />
         </div>
       </motion.div>
@@ -42,6 +53,8 @@ const IncidentContent = ({ allIncidents, handleUpdateIncident }: IncidentContent
         open={isDialogOpen}
         onClose={() => setIsDialogOpen(false)}
         onUpdateIncident={handleUpdateIncident}
+        onAssignIncident={handleAssignIncident}
+        onAddComment={handleAddComment}
       />
     </>
   );

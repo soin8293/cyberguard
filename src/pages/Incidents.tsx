@@ -48,7 +48,13 @@ const initialIncidentData: Incident[] = [
 ];
 
 const Incidents = () => {
-  const [incidentData, setIncidentData] = useState<Incident[]>(initialIncidentData);
+  const [incidentData, setIncidentData] = useState<Incident[]>(initialIncidentData.map(incident => ({
+    ...incident,
+    priority: incident.severity === "critical" ? "urgent" : incident.severity as "low" | "medium" | "high",
+    responseTime: "< 5 min",
+    estimatedResolutionTime: incident.status !== "resolved" ? "2-4 hours" : undefined,
+    affectedSystems: ["Network Gateway", "Authentication Server", "User Database"]
+  })));
   const { testMode, simulatedIncidents, simulateAttack, updateSimulatedIncident } = useTestMode();
   
   // Combine real incidents with simulated ones
@@ -72,6 +78,52 @@ const Incidents = () => {
       );
     }
   };
+
+  const handleAssignIncident = (incidentId: string, assignee: string) => {
+    // Check if this is a simulated incident
+    const isSimulated = simulatedIncidents.some(incident => incident.id === incidentId);
+    
+    if (isSimulated) {
+      // For simulated incidents, we'd need to update the context
+      // For now, just log it
+      console.log(`Assigned incident ${incidentId} to ${assignee}`);
+    } else {
+      // Update local incident data
+      setIncidentData(prevIncidents => 
+        prevIncidents.map(incident => 
+          incident.id === incidentId 
+            ? { ...incident, assignee } 
+            : incident
+        )
+      );
+    }
+  };
+
+  const handleEscalateIncident = (incidentId: string) => {
+    // Escalate priority and severity
+    const isSimulated = simulatedIncidents.some(incident => incident.id === incidentId);
+    
+    if (!isSimulated) {
+      setIncidentData(prevIncidents => 
+        prevIncidents.map(incident => 
+          incident.id === incidentId 
+            ? { 
+                ...incident, 
+                priority: "urgent" as const,
+                severity: incident.severity === "low" ? "medium" : 
+                         incident.severity === "medium" ? "high" : "critical"
+              } 
+            : incident
+        )
+      );
+    }
+    console.log(`Escalated incident ${incidentId}`);
+  };
+
+  const handleAddComment = (incidentId: string, comment: string) => {
+    // For demo purposes, just log the comment
+    console.log(`Added comment to incident ${incidentId}: ${comment}`);
+  };
   
   return (
     <DashboardLayout>
@@ -80,7 +132,10 @@ const Incidents = () => {
         
         <IncidentContent 
           allIncidents={allIncidents} 
-          handleUpdateIncident={handleUpdateIncident} 
+          handleUpdateIncident={handleUpdateIncident}
+          handleAssignIncident={handleAssignIncident}
+          handleEscalateIncident={handleEscalateIncident}
+          handleAddComment={handleAddComment}
         />
         
         {/* Simulation handlers - no UI components */}
