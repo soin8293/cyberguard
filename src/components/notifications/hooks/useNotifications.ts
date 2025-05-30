@@ -40,6 +40,26 @@ export const useNotifications = () => {
 
   const [filterType, setFilterType] = useState<FilterType>("all");
   
+  // Listen for vulnerability notifications
+  useEffect(() => {
+    const handleVulnerabilityNotification = (event: CustomEvent) => {
+      const notification = event.detail as Notification;
+      setNotifications(prev => [notification, ...prev]);
+      
+      // Show toast for high/critical vulnerabilities
+      if (notification.priority === "high") {
+        toast({
+          title: notification.title,
+          description: notification.description,
+          duration: 5000,
+        });
+      }
+    };
+
+    document.addEventListener('new-vulnerability-notification', handleVulnerabilityNotification as EventListener);
+    return () => document.removeEventListener('new-vulnerability-notification', handleVulnerabilityNotification as EventListener);
+  }, [toast]);
+  
   // Listen for new threats and incidents and create notifications
   useEffect(() => {
     const threatNotifications: Notification[] = simulatedThreats.map(threat => ({

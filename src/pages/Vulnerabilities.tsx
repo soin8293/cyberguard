@@ -1,8 +1,11 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import VulnerabilityTable from "@/components/vulnerabilities/VulnerabilityTable";
 import VulnerabilityDetail from "@/components/vulnerabilities/VulnerabilityDetail";
+import { useVulnerabilityNotifications } from "@/components/vulnerabilities/hooks/useVulnerabilityNotifications";
+import { useTestMode } from "@/contexts/TestModeContext";
+import { useToast } from "@/hooks/use-toast";
 import { motion } from "framer-motion";
 
 export interface Vulnerability {
@@ -95,11 +98,97 @@ const vulnerabilityData: Vulnerability[] = [
 const Vulnerabilities = () => {
   const [selectedVulnerability, setSelectedVulnerability] = useState<Vulnerability | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
+  const [localVulnerabilities, setLocalVulnerabilities] = useState<Vulnerability[]>(vulnerabilityData);
+  const { addVulnerabilityNotification } = useVulnerabilityNotifications();
+  const { testMode, simulateAttack } = useTestMode();
+  const { toast } = useToast();
   
   const handleSelectVulnerability = (vulnerability: Vulnerability) => {
     setSelectedVulnerability(vulnerability);
     setIsDialogOpen(true);
   };
+
+  const handlePatchVulnerability = (vulnerabilityId: string) => {
+    const vulnerability = localVulnerabilities.find(v => v.id === vulnerabilityId);
+    if (vulnerability) {
+      // Remove vulnerability from list
+      setLocalVulnerabilities(prev => prev.filter(v => v.id !== vulnerabilityId));
+      
+      // Create success notification
+      const successNotification = {
+        id: `patch-${vulnerabilityId}`,
+        title: "Vulnerability patched successfully",
+        description: `${vulnerability.name} has been resolved`,
+        time: "Just now",
+        type: "success" as const,
+        isRead: false,
+        priority: "medium" as const
+      };
+      
+      document.dispatchEvent(new CustomEvent('new-vulnerability-notification', { 
+        detail: successNotification 
+      }));
+      
+      toast({
+        title: "Patch Applied",
+        description: `${vulnerability.name} has been successfully patched and resolved.`,
+        duration: 5000,
+      });
+      
+      setIsDialogOpen(false);
+    }
+  };
+  
+  // Listen for new threats and automatically scan for related vulnerabilities
+  useEffect(() => {
+    const handleNewThreat = () => {
+      if (testMode) {
+        // Simulate discovering a new vulnerability when threats are detected
+        const newVulnerabilityTemplates = [
+          {
+            name: "Unpatched System Component",
+            risk: "high" as const,
+            system: "Web Server",
+            description: "Security analysis revealed an unpatched component vulnerable to exploitation.",
+            impact: "Could allow attackers to gain unauthorized access to the system.",
+            recommendation: "Apply security patches immediately and implement regular vulnerability scanning."
+          },
+          {
+            name: "Weak Authentication Configuration", 
+            risk: "medium" as const,
+            system: "Authentication Server",
+            description: "Current authentication settings do not meet security best practices.",
+            impact: "May facilitate unauthorized access attempts.",
+            recommendation: "Strengthen authentication policies and enable multi-factor authentication."
+          }
+        ];
+        
+        const template = newVulnerabilityTemplates[Math.floor(Math.random() * newVulnerabilityTemplates.length)];
+        const newVulnerability: Vulnerability = {
+          id: `auto-${Date.now()}`,
+          name: template.name,
+          risk: template.risk,
+          system: template.system,
+          detected: "Just now",
+          description: template.description,
+          impact: template.impact,
+          recommendation: template.recommendation
+        };
+        
+        setLocalVulnerabilities(prev => [newVulnerability, ...prev]);
+        addVulnerabilityNotification(newVulnerability);
+        
+        toast({
+          title: "New Vulnerability Discovered",
+          description: `Security scan revealed: ${newVulnerability.name}`,
+          duration: 5000,
+        });
+      }
+    };
+    
+    document.addEventListener('simulate-attack', handleNewThreat);
+    return () => document.removeEventListener('simulate-attack', handleNewThreat);
+  }, [testMode, addVulnerabilityNotification, toast]);
   
   return (
     <DashboardLayout>
@@ -129,7 +218,7 @@ const Vulnerabilities = () => {
           transition={{ duration: 0.3, delay: 0.2 }}
         >
           <VulnerabilityTable 
-            vulnerabilities={vulnerabilityData}
+            vulnerabilities={localVulnerabilities}
             onSelect={handleSelectVulnerability}
           />
         </motion.div>
@@ -139,6 +228,7 @@ const Vulnerabilities = () => {
         vulnerability={selectedVulnerability}
         open={isDialogOpen}
         onClose={() => setIsDialogOpen(false)}
+        onPatch={handlePatchVulnerability}
       />
     </DashboardLayout>
   );
