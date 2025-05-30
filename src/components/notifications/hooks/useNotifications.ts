@@ -1,0 +1,139 @@
+
+import { useState, useEffect } from "react";
+import { useTestMode } from "@/contexts/TestModeContext";
+import { useToast } from "@/hooks/use-toast";
+import { Notification, FilterType } from "../types";
+
+export const useNotifications = () => {
+  const { simulatedThreats, simulatedIncidents } = useTestMode();
+  const { toast } = useToast();
+  
+  const [notifications, setNotifications] = useState<Notification[]>([
+    {
+      id: "1",
+      title: "New threat detected",
+      description: "Suspicious login attempt from unknown device",
+      time: "Just now",
+      type: "threat",
+      isRead: false,
+      priority: "high"
+    },
+    {
+      id: "2",
+      title: "System update",
+      description: "Security patches available for deployment",
+      time: "2 hours ago",
+      type: "system",
+      isRead: false,
+      priority: "medium"
+    },
+    {
+      id: "3",
+      title: "Incident resolved",
+      description: "DDoS attempt blocked and mitigated",
+      time: "Yesterday",
+      type: "success",
+      isRead: true,
+      priority: "low"
+    }
+  ]);
+
+  const [filterType, setFilterType] = useState<FilterType>("all");
+  
+  // Listen for new threats and incidents and create notifications
+  useEffect(() => {
+    const threatNotifications: Notification[] = simulatedThreats.map(threat => ({
+      id: `threat-${threat.id}`,
+      title: `New ${threat.severity} threat detected`,
+      description: threat.name,
+      time: "Just now",
+      type: "threat" as const,
+      isRead: false,
+      priority: threat.severity === "critical" ? "high" : threat.severity as "high" | "medium" | "low"
+    }));
+
+    const incidentNotifications: Notification[] = simulatedIncidents.map(incident => ({
+      id: `incident-${incident.id}`,
+      title: `Security incident: ${incident.status}`,
+      description: incident.title,
+      time: "Just now",
+      type: "threat" as const,
+      isRead: false,
+      priority: incident.severity === "critical" ? "high" : incident.severity as "high" | "medium" | "low"
+    }));
+
+    // Add new notifications for threats and incidents that don't already exist
+    const existingThreatIds = new Set(notifications.filter(n => n.id.startsWith('threat-')).map(n => n.id));
+    const existingIncidentIds = new Set(notifications.filter(n => n.id.startsWith('incident-')).map(n => n.id));
+    
+    const newThreatNotifications = threatNotifications.filter(n => !existingThreatIds.has(n.id));
+    const newIncidentNotifications = incidentNotifications.filter(n => !existingIncidentIds.has(n.id));
+    
+    if (newThreatNotifications.length > 0 || newIncidentNotifications.length > 0) {
+      setNotifications(prev => [
+        ...newThreatNotifications,
+        ...newIncidentNotifications,
+        ...prev
+      ]);
+    }
+  }, [simulatedThreats, simulatedIncidents]);
+
+  const markAsRead = (notificationId: string) => {
+    setNotifications(prev => 
+      prev.map(notif => 
+        notif.id === notificationId ? { ...notif, isRead: true } : notif
+      )
+    );
+  };
+
+  const markAllAsRead = () => {
+    setNotifications(prev => prev.map(notif => ({ ...notif, isRead: true })));
+    toast({
+      title: "All notifications marked as read",
+      duration: 2000,
+    });
+  };
+
+  const deleteNotification = (notificationId: string) => {
+    setNotifications(prev => prev.filter(notif => notif.id !== notificationId));
+    toast({
+      title: "Notification deleted",
+      duration: 2000,
+    });
+  };
+
+  const clearAllNotifications = () => {
+    setNotifications([]);
+    toast({
+      title: "All notifications cleared",
+      duration: 2000,
+    });
+  };
+
+  const filteredNotifications = notifications.filter(notif => {
+    switch (filterType) {
+      case "unread":
+        return !notif.isRead;
+      case "threat":
+      case "system":
+      case "success":
+        return notif.type === filterType;
+      default:
+        return true;
+    }
+  });
+
+  const unreadCount = notifications.filter(notif => !notif.isRead).length;
+
+  return {
+    notifications,
+    filteredNotifications,
+    unreadCount,
+    filterType,
+    setFilterType,
+    markAsRead,
+    markAllAsRead,
+    deleteNotification,
+    clearAllNotifications
+  };
+};
