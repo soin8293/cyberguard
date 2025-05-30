@@ -1,3 +1,4 @@
+
 import { useState, useEffect } from "react";
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import ThreatCard, { Threat } from "@/components/threats/ThreatCard";
@@ -67,7 +68,7 @@ const Threats = () => {
   const [selectedThreat, setSelectedThreat] = useState<Threat | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
   const [localThreats, setLocalThreats] = useState<Threat[]>(threatData);
-  const { simulatedThreats, testMode, simulateIncident } = useTestMode();
+  const { simulatedThreats, testMode, simulateAttack, convertThreatToIncident } = useTestMode();
   const { toast } = useToast();
   
   // Combine real threats with simulated ones
@@ -91,12 +92,12 @@ const Threats = () => {
       threat => threat.severity === "critical" && threat.status === "active"
     );
     
-    // For each new critical threat, potentially create an incident
+    // For each new critical threat, create an incident
     criticalThreats.forEach(threat => {
       if (threat.severity === "critical") {
-        // Simulate creating an incident for critical threats
+        // Convert threat to incident for critical threats
         setTimeout(() => {
-          simulateIncident();
+          convertThreatToIncident(threat);
           toast({
             title: "Incident Created",
             description: `Critical threat "${threat.name}" has triggered an incident response.`,
@@ -105,7 +106,7 @@ const Threats = () => {
         }, 2000);
       }
     });
-  }, [simulatedThreats, localThreats, simulateIncident, toast]);
+  }, [simulatedThreats, localThreats, convertThreatToIncident, toast]);
   
   // Listen for the simulate-attack event
   useEffect(() => {
