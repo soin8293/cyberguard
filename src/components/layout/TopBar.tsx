@@ -1,5 +1,5 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Bell, Search, Menu, User, ShieldAlert, Check, X, Filter, MoreHorizontal } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { 
@@ -72,6 +72,44 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
 
   const [filterType, setFilterType] = useState<"all" | "unread" | "threat" | "system" | "success">("all");
   
+  // Listen for new threats and incidents and create notifications
+  useEffect(() => {
+    const threatNotifications: Notification[] = simulatedThreats.map(threat => ({
+      id: `threat-${threat.id}`,
+      title: `New ${threat.severity} threat detected`,
+      description: threat.name,
+      time: "Just now",
+      type: "threat" as const,
+      isRead: false,
+      priority: threat.severity === "critical" ? "high" : threat.severity as "high" | "medium" | "low"
+    }));
+
+    const incidentNotifications: Notification[] = simulatedIncidents.map(incident => ({
+      id: `incident-${incident.id}`,
+      title: `Security incident: ${incident.status}`,
+      description: incident.title,
+      time: "Just now",
+      type: "threat" as const,
+      isRead: false,
+      priority: incident.severity === "critical" ? "high" : incident.severity as "high" | "medium" | "low"
+    }));
+
+    // Add new notifications for threats and incidents that don't already exist
+    const existingThreatIds = new Set(notifications.filter(n => n.id.startsWith('threat-')).map(n => n.id));
+    const existingIncidentIds = new Set(notifications.filter(n => n.id.startsWith('incident-')).map(n => n.id));
+    
+    const newThreatNotifications = threatNotifications.filter(n => !existingThreatIds.has(n.id));
+    const newIncidentNotifications = incidentNotifications.filter(n => !existingIncidentIds.has(n.id));
+    
+    if (newThreatNotifications.length > 0 || newIncidentNotifications.length > 0) {
+      setNotifications(prev => [
+        ...newThreatNotifications,
+        ...newIncidentNotifications,
+        ...prev
+      ]);
+    }
+  }, [simulatedThreats, simulatedIncidents]);
+  
   const handleTestModeToggle = (checked: boolean) => {
     setTestMode(checked);
     
@@ -122,31 +160,7 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
     });
   };
 
-  // Add simulated threats/incidents to notifications
-  const simulatedNotifications: Notification[] = [
-    ...simulatedThreats.map(threat => ({
-      id: `threat-${threat.id}`,
-      title: threat.name,
-      description: threat.description,
-      time: "Just now",
-      type: "threat" as const,
-      isRead: false,
-      priority: threat.severity as "high" | "medium" | "low"
-    })),
-    ...simulatedIncidents.map(incident => ({
-      id: `incident-${incident.id}`,
-      title: `Incident: ${incident.title}`,
-      description: incident.description,
-      time: "Just now",
-      type: "threat" as const,
-      isRead: false,
-      priority: "high" as const
-    }))
-  ];
-
-  const allNotifications = testMode ? [...simulatedNotifications, ...notifications] : notifications;
-  
-  const filteredNotifications = allNotifications.filter(notif => {
+  const filteredNotifications = notifications.filter(notif => {
     switch (filterType) {
       case "unread":
         return !notif.isRead;
@@ -159,7 +173,7 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
     }
   });
 
-  const unreadCount = allNotifications.filter(notif => !notif.isRead).length;
+  const unreadCount = notifications.filter(notif => !notif.isRead).length;
   
   return (
     <header className="sticky top-0 z-10 w-full bg-background/80 backdrop-blur-sm border-b border-border">
