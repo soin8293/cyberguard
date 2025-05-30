@@ -220,7 +220,7 @@ export default {
 				'pulse-slow': 'pulse-slow 3s infinite'
 			},
 			fontFamily: {
-				sans: ['Inter', 'system-ui', 'sans-serif'],
+				sans: ['Poppins', 'system-ui', 'sans-serif'],
 				mono: ['ui-monospace', 'SFMono-Regular', 'Consolas', 'monospace']
 			},
 			boxShadow: {
