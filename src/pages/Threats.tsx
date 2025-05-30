@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from "react";
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import ThreatCard, { Threat } from "@/components/threats/ThreatCard";
@@ -6,6 +5,7 @@ import ThreatDetailCard from "@/components/threats/ThreatDetailCard";
 import { motion } from "framer-motion";
 import { useTestMode, SimulatedThreat } from "@/contexts/TestModeContext";
 import { useToast } from "@/hooks/use-toast";
+import { useThreatStatistics } from "@/hooks/useThreatStatistics";
 
 const threatData: Threat[] = [
   {
@@ -70,9 +70,7 @@ const Threats = () => {
   const [localThreats, setLocalThreats] = useState<Threat[]>(threatData);
   const { simulatedThreats, testMode, simulateAttack, convertThreatToIncident } = useTestMode();
   const { toast } = useToast();
-  
-  // Combine real threats with simulated ones
-  const allThreats = [...simulatedThreats, ...localThreats];
+  const { allThreats } = useThreatStatistics();
   
   // Set up automatic attack simulation in test mode
   useEffect(() => {
@@ -88,7 +86,7 @@ const Threats = () => {
   
   // Listen for new critical threats and automatically create incidents
   useEffect(() => {
-    const criticalThreats = [...simulatedThreats, ...localThreats].filter(
+    const criticalThreats = allThreats.filter(
       threat => threat.severity === "critical" && threat.status === "active"
     );
     
@@ -106,7 +104,7 @@ const Threats = () => {
         }, 2000);
       }
     });
-  }, [simulatedThreats, localThreats, convertThreatToIncident, toast]);
+  }, [allThreats, convertThreatToIncident, toast]);
   
   // Listen for the simulate-attack event
   useEffect(() => {

@@ -7,8 +7,14 @@ import ThreatDistributionChart from "@/components/charts/ThreatDistributionChart
 import SecurityTip from "@/components/dashboard/SecurityTip";
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import { motion } from "framer-motion";
+import { useThreatStatistics } from "@/hooks/useThreatStatistics";
 
 const Dashboard = () => {
+  const { threatCounts, incidentCounts } = useThreatStatistics();
+  
+  // Calculate vulnerability count (placeholder - could be connected to real vulnerability data)
+  const vulnerabilityCount = threatCounts.critical + threatCounts.high;
+  
   return (
     <DashboardLayout>
       <div className="space-y-8">
@@ -40,11 +46,11 @@ const Dashboard = () => {
             >
               <StatCard
                 title="Threat Alerts"
-                value="5"
-                description="New alerts in the last 24 hours"
+                value={threatCounts.total.toString()}
+                description="Active threats requiring attention"
                 icon={<Shield className="h-5 w-5" />}
-                trend="up"
-                trendValue="20%"
+                trend={threatCounts.total > 3 ? "up" : threatCounts.total > 0 ? "neutral" : "down"}
+                trendValue={threatCounts.total > 3 ? "High" : threatCounts.total > 0 ? "Moderate" : "Low"}
                 className="border-l-4 border-l-info"
               />
             </motion.div>
@@ -56,11 +62,11 @@ const Dashboard = () => {
             >
               <StatCard
                 title="Active Incidents"
-                value="2"
-                description="Incidents requiring attention"
+                value={incidentCounts.total.toString()}
+                description="Incidents requiring response"
                 icon={<AlertTriangle className="h-5 w-5" />}
-                trend="down"
-                trendValue="10%"
+                trend={incidentCounts.total > 1 ? "up" : incidentCounts.total > 0 ? "neutral" : "down"}
+                trendValue={incidentCounts.total > 1 ? "Multiple" : incidentCounts.total > 0 ? "Single" : "None"}
                 className="border-l-4 border-l-danger"
               />
             </motion.div>
@@ -72,11 +78,11 @@ const Dashboard = () => {
             >
               <StatCard
                 title="Vulnerabilities"
-                value="3"
+                value={vulnerabilityCount.toString()}
                 description="Critical and high vulnerabilities"
                 icon={<Layers className="h-5 w-5" />}
-                trend="neutral"
-                trendValue="No change"
+                trend={vulnerabilityCount > 2 ? "up" : vulnerabilityCount > 0 ? "neutral" : "down"}
+                trendValue={vulnerabilityCount > 2 ? "High Risk" : vulnerabilityCount > 0 ? "Moderate" : "Low Risk"}
                 className="border-l-4 border-l-warning"
               />
             </motion.div>

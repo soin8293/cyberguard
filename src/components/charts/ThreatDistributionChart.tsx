@@ -9,17 +9,11 @@ import {
   Legend
 } from "recharts";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../ui/card";
-
-const data = [
-  { name: "Malware", value: 35, color: "#0A84FF" },
-  { name: "Phishing", value: 25, color: "#FF9500" },
-  { name: "DDoS", value: 15, color: "#FF3B30" },
-  { name: "Unauthorized Access", value: 20, color: "#5856D6" },
-  { name: "Other", value: 5, color: "#64748B" }
-];
+import { useThreatStatistics } from "@/hooks/useThreatStatistics";
 
 const ThreatDistributionChart = () => {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const { threatDistribution, threatCounts } = useThreatStatistics();
   
   const onPieEnter = (_: any, index: number) => {
     setActiveIndex(index);
@@ -33,14 +27,16 @@ const ThreatDistributionChart = () => {
     <Card className="glass-card overflow-hidden">
       <CardHeader className="pb-2">
         <CardTitle className="text-xl">Threat Distribution</CardTitle>
-        <CardDescription>Types of security threats detected</CardDescription>
+        <CardDescription>
+          Active security threats by type ({threatCounts.total} total)
+        </CardDescription>
       </CardHeader>
       <CardContent className="pb-2">
         <div className="h-[300px]">
           <ResponsiveContainer width="100%" height="100%">
             <PieChart>
               <Pie
-                data={data}
+                data={threatDistribution}
                 cx="50%"
                 cy="50%"
                 innerRadius={70}
@@ -51,7 +47,7 @@ const ThreatDistributionChart = () => {
                 onMouseLeave={onPieLeave}
                 blendStroke
               >
-                {data.map((entry, index) => (
+                {threatDistribution.map((entry, index) => (
                   <Cell 
                     key={`cell-${index}`} 
                     fill={entry.color} 
@@ -75,7 +71,10 @@ const ThreatDistributionChart = () => {
                         <p className="font-medium">{data.name}</p>
                       </div>
                       <p className="mt-1">
-                        <span className="text-lg font-bold">{data.value}%</span>
+                        <span className="text-lg font-bold">{data.value}</span>
+                        <span className="text-sm text-muted-foreground ml-1">
+                          threat{data.value !== 1 ? 's' : ''}
+                        </span>
                       </p>
                     </div>
                   );
