@@ -1,69 +1,83 @@
-# Welcome to your Lovable project
 
-## Project info
+# AmirahCo CyberSec Platform
 
-**URL**: https://lovable.dev/projects/d4865daf-8422-4f20-9603-2809a9db1452
+An AI-driven cybersecurity solution designed to help small businesses detect threats, automate responses, and simplify security through real-time analysis and AI-driven insights.
 
-## How can I edit this code?
+## Project Overview
 
-There are several ways of editing your application.
+The AmirahCo CyberSec Platform is currently under development as a comprehensive cybersecurity solution that bridges the gap between complex security operations and non-technical users. The platform combines advanced threat detection, automated incident response, and user-friendly AI assistance to make cybersecurity accessible to small businesses.
 
-**Use Lovable**
+## Key Features (In Development)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/d4865daf-8422-4f20-9603-2809a9db1452) and start prompting.
+### 🔍 Threat Detection
+- **Real-time Network Monitoring**: Integration with Zeek (open-source IDS) for network traffic analysis
+- **AI-Powered Anomaly Detection**: Machine learning models using PyTorch and TensorFlow to identify behavioral anomalies and zero-day threats
+- **Centralized Logging**: SIEM implementation using the ELK stack for comprehensive monitoring and forensic analysis
 
-Changes made via Lovable will be committed automatically to this repo.
+### 🚨 Automated Incident Response
+- **Security Playbooks**: Predefined automated responses for common threats
+- **Real-time Mitigation**: Automatic blocking of malicious IPs and isolation of compromised endpoints
+- **Web Application Firewall**: ModSecurity integration to prevent SQL injection and brute force attacks
 
-**Use your preferred IDE**
+### 🤖 AI-Powered Security Assistant
+- **Plain Language Explanations**: Hugging Face Transformers to interpret security logs and provide non-technical explanations
+- **Interactive Chat Interface**: User-friendly assistant that makes cybersecurity concepts accessible
+- **Actionable Recommendations**: Clear guidance on threat response for non-technical users
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 🔐 Security & Access Control
+- **OAuth2 Authentication**: Secure API interactions with role-based permissions
+- **Scalable Architecture**: FastAPI backend for real-time security event handling
+- **Infrastructure as Code**: Docker containerization and Terraform deployment
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Technology Stack
 
-Follow these steps:
+- **Frontend**: React, TypeScript, Tailwind CSS
+- **Backend**: FastAPI (planned)
+- **AI/ML**: PyTorch, TensorFlow, Hugging Face Transformers
+- **Security Tools**: Zeek IDS, ModSecurity WAF, ELK Stack
+- **Infrastructure**: Docker, Terraform
+- **Authentication**: OAuth2
+
+## Mission
+
+To bridge the gap between complex security alerts and non-technical users who need to take action. As information technology plays an increasingly larger role in business and cybersecurity threats become more prevalent, this platform aims to democratize cybersecurity protection for small businesses.
+
+## Development Status
+
+This project is actively under development. The current implementation includes:
+- Interactive dashboard with threat detection and incident response interfaces
+- AI-powered chat assistant for security education
+- Simulated threat detection and incident management workflows
+- Responsive design optimized for business users
+
+## Getting Started
+
+### Prerequisites
+- Node.js & npm ([install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating))
+
+### Installation
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
+# Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
+# Navigate to the project directory
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
+# Install dependencies
 npm i
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start the development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Contributing
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+This is a personal project focused on cybersecurity automation, AI-driven threat detection, and secure backend architecture. 
 
-**Use GitHub Codespaces**
+## Tags
+#Cybersecurity #InfoSec #DataSecurity #ITSecurity #ArtificialIntelligence #MachineLearning #AI #EthicalAI
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
-
-This project is built with .
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/d4865daf-8422-4f20-9603-2809a9db1452) and click on Share -> Publish.
-
-## I want to use a custom domain - is that possible?
-
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.lovable.dev/tips-tricks/custom-domain/)
+*Built with passion for making cybersecurity accessible to everyone.*
