@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { Bell, Search, Menu, User, ShieldAlert } from "lucide-react";
+import { Bell, Search, Menu, User, ShieldAlert, Check, X, Filter, MoreHorizontal } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { 
   DropdownMenu,
@@ -8,7 +8,10 @@ import {
   DropdownMenuItem,
   DropdownMenuLabel,
   DropdownMenuSeparator,
-  DropdownMenuTrigger
+  DropdownMenuTrigger,
+  DropdownMenuSub,
+  DropdownMenuSubContent,
+  DropdownMenuSubTrigger
 } from "../ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "../ui/avatar";
 import { Button } from "../ui/button";
@@ -22,16 +25,57 @@ interface TopBarProps {
   sidebarOpen: boolean;
 }
 
+interface Notification {
+  id: string;
+  title: string;
+  description: string;
+  time: string;
+  type: "threat" | "system" | "success";
+  isRead: boolean;
+  priority: "high" | "medium" | "low";
+}
+
 const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
   const navigate = useNavigate();
   const { testMode, setTestMode, simulatedThreats, simulatedIncidents } = useTestMode();
   const { toast } = useToast();
   
+  const [notifications, setNotifications] = useState<Notification[]>([
+    {
+      id: "1",
+      title: "New threat detected",
+      description: "Suspicious login attempt from unknown device",
+      time: "Just now",
+      type: "threat",
+      isRead: false,
+      priority: "high"
+    },
+    {
+      id: "2",
+      title: "System update",
+      description: "Security patches available for deployment",
+      time: "2 hours ago",
+      type: "system",
+      isRead: false,
+      priority: "medium"
+    },
+    {
+      id: "3",
+      title: "Incident resolved",
+      description: "DDoS attempt blocked and mitigated",
+      time: "Yesterday",
+      type: "success",
+      isRead: true,
+      priority: "low"
+    }
+  ]);
+
+  const [filterType, setFilterType] = useState<"all" | "unread" | "threat" | "system" | "success">("all");
+  
   const handleTestModeToggle = (checked: boolean) => {
     setTestMode(checked);
     
     if (checked) {
-      // If turning on, trigger immediate simulation
       setTimeout(() => {
         document.dispatchEvent(new CustomEvent('simulate-attack'));
       }, 1000);
@@ -45,9 +89,77 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
       duration: 3000,
     });
   };
+
+  const markAsRead = (notificationId: string) => {
+    setNotifications(prev => 
+      prev.map(notif => 
+        notif.id === notificationId ? { ...notif, isRead: true } : notif
+      )
+    );
+  };
+
+  const markAllAsRead = () => {
+    setNotifications(prev => prev.map(notif => ({ ...notif, isRead: true })));
+    toast({
+      title: "All notifications marked as read",
+      duration: 2000,
+    });
+  };
+
+  const deleteNotification = (notificationId: string) => {
+    setNotifications(prev => prev.filter(notif => notif.id !== notificationId));
+    toast({
+      title: "Notification deleted",
+      duration: 2000,
+    });
+  };
+
+  const clearAllNotifications = () => {
+    setNotifications([]);
+    toast({
+      title: "All notifications cleared",
+      duration: 2000,
+    });
+  };
+
+  // Add simulated threats/incidents to notifications
+  const simulatedNotifications: Notification[] = [
+    ...simulatedThreats.map(threat => ({
+      id: `threat-${threat.id}`,
+      title: threat.name,
+      description: threat.description,
+      time: "Just now",
+      type: "threat" as const,
+      isRead: false,
+      priority: threat.severity as "high" | "medium" | "low"
+    })),
+    ...simulatedIncidents.map(incident => ({
+      id: `incident-${incident.id}`,
+      title: `Incident: ${incident.title}`,
+      description: incident.description,
+      time: "Just now",
+      type: "threat" as const,
+      isRead: false,
+      priority: "high" as const
+    }))
+  ];
+
+  const allNotifications = testMode ? [...simulatedNotifications, ...notifications] : notifications;
   
-  // Calculate notification count (real + simulated)
-  const notificationCount = 3 + (testMode ? simulatedThreats.length + simulatedIncidents.length : 0);
+  const filteredNotifications = allNotifications.filter(notif => {
+    switch (filterType) {
+      case "unread":
+        return !notif.isRead;
+      case "threat":
+      case "system":
+      case "success":
+        return notif.type === filterType;
+      default:
+        return true;
+    }
+  });
+
+  const unreadCount = allNotifications.filter(notif => !notif.isRead).length;
   
   return (
     <header className="sticky top-0 z-10 w-full bg-background/80 backdrop-blur-sm border-b border-border">
@@ -88,50 +200,83 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" size="icon" className="relative">
                 <Bell size={20} />
-                <Badge className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full p-0 text-xs">
-                  {notificationCount}
-                </Badge>
+                {unreadCount > 0 && (
+                  <Badge className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full p-0 text-xs animate-pulse">
+                    {unreadCount}
+                  </Badge>
+                )}
               </Button>
             </DropdownMenuTrigger>
-            <DropdownMenuContent align="end" className="w-[300px]">
-              <DropdownMenuLabel>Notifications</DropdownMenuLabel>
-              <DropdownMenuSeparator />
-              <div className="max-h-[300px] overflow-y-auto">
-                {testMode && simulatedThreats.length > 0 && (
-                  <NotificationItem 
-                    title={simulatedThreats[0].name} 
-                    desc={simulatedThreats[0].description} 
-                    time="Just now" 
-                    type="threat"
-                  />
-                )}
-                {testMode && simulatedIncidents.length > 0 && (
-                  <NotificationItem 
-                    title={`Incident: ${simulatedIncidents[0].title}`} 
-                    desc={simulatedIncidents[0].description} 
-                    time="Just now" 
-                    type="threat"
-                  />
-                )}
-                <NotificationItem 
-                  title="New threat detected" 
-                  desc="Suspicious login attempt from unknown device" 
-                  time="Just now" 
-                  type="threat"
-                />
-                <NotificationItem 
-                  title="System update" 
-                  desc="Security patches available for deployment" 
-                  time="2 hours ago" 
-                  type="system"
-                />
-                <NotificationItem 
-                  title="Incident resolved" 
-                  desc="DDoS attempt blocked and mitigated" 
-                  time="Yesterday" 
-                  type="success"
-                />
+            <DropdownMenuContent align="end" className="w-[380px]">
+              <div className="flex items-center justify-between p-2">
+                <DropdownMenuLabel className="p-0">Notifications</DropdownMenuLabel>
+                <div className="flex items-center gap-2">
+                  <DropdownMenu>
+                    <DropdownMenuTrigger asChild>
+                      <Button variant="ghost" size="sm" className="h-6 px-2">
+                        <Filter size={14} />
+                        <span className="ml-1 text-xs capitalize">{filterType}</span>
+                      </Button>
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent align="end">
+                      <DropdownMenuItem onClick={() => setFilterType("all")}>
+                        All
+                      </DropdownMenuItem>
+                      <DropdownMenuItem onClick={() => setFilterType("unread")}>
+                        Unread
+                      </DropdownMenuItem>
+                      <DropdownMenuSeparator />
+                      <DropdownMenuItem onClick={() => setFilterType("threat")}>
+                        Threats
+                      </DropdownMenuItem>
+                      <DropdownMenuItem onClick={() => setFilterType("system")}>
+                        System
+                      </DropdownMenuItem>
+                      <DropdownMenuItem onClick={() => setFilterType("success")}>
+                        Success
+                      </DropdownMenuItem>
+                    </DropdownMenuContent>
+                  </DropdownMenu>
+                  
+                  <DropdownMenu>
+                    <DropdownMenuTrigger asChild>
+                      <Button variant="ghost" size="sm" className="h-6 px-2">
+                        <MoreHorizontal size={14} />
+                      </Button>
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent align="end">
+                      <DropdownMenuItem onClick={markAllAsRead}>
+                        <Check size={14} className="mr-2" />
+                        Mark all as read
+                      </DropdownMenuItem>
+                      <DropdownMenuItem onClick={clearAllNotifications} className="text-destructive">
+                        <X size={14} className="mr-2" />
+                        Clear all
+                      </DropdownMenuItem>
+                    </DropdownMenuContent>
+                  </DropdownMenu>
+                </div>
               </div>
+              
+              <DropdownMenuSeparator />
+              
+              <div className="max-h-[400px] overflow-y-auto">
+                {filteredNotifications.length === 0 ? (
+                  <div className="p-4 text-center text-sm text-muted-foreground">
+                    {filterType === "all" ? "No notifications" : `No ${filterType} notifications`}
+                  </div>
+                ) : (
+                  filteredNotifications.map((notification) => (
+                    <NotificationItem 
+                      key={notification.id}
+                      notification={notification}
+                      onMarkAsRead={markAsRead}
+                      onDelete={deleteNotification}
+                    />
+                  ))
+                )}
+              </div>
+              
               <DropdownMenuSeparator />
               <DropdownMenuItem className="cursor-pointer justify-center text-center text-sm text-muted-foreground">
                 View all notifications
@@ -169,15 +314,14 @@ const TopBar = ({ toggleSidebar, sidebarOpen }: TopBarProps) => {
 };
 
 interface NotificationItemProps {
-  title: string;
-  desc: string;
-  time: string;
-  type: "threat" | "system" | "success";
+  notification: Notification;
+  onMarkAsRead: (id: string) => void;
+  onDelete: (id: string) => void;
 }
 
-const NotificationItem = ({ title, desc, time, type }: NotificationItemProps) => {
+const NotificationItem = ({ notification, onMarkAsRead, onDelete }: NotificationItemProps) => {
   const getTypeStyles = () => {
-    switch (type) {
+    switch (notification.type) {
       case "threat":
         return "bg-danger-subtle text-danger border-danger-muted";
       case "system":
@@ -188,15 +332,78 @@ const NotificationItem = ({ title, desc, time, type }: NotificationItemProps) =>
         return "bg-muted text-muted-foreground";
     }
   };
+
+  const getPriorityColor = () => {
+    switch (notification.priority) {
+      case "high":
+        return "bg-red-500";
+      case "medium":
+        return "bg-yellow-500";
+      case "low":
+        return "bg-green-500";
+      default:
+        return "bg-gray-500";
+    }
+  };
   
   return (
-    <div className="px-2 py-2 hover:bg-muted/50 transition-colors cursor-default">
-      <div className="flex items-start space-x-3">
-        <div className={`mt-0.5 h-2.5 w-2.5 rounded-full ${type === "threat" ? "bg-danger" : type === "system" ? "bg-info" : "bg-success"}`} />
-        <div className="flex-1">
-          <p className="text-sm font-medium">{title}</p>
-          <p className="text-xs text-muted-foreground line-clamp-2">{desc}</p>
-          <p className="text-xs text-muted-foreground mt-1">{time}</p>
+    <div className={`px-3 py-3 hover:bg-muted/50 transition-colors border-l-2 ${
+      notification.isRead ? 'border-l-transparent' : 'border-l-primary'
+    } ${notification.isRead ? 'opacity-60' : ''}`}>
+      <div className="flex items-start justify-between space-x-3">
+        <div className="flex items-start space-x-3 flex-1">
+          <div className="flex flex-col items-center gap-1">
+            <div className={`mt-0.5 h-2.5 w-2.5 rounded-full ${
+              notification.type === "threat" ? "bg-danger" : 
+              notification.type === "system" ? "bg-info" : "bg-success"
+            }`} />
+            <div className={`h-1.5 w-1.5 rounded-full ${getPriorityColor()}`} title={`${notification.priority} priority`} />
+          </div>
+          <div className="flex-1 min-w-0">
+            <div className="flex items-center gap-2">
+              <p className={`text-sm font-medium truncate ${notification.isRead ? '' : 'font-semibold'}`}>
+                {notification.title}
+              </p>
+              {!notification.isRead && (
+                <div className="h-2 w-2 bg-primary rounded-full flex-shrink-0" />
+              )}
+            </div>
+            <p className="text-xs text-muted-foreground line-clamp-2 mt-0.5">
+              {notification.description}
+            </p>
+            <p className="text-xs text-muted-foreground mt-1">
+              {notification.time}
+            </p>
+          </div>
+        </div>
+        
+        <div className="flex items-center gap-1">
+          {!notification.isRead && (
+            <Button
+              variant="ghost"
+              size="sm"
+              className="h-6 w-6 p-0"
+              onClick={(e) => {
+                e.stopPropagation();
+                onMarkAsRead(notification.id);
+              }}
+              title="Mark as read"
+            >
+              <Check size={12} />
+            </Button>
+          )}
+          <Button
+            variant="ghost"
+            size="sm"
+            className="h-6 w-6 p-0 text-muted-foreground hover:text-destructive"
+            onClick={(e) => {
+              e.stopPropagation();
+              onDelete(notification.id);
+            }}
+            title="Delete notification"
+          >
+            <X size={12} />
+          </Button>
         </div>
       </div>
     </div>
