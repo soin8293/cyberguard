@@ -29,8 +29,8 @@ export const NotificationDropdown = () => {
 
   const handleMarkAsRead = (id: string) => {
     markAsRead(id);
-    // Close dropdown after marking as read and navigating
-    setTimeout(() => setIsOpen(false), 100);
+    // Close dropdown after a short delay to allow navigation
+    setTimeout(() => setIsOpen(false), 150);
   };
 
   return (

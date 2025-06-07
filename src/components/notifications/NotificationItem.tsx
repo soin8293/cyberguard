@@ -40,7 +40,7 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
   };
 
   const handleNotificationClick = () => {
-    // Mark as read when clicked
+    // Mark as read when clicked (only if it's unread)
     if (!notification.isRead) {
       onMarkAsRead(notification.id);
     }
