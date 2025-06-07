@@ -1,5 +1,6 @@
 
 import { Bell, Check, X, Filter, MoreHorizontal } from "lucide-react";
+import { useState } from "react";
 import { 
   DropdownMenu,
   DropdownMenuContent,
@@ -14,6 +15,7 @@ import { useNotifications } from "./hooks/useNotifications";
 import { NotificationItem } from "./NotificationItem";
 
 export const NotificationDropdown = () => {
+  const [isOpen, setIsOpen] = useState(false);
   const {
     filteredNotifications,
     unreadCount,
@@ -25,8 +27,14 @@ export const NotificationDropdown = () => {
     clearAllNotifications
   } = useNotifications();
 
+  const handleMarkAsRead = (id: string) => {
+    markAsRead(id);
+    // Close dropdown after marking as read and navigating
+    setTimeout(() => setIsOpen(false), 100);
+  };
+
   return (
-    <DropdownMenu>
+    <DropdownMenu open={isOpen} onOpenChange={setIsOpen}>
       <DropdownMenuTrigger asChild>
         <Button variant="ghost" size="icon" className="relative">
           <Bell size={20} />
@@ -100,7 +108,7 @@ export const NotificationDropdown = () => {
               <NotificationItem 
                 key={notification.id}
                 notification={notification}
-                onMarkAsRead={markAsRead}
+                onMarkAsRead={handleMarkAsRead}
                 onDelete={deleteNotification}
               />
             ))

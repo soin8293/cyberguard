@@ -1,5 +1,6 @@
 
 import { Check, X } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import { Button } from "../ui/button";
 import { Notification } from "./types";
 
@@ -10,6 +11,8 @@ interface NotificationItemProps {
 }
 
 export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: NotificationItemProps) => {
+  const navigate = useNavigate();
+
   const getTypeStyles = () => {
     switch (notification.type) {
       case "threat":
@@ -35,11 +38,34 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
         return "bg-gray-500";
     }
   };
+
+  const handleNotificationClick = () => {
+    // Mark as read when clicked
+    if (!notification.isRead) {
+      onMarkAsRead(notification.id);
+    }
+
+    // Navigate based on notification source
+    if (notification.id.startsWith('threat-')) {
+      navigate('/threats');
+    } else if (notification.id.startsWith('incident-')) {
+      navigate('/incidents');
+    } else if (notification.id.startsWith('vuln-')) {
+      navigate('/vulnerabilities');
+    } else if (notification.type === 'threat') {
+      navigate('/threats');
+    } else if (notification.type === 'system') {
+      navigate('/vulnerabilities');
+    }
+  };
   
   return (
-    <div className={`px-3 py-3 hover:bg-muted/50 transition-colors border-l-2 ${
-      notification.isRead ? 'border-l-transparent' : 'border-l-primary'
-    } ${notification.isRead ? 'opacity-60' : ''}`}>
+    <div 
+      className={`px-3 py-3 hover:bg-muted/50 transition-colors border-l-2 cursor-pointer ${
+        notification.isRead ? 'border-l-transparent' : 'border-l-primary'
+      } ${notification.isRead ? 'opacity-60' : ''}`}
+      onClick={handleNotificationClick}
+    >
       <div className="flex items-start justify-between space-x-3">
         <div className="flex items-start space-x-3 flex-1">
           <div className="flex flex-col items-center gap-1">
