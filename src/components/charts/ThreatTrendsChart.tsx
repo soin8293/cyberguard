@@ -1,4 +1,3 @@
-
 import { useState, useMemo } from "react";
 import { 
   Area, 
@@ -16,10 +15,11 @@ const ThreatTrendsChart = () => {
   const [hoveredData, setHoveredData] = useState<any>(null);
   const { threatCounts, incidentCounts, allThreats } = useThreatStatistics();
   
+  const currentMonth = new Date().getMonth();
+  
   // Generate trend data based on current threat and incident counts
   const data = useMemo(() => {
     const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-    const currentMonth = new Date().getMonth();
     
     return months.map((month, index) => {
       // For current month, use actual data
