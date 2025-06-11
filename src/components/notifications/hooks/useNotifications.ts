@@ -60,11 +60,11 @@ export const useNotifications = () => {
     return () => document.removeEventListener('new-vulnerability-notification', handleVulnerabilityNotification as EventListener);
   }, [toast]);
   
-  // Listen for new threats and incidents and create notifications
+  // Listen for new threats and incidents and create detailed notifications
   useEffect(() => {
     const threatNotifications: Notification[] = simulatedThreats.map(threat => ({
       id: `threat-${threat.id}`,
-      title: `New ${threat.severity} threat detected`,
+      title: `${threat.severity.charAt(0).toUpperCase() + threat.severity.slice(1)} threat: ${threat.type}`,
       description: threat.name,
       time: "Just now",
       type: "threat" as const,
@@ -77,7 +77,7 @@ export const useNotifications = () => {
       title: `Security incident: ${incident.status}`,
       description: incident.title,
       time: "Just now",
-      type: "threat" as const,
+      type: incident.status === "resolved" ? "success" : "threat",
       isRead: false,
       priority: incident.severity === "critical" ? "high" : incident.severity as "high" | "medium" | "low"
     }));
@@ -97,6 +97,65 @@ export const useNotifications = () => {
       ]);
     }
   }, [simulatedThreats, simulatedIncidents]);
+
+  // Listen for threat status changes and create success notifications
+  useEffect(() => {
+    const handleThreatResolved = (event: CustomEvent) => {
+      const threat = event.detail;
+      const successNotification: Notification = {
+        id: `resolved-${threat.id}`,
+        title: "Threat resolved",
+        description: `${threat.name} has been successfully mitigated`,
+        time: "Just now",
+        type: "success",
+        isRead: false,
+        priority: "medium"
+      };
+      
+      setNotifications(prev => [successNotification, ...prev]);
+    };
+
+    document.addEventListener('threat-resolved', handleThreatResolved as EventListener);
+    return () => document.removeEventListener('threat-resolved', handleThreatResolved as EventListener);
+  }, []);
+
+  // Listen for incident status changes and create appropriate notifications
+  useEffect(() => {
+    const handleIncidentStatusChange = (event: CustomEvent) => {
+      const { incident, newStatus } = event.detail;
+      
+      let notification: Notification;
+      
+      if (newStatus === "resolved") {
+        notification = {
+          id: `incident-resolved-${incident.id}`,
+          title: "Incident resolved",
+          description: `${incident.title} has been successfully resolved`,
+          time: "Just now",
+          type: "success",
+          isRead: false,
+          priority: "medium"
+        };
+      } else if (newStatus === "investigating") {
+        notification = {
+          id: `incident-investigating-${incident.id}`,
+          title: "Incident under investigation",
+          description: `Security team is investigating: ${incident.title}`,
+          time: "Just now",
+          type: "system",
+          isRead: false,
+          priority: incident.severity === "critical" ? "high" : "medium"
+        };
+      } else {
+        return; // Don't create notifications for other status changes
+      }
+      
+      setNotifications(prev => [notification, ...prev]);
+    };
+
+    document.addEventListener('incident-status-changed', handleIncidentStatusChange as EventListener);
+    return () => document.removeEventListener('incident-status-changed', handleIncidentStatusChange as EventListener);
+  }, []);
 
   const markAsRead = (notificationId: string) => {
     setNotifications(prev => 

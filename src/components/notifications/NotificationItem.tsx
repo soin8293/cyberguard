@@ -40,31 +40,58 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
   };
 
   const handleNotificationClick = () => {
-    // Always mark as read when clicked (regardless of current read status)
+    // Always mark as read when clicked
     onMarkAsRead(notification.id);
 
-    // Navigate based on notification source or type
+    // Enhanced navigation logic based on notification source and content
     if (notification.id.startsWith('threat-')) {
+      // Specific threat notifications go to threats page
       navigate('/threats');
     } else if (notification.id.startsWith('incident-')) {
+      // Specific incident notifications go to incidents page
       navigate('/incidents');
-    } else if (notification.id.startsWith('vuln-')) {
+    } else if (notification.id.startsWith('vuln-') || notification.id.startsWith('patch-')) {
+      // Vulnerability-related notifications go to vulnerabilities page
       navigate('/vulnerabilities');
     } else if (notification.type === 'threat') {
-      navigate('/threats');
+      // Generic threat notifications
+      if (notification.title.toLowerCase().includes('incident') || 
+          notification.title.toLowerCase().includes('response') ||
+          notification.description.toLowerCase().includes('incident')) {
+        navigate('/incidents');
+      } else {
+        navigate('/threats');
+      }
     } else if (notification.type === 'system') {
-      // System notifications can go to vulnerabilities or dashboard
-      if (notification.title.toLowerCase().includes('vulnerability') || 
-          notification.description.toLowerCase().includes('vulnerability')) {
+      // System notifications - route based on content
+      const content = (notification.title + ' ' + notification.description).toLowerCase();
+      
+      if (content.includes('vulnerability') || content.includes('patch') || content.includes('cve')) {
         navigate('/vulnerabilities');
+      } else if (content.includes('threat') || content.includes('malware') || content.includes('attack')) {
+        navigate('/threats');
+      } else if (content.includes('incident') || content.includes('response')) {
+        navigate('/incidents');
+      } else if (content.includes('update') || content.includes('system') || content.includes('security')) {
+        navigate('/dashboard');
       } else {
         navigate('/dashboard');
       }
     } else if (notification.type === 'success') {
-      // Success notifications typically relate to resolved incidents
-      navigate('/incidents');
+      // Success notifications - route based on what was resolved
+      const content = (notification.title + ' ' + notification.description).toLowerCase();
+      
+      if (content.includes('vulnerability') || content.includes('patch')) {
+        navigate('/vulnerabilities');
+      } else if (content.includes('incident') || content.includes('resolved') || content.includes('mitigated')) {
+        navigate('/incidents');
+      } else if (content.includes('threat') || content.includes('blocked')) {
+        navigate('/threats');
+      } else {
+        navigate('/dashboard');
+      }
     } else {
-      // Default to dashboard for unknown types
+      // Default fallback
       navigate('/dashboard');
     }
   };
