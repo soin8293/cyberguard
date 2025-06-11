@@ -20,7 +20,7 @@ export const useNotifications = () => {
     },
     {
       id: "2",
-      title: "System update",
+      title: "System update available",
       description: "Security patches available for deployment",
       time: "2 hours ago",
       type: "system",
@@ -30,7 +30,7 @@ export const useNotifications = () => {
     {
       id: "3",
       title: "Incident resolved",
-      description: "DDoS attempt blocked and mitigated",
+      description: "DDoS attempt blocked and mitigated successfully",
       time: "Yesterday",
       type: "success",
       isRead: true,

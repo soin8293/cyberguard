@@ -40,12 +40,10 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
   };
 
   const handleNotificationClick = () => {
-    // Mark as read when clicked (only if it's unread)
-    if (!notification.isRead) {
-      onMarkAsRead(notification.id);
-    }
+    // Always mark as read when clicked (regardless of current read status)
+    onMarkAsRead(notification.id);
 
-    // Navigate based on notification source
+    // Navigate based on notification source or type
     if (notification.id.startsWith('threat-')) {
       navigate('/threats');
     } else if (notification.id.startsWith('incident-')) {
@@ -55,7 +53,19 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
     } else if (notification.type === 'threat') {
       navigate('/threats');
     } else if (notification.type === 'system') {
-      navigate('/vulnerabilities');
+      // System notifications can go to vulnerabilities or dashboard
+      if (notification.title.toLowerCase().includes('vulnerability') || 
+          notification.description.toLowerCase().includes('vulnerability')) {
+        navigate('/vulnerabilities');
+      } else {
+        navigate('/dashboard');
+      }
+    } else if (notification.type === 'success') {
+      // Success notifications typically relate to resolved incidents
+      navigate('/incidents');
+    } else {
+      // Default to dashboard for unknown types
+      navigate('/dashboard');
     }
   };
   

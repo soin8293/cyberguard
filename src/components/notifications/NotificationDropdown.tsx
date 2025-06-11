@@ -29,8 +29,8 @@ export const NotificationDropdown = () => {
 
   const handleMarkAsRead = (id: string) => {
     markAsRead(id);
-    // Close dropdown after a short delay to allow navigation
-    setTimeout(() => setIsOpen(false), 150);
+    // Close dropdown after marking as read and navigating
+    setTimeout(() => setIsOpen(false), 100);
   };
 
   return (
@@ -83,11 +83,17 @@ export const NotificationDropdown = () => {
                 </Button>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end">
-                <DropdownMenuItem onClick={markAllAsRead}>
+                <DropdownMenuItem onClick={() => {
+                  markAllAsRead();
+                  setTimeout(() => setIsOpen(false), 100);
+                }}>
                   <Check size={14} className="mr-2" />
                   Mark all as read
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={clearAllNotifications} className="text-destructive">
+                <DropdownMenuItem onClick={() => {
+                  clearAllNotifications();
+                  setTimeout(() => setIsOpen(false), 100);
+                }} className="text-destructive">
                   <X size={14} className="mr-2" />
                   Clear all
                 </DropdownMenuItem>
@@ -109,14 +115,19 @@ export const NotificationDropdown = () => {
                 key={notification.id}
                 notification={notification}
                 onMarkAsRead={handleMarkAsRead}
-                onDelete={deleteNotification}
+                onDelete={(id) => {
+                  deleteNotification(id);
+                }}
               />
             ))
           )}
         </div>
         
         <DropdownMenuSeparator />
-        <DropdownMenuItem className="cursor-pointer justify-center text-center text-sm text-muted-foreground">
+        <DropdownMenuItem 
+          className="cursor-pointer justify-center text-center text-sm text-muted-foreground"
+          onClick={() => setIsOpen(false)}
+        >
           View all notifications
         </DropdownMenuItem>
       </DropdownMenuContent>
