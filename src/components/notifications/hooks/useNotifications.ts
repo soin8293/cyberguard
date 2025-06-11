@@ -5,10 +5,11 @@ import { useToast } from "@/hooks/use-toast";
 import { Notification, FilterType } from "../types";
 
 export const useNotifications = () => {
-  const { simulatedThreats, simulatedIncidents } = useTestMode();
+  const { simulatedThreats, simulatedIncidents, testMode } = useTestMode();
   const { toast } = useToast();
   
-  const [notifications, setNotifications] = useState<Notification[]>([
+  // Only show default notifications in test mode
+  const defaultNotifications: Notification[] = testMode ? [
     {
       id: "1",
       title: "New threat detected",
@@ -36,9 +37,22 @@ export const useNotifications = () => {
       isRead: true,
       priority: "low"
     }
-  ]);
+  ] : [];
 
+  const [notifications, setNotifications] = useState<Notification[]>(defaultNotifications);
   const [filterType, setFilterType] = useState<FilterType>("all");
+
+  // Update notifications when test mode changes
+  useEffect(() => {
+    if (testMode) {
+      setNotifications(defaultNotifications);
+    } else {
+      // Remove default notifications when test mode is disabled
+      setNotifications(prev => 
+        prev.filter(notif => !["1", "2", "3"].includes(notif.id))
+      );
+    }
+  }, [testMode]);
   
   // Listen for vulnerability notifications
   useEffect(() => {

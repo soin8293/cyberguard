@@ -29,8 +29,10 @@ export const NotificationDropdown = () => {
 
   const handleMarkAsRead = (id: string) => {
     markAsRead(id);
-    // Close dropdown after marking as read and navigating
-    setTimeout(() => setIsOpen(false), 100);
+  };
+
+  const handleClose = () => {
+    setIsOpen(false);
   };
 
   return (
@@ -85,14 +87,14 @@ export const NotificationDropdown = () => {
               <DropdownMenuContent align="end">
                 <DropdownMenuItem onClick={() => {
                   markAllAsRead();
-                  setTimeout(() => setIsOpen(false), 100);
+                  handleClose();
                 }}>
                   <Check size={14} className="mr-2" />
                   Mark all as read
                 </DropdownMenuItem>
                 <DropdownMenuItem onClick={() => {
                   clearAllNotifications();
-                  setTimeout(() => setIsOpen(false), 100);
+                  handleClose();
                 }} className="text-destructive">
                   <X size={14} className="mr-2" />
                   Clear all
@@ -118,6 +120,7 @@ export const NotificationDropdown = () => {
                 onDelete={(id) => {
                   deleteNotification(id);
                 }}
+                onClose={handleClose}
               />
             ))
           )}
@@ -126,7 +129,7 @@ export const NotificationDropdown = () => {
         <DropdownMenuSeparator />
         <DropdownMenuItem 
           className="cursor-pointer justify-center text-center text-sm text-muted-foreground"
-          onClick={() => setIsOpen(false)}
+          onClick={handleClose}
         >
           View all notifications
         </DropdownMenuItem>

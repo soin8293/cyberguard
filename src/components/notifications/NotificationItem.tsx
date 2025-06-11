@@ -8,9 +8,10 @@ interface NotificationItemProps {
   notification: Notification;
   onMarkAsRead: (id: string) => void;
   onDelete: (id: string) => void;
+  onClose: () => void;
 }
 
-export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: NotificationItemProps) => {
+export const NotificationItem = ({ notification, onMarkAsRead, onDelete, onClose }: NotificationItemProps) => {
   const navigate = useNavigate();
 
   const getTypeStyles = () => {
@@ -40,21 +41,17 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
   };
 
   const handleNotificationClick = () => {
-    // Always mark as read when clicked
+    // Mark as read first
     onMarkAsRead(notification.id);
 
     // Enhanced navigation logic based on notification source and content
     if (notification.id.startsWith('threat-')) {
-      // Specific threat notifications go to threats page
       navigate('/threats');
     } else if (notification.id.startsWith('incident-')) {
-      // Specific incident notifications go to incidents page
       navigate('/incidents');
     } else if (notification.id.startsWith('vuln-') || notification.id.startsWith('patch-')) {
-      // Vulnerability-related notifications go to vulnerabilities page
       navigate('/vulnerabilities');
     } else if (notification.type === 'threat') {
-      // Generic threat notifications
       if (notification.title.toLowerCase().includes('incident') || 
           notification.title.toLowerCase().includes('response') ||
           notification.description.toLowerCase().includes('incident')) {
@@ -63,7 +60,6 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
         navigate('/threats');
       }
     } else if (notification.type === 'system') {
-      // System notifications - route based on content
       const content = (notification.title + ' ' + notification.description).toLowerCase();
       
       if (content.includes('vulnerability') || content.includes('patch') || content.includes('cve')) {
@@ -78,7 +74,6 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
         navigate('/dashboard');
       }
     } else if (notification.type === 'success') {
-      // Success notifications - route based on what was resolved
       const content = (notification.title + ' ' + notification.description).toLowerCase();
       
       if (content.includes('vulnerability') || content.includes('patch')) {
@@ -91,9 +86,11 @@ export const NotificationItem = ({ notification, onMarkAsRead, onDelete }: Notif
         navigate('/dashboard');
       }
     } else {
-      // Default fallback
       navigate('/dashboard');
     }
+
+    // Close the dropdown
+    onClose();
   };
   
   return (
