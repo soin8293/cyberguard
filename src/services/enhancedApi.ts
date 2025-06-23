@@ -1,4 +1,3 @@
-
 import { APIResponse, BackendIncident, BackendVulnerability, ZeekEvent, MLThreatPrediction, ELKLogEntry, ModSecurityEvent } from '@/types/backend';
 import { CONFIG, IS_DEMO_MODE } from '@/config/environment';
 import { FEATURES } from '@/config/features';
@@ -168,6 +167,23 @@ class EnhancedAPIClient {
   }): Promise<APIResponse<BackendVulnerability[]>> {
     const queryParams = new URLSearchParams(params as any).toString();
     return this.request<BackendVulnerability[]>(`/vulnerabilities?${queryParams}`);
+  }
+
+  async updateIncident(incidentId: string, updates: Partial<BackendIncident>): Promise<APIResponse<BackendIncident>> {
+    if (IS_DEMO_MODE) {
+      console.log(`Demo Mode: Updating incident ${incidentId}`, updates);
+      return {
+        success: true,
+        data: { id: incidentId, ...updates } as BackendIncident,
+        message: 'Incident updated in demo mode',
+        timestamp: new Date().toISOString()
+      };
+    }
+
+    return this.request<BackendIncident>(`/incidents/${incidentId}`, {
+      method: 'PATCH',
+      body: JSON.stringify(updates)
+    });
   }
 
   // Real-time data subscription for demo mode
