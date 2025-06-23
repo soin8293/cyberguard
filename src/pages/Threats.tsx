@@ -1,3 +1,4 @@
+
 import { useState, useEffect } from "react";
 import DashboardLayout from "@/components/layout/DashboardLayout";
 import ThreatCard, { Threat } from "@/components/threats/ThreatCard";
@@ -5,77 +6,21 @@ import ThreatDetailCard from "@/components/threats/ThreatDetailCard";
 import { motion } from "framer-motion";
 import { useTestMode, SimulatedThreat } from "@/contexts/TestModeContext";
 import { useToast } from "@/hooks/use-toast";
-import { useThreatStatistics } from "@/hooks/useThreatStatistics";
-
-const threatData: Threat[] = [
-  {
-    id: "1",
-    name: "Suspicious Login Attempt",
-    type: "Authentication",
-    severity: "high",
-    timestamp: "Today, 10:45 AM",
-    description: "Multiple failed login attempts detected from an unusual location (IP: 203.0.113.42). Account has been temporarily locked.",
-    status: "active"
-  },
-  {
-    id: "2",
-    name: "Potential Phishing Email",
-    type: "Social Engineering",
-    severity: "medium",
-    timestamp: "Today, 9:12 AM",
-    description: "Email with suspicious attachment detected in multiple user inboxes. The email claims to be from IT support requesting password verification.",
-    status: "investigating"
-  },
-  {
-    id: "3",
-    name: "Malware Detection",
-    type: "Endpoint Threat",
-    severity: "critical",
-    timestamp: "Yesterday, 7:30 PM",
-    description: "Ransomware signature detected on workstation DEV-WS-104. The system has been isolated from the network automatically.",
-    status: "investigating"
-  },
-  {
-    id: "4",
-    name: "Unusual Data Transfer",
-    type: "Data Exfiltration",
-    severity: "medium",
-    timestamp: "Yesterday, 3:15 PM",
-    description: "Large volume of data transferred to external IP address from user john.doe@example.com. Transfer volume: 2.3 GB",
-    status: "active"
-  },
-  {
-    id: "5",
-    name: "Potential DDoS Attack",
-    type: "Network Threat",
-    severity: "high",
-    timestamp: "Aug 23, 2023, 11:30 AM",
-    description: "Unusual spike in traffic detected at the network perimeter. Traffic patterns consistent with a DDoS attack.",
-    status: "resolved"
-  },
-  {
-    id: "6",
-    name: "Suspicious Process Activity",
-    type: "Endpoint Threat",
-    severity: "low",
-    timestamp: "Aug 21, 2023, 2:45 PM",
-    description: "Unusual process activity detected on server SRV-DB-001. Process attempting to modify system files.",
-    status: "false-positive"
-  }
-];
+import { useThreatData } from "@/features/threats/hooks/useThreatData";
 
 const Threats = () => {
   const [selectedThreat, setSelectedThreat] = useState<Threat | null>(null);
   const [isDialogOpen, setIsDialogOpen] = useState(false);
-  const [localThreats, setLocalThreats] = useState<Threat[]>(threatData);
-  const { simulatedThreats, testMode, simulateAttack, convertThreatToIncident } = useTestMode();
+  const { threats, loading, error } = useThreatData();
+  const { simulatedThreats, testMode, convertThreatToIncident } = useTestMode();
   const { toast } = useToast();
-  const { allThreats } = useThreatStatistics();
+  
+  // Combine real and simulated threats
+  const allThreats = [...threats, ...simulatedThreats];
   
   // Set up automatic attack simulation in test mode
   useEffect(() => {
     if (testMode) {
-      // This will trigger a simulated attack every 20 seconds in test mode
       const interval = setInterval(() => {
         document.dispatchEvent(new CustomEvent('simulate-attack'));
       }, 20000);
@@ -90,10 +35,8 @@ const Threats = () => {
       threat => threat.severity === "critical" && threat.status === "active"
     );
     
-    // For each new critical threat, create an incident
     criticalThreats.forEach(threat => {
       if (threat.severity === "critical") {
-        // Convert threat to incident for critical threats
         setTimeout(() => {
           convertThreatToIncident(threat);
           toast({
@@ -106,27 +49,36 @@ const Threats = () => {
     });
   }, [allThreats, convertThreatToIncident, toast]);
   
-  // Listen for the simulate-attack event
-  useEffect(() => {
-    const handleSimulateAttack = () => {
-      // This event is listened for in App.tsx
-    };
-    
-    document.addEventListener('simulate-attack', handleSimulateAttack);
-    return () => document.removeEventListener('simulate-attack', handleSimulateAttack);
-  }, []);
-  
   const handleThreatSelect = (threat: Threat | SimulatedThreat) => {
     setSelectedThreat(threat as Threat);
     setIsDialogOpen(true);
   };
   
   const handleResolveThreat = (threatId: string) => {
-    // Remove from local threats
-    setLocalThreats(prev => prev.filter(threat => threat.id !== threatId));
-    
-    // The simulated threats are handled by the TestModeContext
+    // For simulated threats, they're handled by TestModeContext
+    // For real threats, they would be handled by the backend
+    console.log(`Resolving threat ${threatId}`);
   };
+
+  if (loading) {
+    return (
+      <DashboardLayout>
+        <div className="flex items-center justify-center h-64">
+          <div className="text-muted-foreground">Loading threats...</div>
+        </div>
+      </DashboardLayout>
+    );
+  }
+
+  if (error) {
+    return (
+      <DashboardLayout>
+        <div className="flex items-center justify-center h-64">
+          <div className="text-destructive">Error loading threats: {error}</div>
+        </div>
+      </DashboardLayout>
+    );
+  }
   
   return (
     <DashboardLayout>

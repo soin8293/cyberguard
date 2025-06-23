@@ -1,163 +1,60 @@
 
 import { useMemo } from "react";
+import { useThreatData } from "@/features/threats/hooks/useThreatData";
+import { useIncidentData } from "@/features/incidents/hooks/useIncidentData";
 import { useTestMode } from "@/contexts/TestModeContext";
-import { Threat } from "@/components/threats/ThreatCard";
-
-// Define threat data from the original Threats page
-const staticThreats: Threat[] = [
-  {
-    id: "1",
-    name: "Suspicious Login Attempt",
-    type: "Authentication",
-    severity: "high",
-    timestamp: "Today, 10:45 AM",
-    description: "Multiple failed login attempts detected from an unusual location (IP: 203.0.113.42). Account has been temporarily locked.",
-    status: "active"
-  },
-  {
-    id: "2",
-    name: "Potential Phishing Email",
-    type: "Social Engineering",
-    severity: "medium",
-    timestamp: "Today, 9:12 AM",
-    description: "Email with suspicious attachment detected in multiple user inboxes. The email claims to be from IT support requesting password verification.",
-    status: "investigating"
-  },
-  {
-    id: "3",
-    name: "Malware Detection",
-    type: "Endpoint Threat",
-    severity: "critical",
-    timestamp: "Yesterday, 7:30 PM",
-    description: "Ransomware signature detected on workstation DEV-WS-104. The system has been isolated from the network automatically.",
-    status: "investigating"
-  },
-  {
-    id: "4",
-    name: "Unusual Data Transfer",
-    type: "Data Exfiltration",
-    severity: "medium",
-    timestamp: "Yesterday, 3:15 PM",
-    description: "Large volume of data transferred to external IP address from user john.doe@example.com. Transfer volume: 2.3 GB",
-    status: "active"
-  },
-  {
-    id: "5",
-    name: "Potential DDoS Attack",
-    type: "Network Threat",
-    severity: "high",
-    timestamp: "Aug 23, 2023, 11:30 AM",
-    description: "Unusual spike in traffic detected at the network perimeter. Traffic patterns consistent with a DDoS attack.",
-    status: "resolved"
-  },
-  {
-    id: "6",
-    name: "Suspicious Process Activity",
-    type: "Endpoint Threat",
-    severity: "low",
-    timestamp: "Aug 21, 2023, 2:45 PM",
-    description: "Unusual process activity detected on server SRV-DB-001. Process attempting to modify system files.",
-    status: "false-positive"
-  }
-];
 
 export const useThreatStatistics = () => {
+  const { threats } = useThreatData();
+  const { incidents } = useIncidentData();
   const { simulatedThreats, simulatedIncidents } = useTestMode();
   
-  // Combine all threats (static + simulated)
-  const allThreats = useMemo(() => {
-    return [...staticThreats, ...simulatedThreats];
-  }, [simulatedThreats]);
+  // Combine real and simulated data
+  const allThreats = useMemo(() => [...threats, ...simulatedThreats], [threats, simulatedThreats]);
+  const allIncidents = useMemo(() => [...incidents, ...simulatedIncidents], [incidents, simulatedIncidents]);
   
-  // Calculate threat distribution by type
-  const threatDistribution = useMemo(() => {
-    const typeCount: Record<string, number> = {};
-    
-    // Count active threats only
-    allThreats
-      .filter(threat => threat.status === "active" || threat.status === "investigating")
-      .forEach(threat => {
-        typeCount[threat.type] = (typeCount[threat.type] || 0) + 1;
-      });
-    
-    // Convert to chart format with colors
-    const chartData = Object.entries(typeCount).map(([type, count]) => {
-      let color = "#64748B"; // default gray
-      
-      switch (type) {
-        case "Endpoint Threat":
-        case "Malware":
-          color = "#FF3B30";
-          break;
-        case "Social Engineering":
-        case "Phishing":
-          color = "#FF9500";
-          break;
-        case "Network Threat":
-        case "DDoS":
-          color = "#0A84FF";
-          break;
-        case "Authentication":
-        case "Unauthorized Access":
-          color = "#5856D6";
-          break;
-        case "Data Exfiltration":
-          color = "#AF52DE";
-          break;
-        default:
-          color = "#64748B";
-      }
-      
-      return {
-        name: type,
-        value: count,
-        color
-      };
-    });
-    
-    // If no active threats, show placeholder data
-    if (chartData.length === 0) {
-      return [
-        { name: "No Active Threats", value: 1, color: "#10B981" }
-      ];
-    }
-    
-    return chartData;
-  }, [allThreats]);
-  
-  // Calculate threat counts by severity
   const threatCounts = useMemo(() => {
-    const activeThreats = allThreats.filter(threat => 
-      threat.status === "active" || threat.status === "investigating"
-    );
+    const counts = allThreats.reduce((acc, threat) => {
+      acc[threat.severity as keyof typeof acc]++;
+      acc.total++;
+      return acc;
+    }, { critical: 0, high: 0, medium: 0, low: 0, total: 0 });
     
-    return {
-      total: activeThreats.length,
-      critical: activeThreats.filter(t => t.severity === "critical").length,
-      high: activeThreats.filter(t => t.severity === "high").length,
-      medium: activeThreats.filter(t => t.severity === "medium").length,
-      low: activeThreats.filter(t => t.severity === "low").length,
-    };
+    return counts;
   }, [allThreats]);
   
-  // Calculate incident counts
   const incidentCounts = useMemo(() => {
-    const activeIncidents = simulatedIncidents.filter(incident => 
-      incident.status !== "resolved"
-    );
+    const counts = allIncidents.reduce((acc, incident) => {
+      acc[incident.severity as keyof typeof acc]++;
+      acc.total++;
+      return acc;
+    }, { critical: 0, high: 0, medium: 0, low: 0, total: 0 });
     
-    return {
-      total: activeIncidents.length,
-      critical: activeIncidents.filter(i => i.severity === "critical").length,
-      high: activeIncidents.filter(i => i.severity === "high").length,
+    return counts;
+  }, [allIncidents]);
+  
+  const threatDistribution = useMemo(() => {
+    const colors = {
+      critical: "#FF3B30",
+      high: "#FF9500", 
+      medium: "#FFCC00",
+      low: "#34C759"
     };
-  }, [simulatedIncidents]);
+    
+    return Object.entries(threatCounts)
+      .filter(([key]) => key !== 'total' && threatCounts[key as keyof typeof threatCounts] > 0)
+      .map(([severity, count]) => ({
+        name: severity.charAt(0).toUpperCase() + severity.slice(1),
+        value: count,
+        color: colors[severity as keyof typeof colors]
+      }));
+  }, [threatCounts]);
   
   return {
-    threatDistribution,
     threatCounts,
     incidentCounts,
+    threatDistribution,
     allThreats,
-    activeThreats: allThreats.filter(t => t.status === "active" || t.status === "investigating")
+    allIncidents
   };
 };
