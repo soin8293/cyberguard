@@ -9,19 +9,32 @@ export const useIncidentData = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const transformBackendIncident = (backendIncident: BackendIncident): Incident => ({
-    id: backendIncident.id,
-    title: backendIncident.title,
-    description: backendIncident.description,
-    timestamp: new Date(backendIncident.created_at).toLocaleDateString(),
-    status: backendIncident.status as Incident['status'],
-    severity: backendIncident.severity,
-    response: backendIncident.response_actions.join('; '),
-    priority: backendIncident.severity === "critical" ? "urgent" : backendIncident.severity as "low" | "medium" | "high",
-    responseTime: "< 5 min",
-    affectedSystems: backendIncident.affected_systems,
-    assignee: backendIncident.assigned_to
-  });
+  const transformBackendIncident = (backendIncident: BackendIncident): Incident => {
+    // Map backend status to component status
+    const mapStatus = (status: BackendIncident['status']): Incident['status'] => {
+      switch (status) {
+        case 'detected':
+        case 'mitigating':
+          return 'investigating';
+        default:
+          return status as Incident['status'];
+      }
+    };
+
+    return {
+      id: backendIncident.id,
+      title: backendIncident.title,
+      description: backendIncident.description,
+      timestamp: new Date(backendIncident.created_at).toLocaleDateString(),
+      status: mapStatus(backendIncident.status),
+      severity: backendIncident.severity,
+      response: backendIncident.response_actions.join('; '),
+      priority: backendIncident.severity === "critical" ? "urgent" : backendIncident.severity as "low" | "medium" | "high",
+      responseTime: "< 5 min",
+      affectedSystems: backendIncident.affected_systems,
+      assignee: backendIncident.assigned_to
+    };
+  };
 
   const fetchIncidents = async () => {
     try {
@@ -43,8 +56,9 @@ export const useIncidentData = () => {
 
   const updateIncidentStatus = async (incidentId: string, status: Incident['status']) => {
     try {
-      // Update in backend (if not in demo mode)
-      await enhancedApiClient.updateIncident?.(incidentId, { status });
+      // Map component status back to backend status if needed
+      const backendStatus = status as BackendIncident['status'];
+      await enhancedApiClient.updateIncident(incidentId, { status: backendStatus });
       
       // Update local state
       setIncidents(prev => 

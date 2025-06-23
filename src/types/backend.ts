@@ -45,12 +45,13 @@ export interface BackendIncident {
   title: string;
   description: string;
   severity: 'low' | 'medium' | 'high' | 'critical';
-  status: 'open' | 'investigating' | 'resolved' | 'closed';
+  status: 'open' | 'investigating' | 'resolved' | 'closed' | 'detected' | 'mitigating';
   affected_systems: string[];
   created_at: string;
   updated_at: string;
   assigned_to?: string;
   response_actions: string[];
+  automation_result?: any;
 }
 
 export interface BackendVulnerability {

@@ -1,4 +1,3 @@
-
 import { enhancedApiClient } from '@/services/enhancedApi';
 import { IS_DEMO_MODE } from '@/config/environment';
 import { BackendIncident } from '@/types/backend';
@@ -113,11 +112,10 @@ class AutomatedResponseService {
       timestamp: new Date()
     };
 
-    // Update incident with automation details
+    // Update incident with response actions only (removed automation_result)
     if (!IS_DEMO_MODE) {
       await enhancedApiClient.updateIncident(incident.id, {
-        response_actions: executedActions.map(a => a.description),
-        automation_result: result
+        response_actions: executedActions.map(a => a.description)
       });
     }
 
