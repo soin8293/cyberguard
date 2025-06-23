@@ -1,42 +1,32 @@
-
-import { ReactNode, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import { useLocation } from "react-router-dom";
-import Sidebar from "./Sidebar";
-import TopBar from "./TopBar";
-
-interface DashboardLayoutProps {
-  children: ReactNode;
-}
+import { useState, useEffect } from "react";
+import { Sidebar } from "./Sidebar";
+import { TopBar } from "./TopBar";
+import { useSidebar } from "@/contexts/SidebarContext";
+import { DashboardLayoutProps } from "@/types/components";
+import { DemoModeBanner } from "./DemoModeBanner";
 
 const DashboardLayout = ({ children }: DashboardLayoutProps) => {
-  const [sidebarOpen, setSidebarOpen] = useState(true);
-  const location = useLocation();
+  const { sidebarCollapsed } = useSidebar();
+  const [mounted, setMounted] = useState(false);
 
-  const toggleSidebar = () => {
-    setSidebarOpen(!sidebarOpen);
-  };
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  if (!mounted) {
+    return <div className="h-screen flex justify-center items-center">Loading...</div>;
+  }
 
   return (
-    <div className="flex h-screen overflow-hidden bg-background">
-      <Sidebar open={sidebarOpen} toggleSidebar={toggleSidebar} />
-      
-      <div className="flex flex-col flex-1 overflow-hidden">
-        <TopBar toggleSidebar={toggleSidebar} sidebarOpen={sidebarOpen} />
-        
-        <main className="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={location.pathname}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -10 }}
-              transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-              className="h-full"
-            >
-              {children}
-            </motion.div>
-          </AnimatePresence>
+    <div className="min-h-screen bg-background">
+      <Sidebar />
+      <div className={`transition-all duration-300 ${
+        sidebarCollapsed ? 'ml-16' : 'ml-64'
+      }`}>
+        <TopBar />
+        <main className="p-6">
+          <DemoModeBanner />
+          {children}
         </main>
       </div>
     </div>
