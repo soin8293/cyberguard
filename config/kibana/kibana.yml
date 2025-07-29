@@ -1,0 +1,23 @@
+server.name: "security-monitor-kibana"
+server.host: "0.0.0.0"
+server.port: 5601
+
+elasticsearch.hosts: ["http://elasticsearch:9200"]
+
+# Security settings
+xpack.security.enabled: false
+xpack.encryptedSavedObjects.encryptionKey: "security-monitor-32-character-key"
+
+# Monitoring
+monitoring.kibana.collection.enabled: false
+
+# Custom branding
+xpack.customBranding.logo: "/usr/share/kibana/plugins/customBranding/logo.png"
+xpack.customBranding.customTitle: "Security Monitor Dashboard"
+
+# Memory settings
+csp.strict: false
+csp.warnLegacyBrowsers: false
+
+# Development settings
+logging.level: info

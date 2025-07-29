@@ -97,7 +97,7 @@ class ComplianceReportingService {
         })
       });
 
-      return response.data;
+      return response.data || this.generateDemoReport(template, period);
     } catch (error) {
       console.error('Error generating compliance report:', error);
       return this.generateDemoReport(template, period);

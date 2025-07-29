@@ -5,6 +5,11 @@ export const CONFIG = {
   API_BASE_URL: import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api',
   WS_URL: import.meta.env.VITE_WS_URL || 'ws://localhost:8000/ws',
   
+  // ELK Stack Configuration
+  ELASTICSEARCH_URL: import.meta.env.VITE_ELASTICSEARCH_URL || 'http://localhost:9200',
+  KIBANA_URL: import.meta.env.VITE_KIBANA_URL || 'http://localhost:5601',
+  LOGSTASH_URL: import.meta.env.VITE_LOGSTASH_URL || 'http://localhost:5000',
+  
   // Firebase Configuration (Placeholders)
   FIREBASE: {
     API_KEY: import.meta.env.VITE_FIREBASE_API_KEY || 'your-firebase-api-key-here',
