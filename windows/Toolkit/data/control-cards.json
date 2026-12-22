@@ -1,0 +1,115 @@
+{
+  "catalogVersion": 1,
+  "cards": [
+    {
+      "id": "taskscheduler-operational-off",
+      "title": "Task Scheduler activity logging is off",
+      "control": "Microsoft-Windows-TaskScheduler/Operational channel: Disabled to Enabled",
+      "why": "Task activity events help investigate scheduled-task persistence and failures.",
+      "impact": "The event log can contain task names and activity and use disk space up to its configured size.",
+      "skipWhen": "A managed logging policy owns the channel or the owner cannot retain the additional event data.",
+      "recheck": "Reread the channel enabled state and run a fresh Check; verify a benign task event if one occurs.",
+      "recovery": "After a separate owner choice, return the channel to its recorded disabled state if logging causes a problem.",
+      "source": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil"
+    },
+    {
+      "id": "defender-pua-audit",
+      "title": "Potentially unwanted app protection is in audit mode",
+      "control": "Microsoft Defender Antivirus PUA protection: AuditMode to Enabled",
+      "why": "Block mode can stop potentially unwanted downloads and installers that audit mode only records.",
+      "impact": "A legitimate installer or downloaded app may be blocked or quarantined.",
+      "skipWhen": "Defender is not the active antivirus, policy owns PUA protection, or the owner relies on an affected installer.",
+      "recheck": "Reread Get-MpPreference PUAProtection and run a fresh Check; test an ordinary trusted download or install workflow.",
+      "recovery": "After a separate owner choice, restore the recorded AuditMode value if a legitimate workflow breaks; review Protection History first.",
+      "source": "https://learn.microsoft.com/en-us/defender-endpoint/detect-block-potentially-unwanted-apps-microsoft-defender-antivirus"
+    },
+    {
+      "id": "firewall-public-dropped-log-off",
+      "title": "Public firewall dropped-packet logging is off",
+      "control": "Windows Firewall Public profile LogBlocked: False to True",
+      "why": "Dropped-packet records help investigate blocked network traffic and incidents.",
+      "impact": "The firewall log can contain network addresses and use disk space up to its configured limit.",
+      "skipWhen": "The Public profile is not active, policy owns the setting, or the log path and storage limit are unsuitable.",
+      "recheck": "Reread ActiveStore LogBlocked and the configured log path; run Check and test normal network use.",
+      "recovery": "After a separate owner choice, restore the recorded False value if logging causes a problem.",
+      "source": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/configure-logging"
+    },
+    {
+      "id": "defender-realtime-off",
+      "title": "Microsoft Defender real-time protection is off",
+      "control": "Windows Security > Virus & threat protection > Manage settings > Real-time protection",
+      "why": "Real-time scanning can block known malware when files are accessed or run.",
+      "impact": "Turning it on can affect performance and may conflict with a different active antivirus.",
+      "skipWhen": "A managed policy or another active antivirus owns this setting; check that with the owner or administrator.",
+      "recheck": "Run Check again and confirm the Defender real-time finding disappears while Defender query coverage succeeds.",
+      "recovery": "If a legitimate application is blocked, review Windows Security protection history and vendor guidance before changing exclusions or protection.",
+      "source": "https://support.microsoft.com/windows/stay-protected-with-the-windows-security-app"
+    },
+    {
+      "id": "firewall-off",
+      "title": "A Windows Firewall profile is off",
+      "control": "Windows Security > Firewall & network protection > select the active network profile > Microsoft Defender Firewall",
+      "why": "The firewall can limit unsolicited inbound connections on the active network.",
+      "impact": "Turning it on may interrupt intentionally shared services or remote administration.",
+      "skipWhen": "The reported profile is not active, a managed firewall owns policy, or the owner has not reviewed required access.",
+      "recheck": "Run Check again and confirm the active profile is enabled and required services still work.",
+      "recovery": "Review the specific blocked app or rule in Windows Security before changing the firewall state again.",
+      "source": "https://support.microsoft.com/windows/firewall-and-network-protection-in-the-windows-security-app"
+    },
+    {
+      "id": "rdp-enabled",
+      "title": "Remote Desktop is enabled",
+      "control": "Settings > System > Remote Desktop",
+      "why": "Disabling unused remote access reduces one path an attacker might try to use.",
+      "impact": "Disabling Remote Desktop disconnects people and tools that rely on it.",
+      "skipWhen": "The owner needs Remote Desktop, including for support or an existing remote workflow.",
+      "recheck": "Run Check again and confirm RDP is no longer reported only if the owner chose to disable it.",
+      "recovery": "Re-enable Remote Desktop in Settings with the owner's help if legitimate access was interrupted.",
+      "source": "https://learn.microsoft.com/windows-server/remote/remote-desktop-services/clients/remote-desktop-allow-access"
+    },
+    {
+      "id": "listener-tcp-22",
+      "title": "A service listens on TCP 22",
+      "control": "Identify the owning service, then review its Windows Firewall rule and any router or VPN path.",
+      "why": "A local listener may be intentional; the report does not establish outside reachability.",
+      "impact": "Stopping or blocking the service could interrupt SSH or another intended workflow.",
+      "skipWhen": "The service and access path are intentional and restricted appropriately.",
+      "recheck": "Run Check again and inspect the listener, firewall rule and network path after an approved change.",
+      "recovery": "Restore the specific service or rule from the approved change record if access breaks.",
+      "source": "https://learn.microsoft.com/powershell/module/nettcpip/get-nettcpconnection"
+    },
+    {
+      "id": "listener-tcp-445",
+      "title": "A service listens on TCP 445",
+      "control": "Identify the owning service and review file-sharing needs, firewall scope and any router or VPN path.",
+      "why": "A local listener may be intentional; the report does not establish outside reachability.",
+      "impact": "Blocking or disabling sharing could break local file and printer access.",
+      "skipWhen": "The sharing path is needed and limited to the intended networks.",
+      "recheck": "Run Check again and verify both intended sharing and the actual network path after an approved change.",
+      "recovery": "Restore the specific sharing configuration from the approved change record if access breaks.",
+      "source": "https://learn.microsoft.com/windows-server/storage/file-server/best-practices-analyzer/smb-open-file-sharing-ports"
+    },
+    {
+      "id": "selected-event-log-gap",
+      "title": "Some activity log channels could not be checked",
+      "control": "Review the named channels in Event Viewer and the report's query status.",
+      "why": "Missing log coverage limits what this check can say about past activity.",
+      "impact": "Changing log configuration may affect storage, retention and managed policy.",
+      "skipWhen": "A managed logging policy or documented collection path explains the gap.",
+      "recheck": "Run Check again and confirm the relevant channels can be queried.",
+      "recovery": "Restore the original channel settings or managed policy if an approved change causes trouble.",
+      "source": "https://learn.microsoft.com/windows/win32/eventlog/event-logging"
+    },
+    {
+      "id": "os-volume-protection-unreadable",
+      "title": "Drive encryption status could not be checked",
+      "control": "Open Settings > Privacy & security > Device encryption, or the BitLocker control panel if available.",
+      "why": "An unreadable status does not mean encryption is disabled.",
+      "impact": "Enabling encryption requires a safe recovery-key plan and may take time.",
+      "skipWhen": "The status remains unknown; establish it before deciding on a change.",
+      "recheck": "Verify the OS volume status using the supported Windows interface with appropriate permission.",
+      "recovery": "Keep the recovery key in an owner-controlled location; do not expose it in agent output or reports.",
+      "source": "https://support.microsoft.com/windows/device-encryption-in-windows"
+    }
+  ]
+}

@@ -4,6 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "kit:windows": "npm run test:review && pwsh -NoProfile -File tools/package-windows.ps1",
+    "build:review": "node tools/build-review.mjs",
+    "test:review": "npm run build:review && node --test tools/review.test.mjs",
     "dev": "vite",
     "build": "vite build",
     "build:dev": "vite build --mode development",
@@ -64,6 +67,7 @@
     "zod": "^3.23.8"
   },
   "devDependencies": {
+    "esbuild": "0.21.5",
     "@eslint/js": "^9.9.0",
     "@tailwindcss/typography": "^0.5.15",
     "@types/node": "^22.5.5",

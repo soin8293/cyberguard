@@ -2,7 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
 @layer base {
   :root {
@@ -93,7 +92,7 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
     font-optical-sizing: auto;
   }
 }
@@ -129,12 +128,6 @@
   }
 }
 
-@font-face {
-  font-family: 'SF Pro Display';
-  src: url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
-  font-weight: 100 900;
-  font-style: normal;
-}
 
 /* Smooth scrolling */
 html {
@@ -143,4 +136,115 @@ html {
 
 #root {
   @apply min-h-screen w-full;
+}
+
+/* Keep local review styles separate from the demo shell. */
+.review-shell {
+  --muted-foreground: 215 21% 37%;
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+}
+.review-shell :is([data-section], #desktop, #packages) {
+  scroll-margin-top: 5rem;
+}
+.review-shell :is(button, summary, input, select, [tabindex]):focus-visible {
+  outline: 3px solid theme('colors.cyber.lightBlue');
+  outline-offset: -3px;
+}
+.review-shell :is(h1, [data-section], #desktop, #packages):focus-visible {
+  outline: 2px solid theme('colors.cyber.lightBlue');
+  outline-offset: 4px;
+}
+.review-shell summary::-webkit-details-marker {
+  display: none;
+}
+.review-shell [data-app-row][hidden] {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .review-shell :is([data-section], #desktop, #packages) {
+    scroll-margin-top: 5rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+html:has([data-finding-dialog][open]) { overflow: hidden; }
+
+/* Shared between the offline report and the saved-report viewer. */
+.cg-app { --rail: 15rem; padding-left: var(--rail); }
+.cg-app:not([data-view]) [data-section]:not(#overview),
+.cg-app [hidden], .cg-app:is(:not([data-view]),[data-view="overview"]) .cg-return button:first-child,
+.cg-app:is(:not([data-view]),[data-view="overview"]) .cg-return:not(:has(button:nth-child(2))) { display:none; }
+.cg-return { display:flex; align-items:center; }
+.cg-side { @apply fixed left-0 top-0 h-screen bg-sidebar border-r z-20 flex flex-col overflow-auto; width:var(--rail); }
+.cg-brand,.cg-bar { @apply flex items-center gap-3 border-b px-6 h-16 shrink-0; }
+.cg-brand { @apply font-bold text-xl tracking-tight; }
+.cg-bar { @apply sticky top-0 bg-background z-10; }
+.cg-bar button { @apply min-h-11 flex items-center justify-center; }
+.cg-search { @apply rounded-full bg-secondary text-sm text-muted-foreground px-4 gap-2 ml-4; }
+.cg-side nav { @apply p-3 space-y-1; }
+.cg-side [data-nav] { @apply flex items-center gap-3 text-sm font-medium rounded-lg w-full px-4 py-3 hover:bg-sidebar-accent; }
+.cg-side [data-nav][aria-current] { @apply bg-primary text-cyber-navy font-bold; }
+.cg-private { @apply flex items-center gap-2 p-5 border-t mt-auto text-muted-foreground text-sm; }
+.cg-app main > [data-section]:not(header),.cg-app header > div > .rounded-lg,.cg-start {
+  box-shadow:0 5px 20px hsl(var(--foreground) / .075);
+}
+.cg-charts { @apply grid gap-5; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.cg-charts > div { @apply flex flex-col; }
+.cg-charts button { @apply mt-auto pt-3; }
+.cg-start { @apply border-l-4 border-l-primary; }
+.cg-stat button { transition:transform .16s; }
+.cg-stat button:hover { transform:translateY(-2px); }
+.cg-stat button > span:first-child { @apply flex-row-reverse; }
+.cg-app main > [data-section] { margin-top:0; }
+.cg-app .cg-return:not(:empty) + [data-section]:not(header) { margin-top:.5rem; }
+.cg-stat button > span:first-child > span { @apply bg-primary/10 text-primary; }
+.cg-stat button > span:first-child > svg { @apply opacity-60; }
+.cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:5rem; }
+.cg-app [data-section]:focus-visible { outline-offset:-2px; }
+@media(min-width:1000px) {
+  .cg-compact { --rail:5rem; }
+  .cg-compact .cg-side :is(span,.cg-private) { display:none; }
+  .cg-compact .cg-brand { font-size:0; gap:0; }
+  .cg-compact [data-nav] { justify-content:center; }
+}
+@media(max-width:999px) {
+  .cg-app { padding:0; }
+  .cg-side { @apply sticky h-auto w-full border-b border-r-0; }
+  .cg-brand,.cg-private,.cg-bar [data-collapse] { display:none; }
+  .cg-side nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); padding:.35rem; gap:.25rem; }
+  .cg-side nav [data-nav] { @apply m-0 flex-col justify-center gap-1 px-0 py-2 text-xs; }
+  .cg-bar { @apply static px-4 h-14; }
+  .cg-bar:before { content:"CyberGuard"; font-weight:700; }
+  .cg-bar strong { display:none; }
+  .cg-search { @apply ml-auto; }
+}
+@media(max-width:720px) {
+  .cg-charts { grid-template-columns:1fr; }
+  .cg-search span { display:none; }
+  .cg-side nav { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .cg-side nav [data-nav] { flex-direction:row; min-height:2.75rem; }
+  .cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:7rem; }
+}
+@media(max-width:385px) { .cg-side nav [data-nav] svg { display:none; } }
+@media(prefers-reduced-motion:no-preference) {
+  .cg-app [data-section]:not([hidden]) { animation:cg-enter .22s ease-out; }
+  @keyframes cg-enter { from { opacity:.45; transform:translateY(5px); } }
+}
+@media print {
+  .cg-app { padding:0; }
+  .cg-app .cg-side,.cg-app .cg-bar,.cg-app .cg-return { display:none; }
+  .cg-app [data-section] { display:block!important; }
+}
+
+.cg-app a:is([href^="ms-settings:"],[href^="windowsdefender:"]):focus-visible { outline: 2px solid currentColor; }
+.cg-app .cg-charts dt button { padding: .25rem 0; margin:0; min-height: 2rem; }
+.cg-app [data-filter]:hover { text-decoration-thickness:2px; }
+.cg-app #settings summary, .cg-app #coverage summary { list-style: none; }
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.flex) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.flex) > span:first-child { flex-basis:100%; }
 }

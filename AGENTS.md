@@ -2,6 +2,14 @@
 
 Read this first. It is the contract for any AI agent or developer adding code to this repo.
 
+## Windows review entry
+
+When the user asks to start, launch or run CyberGuard on Windows, run one read-only device check including installed apps and open its verified dashboard. Never open the viewer, a dev server or an earlier report first. Reading the repo, setup alone, development and saved-report requests do not authorize a new check.
+
+Run .\CyberGuard.cmd once from the repository root. The bundled windows folder contains the runtime. Do not build the kit or start Vite for a normal launch. Check the exit status and new dashboard path. For a user-specified browser use Check once from windows and open the verified result there. Read [the agent guide](tools/agent-guide.md) for verification, saved reports and follow-ups.
+
+The default workspace is [CyberGuard](START_HERE.md). Follow the [agent guide](tools/agent-guide.md). The review and its CLI never mount demo providers. Use src/main.tsx for the review entry, src/utils/deviceReview.ts, toolkitReview.ts and readHandoff.ts for local evidence, and the shared DeviceReview renderer. Do not send reports or summaries to services. The application rules for Firebase, routing, DashboardLayout and dataTransformers below apply to the archived simulation, which is not mounted.
+
 ## Stack
 
 React 18 + Vite 5 + TypeScript 5 + Tailwind CSS 3 + shadcn/ui (Radix) + React Router 6 +
@@ -50,7 +58,7 @@ features/hooks  →  services  →  config/types
   `bg-black`, or `bg-[#hex]` in a component — it breaks dark mode.
 - **Semantic meaning of the security palette:** `success` = low/resolved, `warning` = medium,
   `danger` = high/critical, `info` = informational/in-progress.
-- **Typography:** Poppins, loaded in `src/index.css`. Page title `text-3xl font-bold`,
+- **Typography:** Poppins when locally available, system fallback configured in `src/index.css`. Page title `text-3xl font-bold`,
   section heading `text-sm font-medium`, body `text-sm`, meta `text-xs text-muted-foreground`.
 - **Radius:** driven by `--radius` (0.75rem) — use `rounded-lg` / `rounded-md`.
 - **Surfaces:** `Card` from `ui/card`, or the `.glass` / `.glass-card` utilities from `index.css`.
@@ -85,3 +93,10 @@ with `type`, `priority`, and enough text for `NotificationItem` to route the cli
 ## When editing
 
 Keep each folder's `README.md` current: if you add a file, add its row to that folder's table.
+
+
+## Project planning workspace
+
+For a saved Windows device review use [the local agent guide](tools/agent-guide.md). The portable entry is `agent-dist/cyberguard.cjs`. Keep raw reports outside the web project. Never infer device identity, approval, or current state from a saved report.
+
+For project setup, the AI-agent defense direction, or staged feature work, read [project/AGENTS.md](project/AGENTS.md), then [project/CONTEXT.md](project/CONTEXT.md). Current status is [project/status.md](project/status.md). Existing code paths and the rules above remain authoritative. The project-local ICM copy and provenance are documented in [project/tools/README.md](project/tools/README.md).

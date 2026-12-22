@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local Agent Message Board notes and attachments
+.agent-board/
+/agent-dist/
