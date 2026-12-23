@@ -194,7 +194,7 @@ html:has([data-finding-dialog][open]) { overflow: hidden; }
 }
 .cg-charts { @apply grid gap-5; grid-template-columns:repeat(2,minmax(0,1fr)); }
 .cg-charts > div { @apply flex flex-col; }
-.cg-charts button { @apply mt-auto pt-3; }
+.cg-chart-action { @apply mt-auto inline-flex min-h-11 self-start items-center gap-2 rounded-md border bg-secondary px-4 text-sm font-semibold hover:bg-muted; }
 .cg-start { @apply border-l-4 border-l-primary; }
 .cg-stat button { transition:transform .16s; }
 .cg-stat button:hover { transform:translateY(-2px); }
@@ -241,10 +241,30 @@ html:has([data-finding-dialog][open]) { overflow: hidden; }
 }
 
 .cg-app a:is([href^="ms-settings:"],[href^="windowsdefender:"]):focus-visible { outline: 2px solid currentColor; }
-.cg-app .cg-charts dt button { padding: .25rem 0; margin:0; min-height: 2rem; }
-.cg-app [data-filter]:hover { text-decoration-thickness:2px; }
+.cg-chart-chip { @apply inline-flex min-h-11 items-center rounded-full border bg-secondary px-3 text-sm font-semibold hover:border-primary hover:bg-primary/10; }
+
 .cg-app #settings summary, .cg-app #coverage summary { list-style: none; }
 @media(max-width:520px){
   .cg-app :is(#settings,#coverage) :is(a,summary.flex) { flex-wrap:wrap; }
   .cg-app :is(#settings,#coverage) :is(a,summary.flex) > span:first-child { flex-basis:100%; }
+}
+
+.cg-protection-grid,.cg-check-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.75rem;
+}
+.cg-overview-tile {
+  @apply relative flex min-w-0 flex-col items-start gap-2 rounded-lg border bg-card p-3 text-left;
+}
+.cg-protection-grid .cg-overview-tile { @apply p-4 shadow-sm; }
+.cg-check-grid .cg-overview-tile { @apply bg-background; }
+button.cg-overview-tile { @apply hover:border-primary hover:bg-secondary; }
+.cg-app [data-detail-target] { scroll-margin-top:7rem; }
+.cg-app [data-detail-target]:focus { @apply bg-secondary outline outline-2 outline-primary; }
+@media (min-width:640px) {
+  .cg-check-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (min-width:1150px) {
+  .cg-protection-grid,.cg-check-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
 }

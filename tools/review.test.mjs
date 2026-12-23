@@ -279,8 +279,18 @@ test("review overview links only to available evidence and retains severity orde
   assert.match(root,/Finding breakdown/);
   assert.match(root,/Back to overview/);
   assert.doesNotMatch(root,/data-section-menu|Search installed apps/);
-  const targets=[...root.matchAll(/data-jump="([a-z]+)"/g)].map(match=>match[1]);
-  assert.deepEqual([...new Set(targets)].sort(),["coverage","findings","overview","settings","sources"]);
+  assert.match(root,/Windows protection/);
+  assert.match(root,/Check map/);
+  assert.match(root,/data-jump="setting-real-time-protection"/);
+  assert.match(root,/data-jump="setting-tamper-protection"/);
+  assert.match(root,/data-jump="check-osVolumeProtection"[^>]*>[^]*?Unverified/);
+  const targets=[...root.matchAll(/data-jump="([a-zA-Z-]+)"/g)].map(match=>match[1]);
+  const checks=JSON.parse(result.stdout).coverage;
+  for(const check of checks) {
+    assert.ok(targets.includes("check-"+check.key), check.key);
+    assert.ok(root.includes('id="check-'+check.key+'" data-detail-target="" data-status="'+check.status+'"'));
+  }
+  assert.deepEqual([...new Set(targets.filter(id=>!id.includes("-")))].sort(),["coverage","findings","overview","settings","sources"]);
   for(const id of targets) assert.equal(root.split(' id="'+id+'"').length,2);
   assert.doesNotMatch(root,/Desktop records|Packaged apps|Threat Trends|Security score/i);
   assert.ok(root.indexOf('data-finding="2"')<root.indexOf('data-finding="1"'));

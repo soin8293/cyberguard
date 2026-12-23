@@ -61,7 +61,7 @@ export default function WindowsAction({name,title,value}:{name:string;title?:str
   const contents=<>
     {title && <span className="flex-1 font-medium">{title}</span>}
     {value && <span className="font-semibold">{value}</span>}
-    <span className="inline-flex items-center gap-2 text-cyber-darkBlue font-medium underline underline-offset-4">
+    <span className="inline-flex items-center gap-2 rounded-md border bg-card px-3 py-1.5 text-cyber-darkBlue font-semibold">
       {uri?<>{title?"Open":"Open "+label}<ExternalLink size={15} aria-hidden/></>:<>View steps<ChevronDown size={15} aria-hidden/></>}
     </span>
   </>;

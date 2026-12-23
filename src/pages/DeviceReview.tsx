@@ -7,7 +7,7 @@ import { followUp, type Review } from "@/utils/toolkitReview";
 import ReviewEvidence from "./ReviewEvidence";
 import AgentRequest from "./AgentRequest";
 import ReviewNavigation from "./ReviewNavigation";
-import { FindingChart, CoverageSummary, ReviewMetrics } from "./ReviewOverview";
+import { CheckMap, FindingChart, CoverageSummary, ProtectionTiles, ReviewMetrics } from "./ReviewOverview";
 import InstalledApps from "./InstalledApps";
 
 export interface DeviceReviewProps { review: Review; onClose?:()=>void; interactive?:boolean }
@@ -60,6 +60,7 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
             <time dateTime={r.observedAt}>{captured} UTC</time>
           </div>
         </div>
+        <ProtectionTiles review={r} interactive={interactive}/>
         <ReviewMetrics review={r} interactive={interactive} settingCount={settings.length}/>
         {r.registrations && <p className="text-xs text-muted-foreground">Desktop and packaged app lists can overlap.</p>}
         {interactive && highlight && <Card className="cg-start flex flex-wrap items-center justify-between gap-3 p-5">
@@ -102,6 +103,7 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
           <FindingChart review={r} interactive={interactive}/>
           <CoverageSummary review={r} interactive={interactive}/>
         </div>
+        <CheckMap review={r} interactive={interactive}/>
       </header>
         <Card id="findings" data-section="" tabIndex={-1} className="min-w-0 overflow-hidden">
           <div className="bg-secondary text-foreground p-5">
@@ -134,7 +136,7 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
         <h2 className="flex items-center gap-2 font-semibold text-lg"><Settings2 size={20} aria-hidden/>Windows settings</h2>
         <p className="text-muted-foreground text-sm mt-1">This snapshot stays unchanged. {interactive && "Open launches Settings on the PC viewing this report. Choose Directions for the exact control if Windows opens a broader page or the browser blocks the link. Run CyberGuard again to refresh."}</p>
         {interactive?<div className="mt-4 grid md:grid-cols-2 gap-x-8">
-          {settings.map(([label,value])=><div key={label} className="border-t">
+          {settings.map(([label,value])=><div key={label} id={"setting-"+label.toLowerCase().replace(/ /g,"-")} data-detail-target="" tabIndex={-1} className="rounded-md border-t">
             <WindowsAction name={label} title={label} value={value}/>
           </div>)}
         </div>:        <dl className="mt-4 grid md:grid-cols-2 gap-x-10 text-sm">
@@ -153,7 +155,7 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
         <p className="text-muted-foreground text-sm mt-1">{limited.length>0 && "Partial means the check covers part of the area. It can succeed with limited scope. "}Unknown means the check could not establish a result.</p>
         {interactive && <button hidden data-reset-filter="" className="my-3 p-3 rounded-md bg-secondary font-semibold text-sm"/>}
         {interactive?<div className="grid md:grid-cols-2 gap-x-8 mt-4">
-          {r.coverage.map(check=><div key={check.key} data-status={check.status} className="border-t">
+          {r.coverage.map(check=><div key={check.key} id={"check-"+check.key} data-detail-target="" data-status={check.status} tabIndex={-1} className="rounded-md border-t">
             <WindowsAction name={check.key} title={check.name} value={check.status}/>
           </div>)}
         </div>:        <dl className="grid md:grid-cols-2 gap-x-10 text-sm mt-4">

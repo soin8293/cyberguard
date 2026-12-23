@@ -4,9 +4,11 @@ function showSection(id:string, record=true) {
   const target=document.getElementById(id);
   const group=target?.closest<HTMLElement>("[data-section]");
   if (!shell || !target || !group || !shell.contains(group)) return;
+  if (target.hasAttribute("data-detail-target")) filterPanel(group);
+  const fragment=target.hasAttribute("data-detail-target") ? id : group.id;
   const current=shell.querySelector<HTMLElement>("[data-nav][aria-current]")?.dataset.jump;
-  if (record && current!==group.id) {
-    try { history.pushState(null,"","#"+group.id); } catch { /* sandboxed local viewer */ }
+  if (record && (location.hash.slice(1) || current)!==fragment) {
+    try { history.pushState(null,"","#"+fragment); } catch { /* sandboxed local viewer */ }
   }
   const previous=document.getElementById(current||"overview");
   if (previous) previous.dataset.position=String(window.scrollY);
@@ -48,7 +50,7 @@ function filterPanel(panel:HTMLElement,filter?:string,label="") {
 
 function restoreView() {
   const id=location.hash.slice(1);
-  showSection(document.getElementById(id)?.matches("[data-section]")?id:"overview",false);
+  showSection(document.getElementById(id)?.matches("[data-section],[data-detail-target]")?id:"overview",false);
 }
 window.addEventListener("popstate",restoreView);
 if (document.querySelector(".cg-app") && location.hash) restoreView();
