@@ -1,13 +1,12 @@
 import WindowsAction, { findingRoute } from "./WindowsAction";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Monitor, Clock, ChevronDown, Fingerprint, Settings2, ClipboardCheck } from "lucide-react";
-import { Bot, X } from "lucide-react";
+import { Bot, ChevronDown, ClipboardCheck, Fingerprint, Settings2 } from "lucide-react";
 import { followUp, type Review } from "@/utils/toolkitReview";
 import ReviewEvidence from "./ReviewEvidence";
 import AgentRequest from "./AgentRequest";
 import ReviewNavigation from "./ReviewNavigation";
-import { CheckMap, FindingChart, CoverageSummary, ProtectionTiles, ReviewMetrics } from "./ReviewOverview";
+import { CheckMap, FindingDialog, FindingList, InstalledCounts, ProtectionReadings, overviewStatement } from "./ReviewOverview";
 import InstalledApps from "./InstalledApps";
 
 export interface DeviceReviewProps { review: Review; onClose?:()=>void; interactive?:boolean }
@@ -23,11 +22,11 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
     ["Task Scheduler history",c.taskHistory],["Security log enabled",c.securityLog]
   ] : [];
   const findings = [...r.findings].sort((a,b)=>Number(b.item===r.focus)-Number(a.item===r.focus));
-  const highlight = findings[0];
+  const statement=overviewStatement(r);
   const captured = new Date(r.observedAt).toLocaleString("en-US", {
     timeZone: "UTC", dateStyle: "medium", timeStyle: "medium"
   });
-  const labels = { review: "Review", high: "High", unknown: "Unknown" };
+  const labels = { review: "Needs review", high: "High", unknown: "Unknown" };
   const colors = { review: "bg-warning-subtle", high: "bg-danger-subtle", unknown: "bg-secondary" };
   const missing=r.coverage.filter(c=>c.status==="unknown");
   const limited=r.coverage.filter(c=>c.status==="partial");
@@ -46,64 +45,43 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
         <button data-jump="overview" className="text-sm font-semibold min-h-11 hover:underline">← Back to overview</button>
         {onClose && <button onClick={onClose} className="ml-auto text-sm font-medium min-h-11">Close report</button>}
       </div>}
-      <header id="overview" data-section="" tabIndex={-1} className="space-y-5">
-        <div className="flex flex-wrap items-center gap-3 justify-between">
-          <div className="min-w-0">
-            <h1 tabIndex={-1} className="text-2xl sm:text-3xl font-bold tracking-tight">Windows security overview</h1>
-            <div className={"flex items-center gap-2 text-sm mt-2 text-muted-foreground "}>
-              <Monitor size={16} aria-hidden className="shrink-0"/><b className="text-foreground break-all">{["My-PC","This-PC"].includes(r.device)?"Windows PC":r.device}</b>
-            </div>
-          </div>
-          <div className="text-sm space-y-1 text-muted-foreground">
-            <div className="flex gap-2 items-center font-semibold text-foreground"><Clock size={16} aria-hidden/>
-              {r.olderThanDayAtRender?"Historical snapshot · Over 24h old at review":"Saved snapshot"}</div>
-            <time dateTime={r.observedAt}>{captured} UTC</time>
-          </div>
-        </div>
-        <ProtectionTiles review={r} interactive={interactive}/>
-        <ReviewMetrics review={r} interactive={interactive} settingCount={settings.length}/>
-        {r.registrations && <p className="text-xs text-muted-foreground">Desktop and packaged app lists can overlap.</p>}
-        {interactive && highlight && <Card className="cg-start flex flex-wrap items-center justify-between gap-3 p-5">
-          <div>
-            <h2 className="text-sm font-semibold text-muted-foreground mb-1">{r.focus?"Agent follow-up · Item "+r.focus:"Start here"}</h2>
-            <p className="font-semibold">{highlight.title}</p>
-          </div>
-          <button type="button" aria-haspopup="dialog" data-open-finding={`finding-${highlight.item}`}
-            className="min-h-11 rounded-md bg-cyber-navy px-4 text-sm font-semibold text-background hover:opacity-90">
-            Open finding
-          </button>
-          <dialog data-finding-dialog="" aria-label="Finding details"
-            className="m-auto w-[min(36rem,92vw)] max-h-[85dvh] overflow-auto rounded-lg bg-card text-card-foreground shadow-xl backdrop:bg-cyber-navy/60">
-            <form method="dialog" className="sticky top-0 z-10 flex items-center justify-between bg-cyber-navy text-background px-4 py-2">
-              <button className="min-h-11 text-sm font-semibold hover:underline">← Back to overview</button>
-              <button aria-label="Close finding" className="p-3"><X size={18} aria-hidden/></button>
-            </form>
-            <div data-finding-body="" className="break-words"/>
-          </dialog>
-        </Card>}
-        {gaps.length>0 && <Card className="border-l-4 border-l-warning p-4 text-sm">
-          <p className="font-semibold">Could not verify {gaps.join(", ")}</p>
-          <details className="mt-2 group/help">
-            <summary className="flex items-center gap-2 cursor-pointer font-medium text-cyber-darkBlue min-h-11">
-              How to check this <ChevronDown size={16} className="group-open/help:rotate-180"/>
-            </summary>
-            <div className="space-y-3 leading-relaxed">
-              <p>Windows may limit access, or a source may be unavailable. An unknown result does not mean protection is off. Keep CyberGuard in a standard session.</p>
-              {missing.some(c=>c.key==="osVolumeProtection") && <p>Open Start and search for Manage BitLocker or Device encryption. Look for the status of your Windows drive. If the status is hidden, leave it unverified. Never share a recovery key.</p>}
-              {gaps.length>missing.length && <p>Compare the list with Settings → Apps → Installed apps in the same Windows account. Portable apps and other accounts can be missing.</p>}
-              {interactive && <button data-jump="coverage" className="underline font-medium">Review Windows checks</button>}
-              <details className="rounded-md bg-secondary p-3">
-                <summary className="cursor-pointer font-semibold">Ask my agent to investigate</summary>
-                <AgentRequest interactive={interactive} request={`Review my local CyberGuard snapshot from ${r.observedAt}. Help me verify these missing results: ${gaps.join(", ")}. Check the saved evidence first. Explain whether a setup step, access restriction or unavailable source is supported by the evidence. Give manual steps and propose the smallest next check. Do not elevate, collect new data, change settings, request recovery keys or upload files.`}/>
-              </details>
-            </div>
-          </details>
-        </Card>}
-        <div className="cg-charts">
-          <FindingChart review={r} interactive={interactive}/>
-          <CoverageSummary review={r} interactive={interactive}/>
+      <header id="overview" data-section="" tabIndex={-1} className="cg-overview">
+        <div className="cg-lead">
+          <h1 tabIndex={-1}>{statement.listed} {statement.gap && <span>{statement.gap}</span>}</h1>
+          <p>
+            Windows security overview of <b>{["My-PC","This-PC"].includes(r.device)?"this Windows PC":r.device}</b>.
+            {" "}{r.olderThanDayAtRender?"Historical snapshot, over 24 hours old when opened,":"Saved snapshot"} from <time dateTime={r.observedAt}>{captured} UTC</time>.
+          </p>
         </div>
         <CheckMap review={r} interactive={interactive}/>
+        <div className="cg-columns">
+          <div className="cg-stack">
+            <FindingList review={r} findings={findings} interactive={interactive}/>
+            {gaps.length>0 && <section className="cg-gap">
+              <p className="font-semibold">Could not verify {gaps.join(", ")}</p>
+              <details className="mt-2 group/help">
+                <summary className="flex items-center gap-2 cursor-pointer font-medium text-cyber-darkBlue min-h-11">
+                  How to check this <ChevronDown size={16} className="group-open/help:rotate-180"/>
+                </summary>
+                <div className="space-y-3 leading-relaxed">
+                  <p>Windows may limit access, or a source may be unavailable. An unknown result does not mean protection is off. Keep CyberGuard in a standard session.</p>
+                  {missing.some(c=>c.key==="osVolumeProtection") && <p>Open Start and search for Manage BitLocker or Device encryption. Look for the status of your Windows drive. If the status is hidden, leave it unverified. Never share a recovery key.</p>}
+                  {gaps.length>missing.length && <p>Compare the list with Settings → Apps → Installed apps in the same Windows account. Portable apps and other accounts can be missing.</p>}
+                  {interactive && <button data-jump="coverage" className="underline font-medium">Review Windows checks</button>}
+                  <details className="rounded-md bg-secondary p-3">
+                    <summary className="cursor-pointer font-semibold">Ask my agent to investigate</summary>
+                    <AgentRequest interactive={interactive} request={`Review my local CyberGuard snapshot from ${r.observedAt}. Help me verify these missing results: ${gaps.join(", ")}. Check the saved evidence first. Explain whether a setup step, access restriction or unavailable source is supported by the evidence. Give manual steps and propose the smallest next check. Do not elevate, collect new data, change settings, request recovery keys or upload files.`}/>
+                  </details>
+                </div>
+              </details>
+            </section>}
+          </div>
+          <div className="cg-stack">
+            <ProtectionReadings review={r} interactive={interactive} settingCount={settings.length}/>
+            <InstalledCounts review={r} interactive={interactive}/>
+          </div>
+        </div>
+        {interactive && findings.length>0 && <FindingDialog/>}
       </header>
         <Card id="findings" data-section="" tabIndex={-1} className="min-w-0 overflow-hidden">
           <div className="bg-secondary text-foreground p-5">
@@ -162,7 +140,7 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
           {r.coverage.map(check=><div key={check.key} className="flex justify-between items-center gap-2 py-3 border-t">
             <dt>{check.name}</dt>
             <dd className="flex gap-2 items-center font-medium capitalize">
-              <span className={"shrink-0 w-3 h-3 rounded-sm "+({complete:"bg-primary",partial:"bg-cyber-lightBlue",unknown:"bg-cyber-gray"})[check.status]}/>
+              <i aria-hidden data-mark={check.status}/>
               {check.status}
             </dd>
           </div>)}

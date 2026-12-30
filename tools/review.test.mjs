@@ -298,8 +298,15 @@ test("review overview links only to available evidence and retains severity orde
   assert.match(root,/data-finding-dialog=""[\s\S]*Back to overview/);
   assert.match(root,/<details id="finding-2" data-finding="2"/);
   const summary=JSON.parse(result.stdout);
-  const chart=[...root.matchAll(/<circle [^>]*pathLength="100"[^>]*>/g)];
-  assert.equal(chart.length,summary.coverage.length);
+  const map=root.split('class="cg-map"')[1].split('class="cg-map-key"')[0];
+  const nodes=new Map([...map.matchAll(/data-jump="check-([^"]+)"([^]*?)<\/button>/g)].map(match=>[match[1],match[2]]));
+  assert.equal(nodes.size,summary.coverage.length);
+  for(const check of summary.coverage) assert.match(nodes.get(check.key),new RegExp('data-mark="'+check.status+'"'),check.key);
+  assert.match(nodes.get("tcpListeners"),/1 finding</);
+  assert.equal([...map.matchAll(/class="cg-pin/g)].length,1);
+  assert.match(root,/1 finding could not be placed on the map/);
+  for(const [profile,value] of [["Domain","Unknown"],["Private","Unknown"],["Public","On"]])
+    assert.match(nodes.get("firewall"),new RegExp('data-wall="'+value+'"><span>'+profile+'<'));
   for(const [status,label] of [["complete","Complete"],["partial","Partial"],["unknown","Unknown"]]){
     const count=summary.coverage.filter(check=>check.status===status).length;
     assert.match(root,new RegExp(label+'(?:</button>)?<\\/dt><dd[^>]*>'+count+'<\\/dd>'));

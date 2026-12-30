@@ -4104,7 +4104,7 @@ var require_lucide_react = __commonJS({
       ["path", { d: "M11 8h7", key: "djye34" }],
       ["path", { d: "M11 12h10", key: "1438ji" }]
     ]);
-    var ArrowDownRight2 = createLucideIcon("ArrowDownRight", [
+    var ArrowDownRight = createLucideIcon("ArrowDownRight", [
       ["path", { d: "m7 7 10 10", key: "1fmybs" }],
       ["path", { d: "M17 7v10H7", key: "6fjiku" }]
     ]);
@@ -5280,7 +5280,7 @@ var require_lucide_react = __commonJS({
       ["path", { d: "m3.3 7 8.7 5 8.7-5", key: "g66t2b" }],
       ["path", { d: "M12 22V12", key: "d0xqtd" }]
     ]);
-    var Boxes5 = createLucideIcon("Boxes", [
+    var Boxes4 = createLucideIcon("Boxes", [
       [
         "path",
         {
@@ -5397,7 +5397,7 @@ var require_lucide_react = __commonJS({
       ["path", { d: "M6 18a4 4 0 0 1-1.967-.516", key: "2e4loj" }],
       ["path", { d: "M19.967 17.484A4 4 0 0 1 18 18", key: "159ez6" }]
     ]);
-    var BrickWall2 = createLucideIcon("BrickWall", [
+    var BrickWall = createLucideIcon("BrickWall", [
       ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", key: "afitv7" }],
       ["path", { d: "M12 9v6", key: "199k2o" }],
       ["path", { d: "M16 15v6", key: "8rj2es" }],
@@ -6513,7 +6513,7 @@ var require_lucide_react = __commonJS({
       ["path", { d: "m12.4 3.4 3.1 4", key: "6hsd6n" }],
       ["path", { d: "M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z", key: "ltgou9" }]
     ]);
-    var ClipboardCheck4 = createLucideIcon("ClipboardCheck", [
+    var ClipboardCheck3 = createLucideIcon("ClipboardCheck", [
       ["rect", { width: "8", height: "4", x: "8", y: "2", rx: "1", ry: "1", key: "tgr4d6" }],
       [
         "path",
@@ -6708,7 +6708,7 @@ var require_lucide_react = __commonJS({
       ["path", { d: "m14 18 4-4 4 4", key: "ftkppy" }],
       ["path", { d: "M18 22v-8", key: "su0gjh" }]
     ]);
-    var Clock13 = createLucideIcon("Clock", [
+    var Clock = createLucideIcon("Clock", [
       ["circle", { cx: "12", cy: "12", r: "10", key: "1mglay" }],
       ["polyline", { points: "12 6 12 12 16 14", key: "68esgv" }]
     ]);
@@ -9537,7 +9537,7 @@ var require_lucide_react = __commonJS({
       ["path", { d: "M6 18h.01", key: "uhywen" }],
       ["path", { d: "M10 18h.01", key: "h775k" }]
     ]);
-    var HardDrive2 = createLucideIcon("HardDrive", [
+    var HardDrive = createLucideIcon("HardDrive", [
       ["line", { x1: "22", x2: "2", y1: "12", y2: "12", key: "1y58io" }],
       [
         "path",
@@ -10518,7 +10518,7 @@ var require_lucide_react = __commonJS({
       ["path", { d: "M16 12H3", key: "1a2rj7" }],
       ["path", { d: "M16 6H3", key: "1wxfjs" }]
     ]);
-    var ListChecks2 = createLucideIcon("ListChecks", [
+    var ListChecks = createLucideIcon("ListChecks", [
       ["path", { d: "m3 17 2 2 4-4", key: "1jhpwq" }],
       ["path", { d: "m3 7 2 2 4-4", key: "1obspn" }],
       ["path", { d: "M13 6h8", key: "15sg57" }],
@@ -10687,7 +10687,7 @@ var require_lucide_react = __commonJS({
       ["rect", { width: "18", height: "12", x: "3", y: "10", rx: "2", key: "l0tzu3" }],
       ["path", { d: "M7 10V7a5 5 0 0 1 9.33-2.5", key: "car5b7" }]
     ]);
-    var LockKeyhole3 = createLucideIcon("LockKeyhole", [
+    var LockKeyhole2 = createLucideIcon("LockKeyhole", [
       ["circle", { cx: "12", cy: "16", r: "1", key: "1au0dj" }],
       ["rect", { x: "3", y: "10", width: "18", height: "12", rx: "2", key: "6s8ecr" }],
       ["path", { d: "M7 10V7a5 5 0 0 1 10 0v3", key: "1pqi11" }]
@@ -11417,7 +11417,7 @@ var require_lucide_react = __commonJS({
       ["path", { d: "M12 17v4", key: "1riwvh" }],
       ["path", { d: "M8 21h8", key: "1ev6f3" }]
     ]);
-    var Monitor3 = createLucideIcon("Monitor", [
+    var Monitor = createLucideIcon("Monitor", [
       ["rect", { width: "20", height: "14", x: "2", y: "3", rx: "2", key: "48i651" }],
       ["line", { x1: "8", x2: "16", y1: "21", y2: "21", key: "1svkeh" }],
       ["line", { x1: "12", x2: "12", y1: "17", y2: "21", key: "vw1qmm" }]
@@ -13591,7 +13591,7 @@ var require_lucide_react = __commonJS({
       ["line", { x1: "6", x2: "6.01", y1: "6", y2: "6", key: "16zg32" }],
       ["line", { x1: "6", x2: "6.01", y1: "18", y2: "18", key: "nzw8ys" }]
     ]);
-    var Settings24 = createLucideIcon("Settings2", [
+    var Settings23 = createLucideIcon("Settings2", [
       ["path", { d: "M20 7h-9", key: "3s1dr2" }],
       ["path", { d: "M14 17H5", key: "gfn3mx" }],
       ["circle", { cx: "17", cy: "17", r: "3", key: "18b49y" }],
@@ -13667,7 +13667,7 @@ var require_lucide_react = __commonJS({
       ],
       ["path", { d: "m4.243 5.21 14.39 12.472", key: "1c9a7c" }]
     ]);
-    var ShieldCheck3 = createLucideIcon("ShieldCheck", [
+    var ShieldCheck2 = createLucideIcon("ShieldCheck", [
       [
         "path",
         {
@@ -16397,7 +16397,7 @@ var require_lucide_react = __commonJS({
       ArrowDownFromLine,
       ArrowDownLeft,
       ArrowDownNarrowWide,
-      ArrowDownRight: ArrowDownRight2,
+      ArrowDownRight,
       ArrowDownToDot,
       ArrowDownToLine,
       ArrowDownUp,
@@ -16538,13 +16538,13 @@ var require_lucide_react = __commonJS({
       BotMessageSquare,
       BotOff,
       Box,
-      Boxes: Boxes5,
+      Boxes: Boxes4,
       Braces,
       Brackets,
       Brain,
       BrainCircuit,
       BrainCog,
-      BrickWall: BrickWall2,
+      BrickWall,
       Briefcase,
       BriefcaseBusiness,
       BriefcaseConveyorBelt,
@@ -16697,7 +16697,7 @@ var require_lucide_react = __commonJS({
       Citrus,
       Clapperboard,
       Clipboard,
-      ClipboardCheck: ClipboardCheck4,
+      ClipboardCheck: ClipboardCheck3,
       ClipboardCopy,
       ClipboardList: ClipboardList2,
       ClipboardMinus,
@@ -16707,7 +16707,7 @@ var require_lucide_react = __commonJS({
       ClipboardPlus,
       ClipboardType,
       ClipboardX,
-      Clock: Clock13,
+      Clock,
       Clock1,
       Clock10,
       Clock11,
@@ -17050,7 +17050,7 @@ var require_lucide_react = __commonJS({
       HandMetal,
       HandPlatter,
       Handshake,
-      HardDrive: HardDrive2,
+      HardDrive,
       HardDriveDownload,
       HardDriveUpload,
       HardHat,
@@ -17157,7 +17157,7 @@ var require_lucide_react = __commonJS({
       Linkedin,
       List,
       ListCheck,
-      ListChecks: ListChecks2,
+      ListChecks,
       ListCollapse,
       ListEnd,
       ListFilter,
@@ -17178,7 +17178,7 @@ var require_lucide_react = __commonJS({
       LocateFixed,
       LocateOff,
       Lock,
-      LockKeyhole: LockKeyhole3,
+      LockKeyhole: LockKeyhole2,
       LockKeyholeOpen,
       LockOpen,
       LogIn,
@@ -17261,7 +17261,7 @@ var require_lucide_react = __commonJS({
       Minimize,
       Minimize2,
       Minus,
-      Monitor: Monitor3,
+      Monitor,
       MonitorCheck,
       MonitorCog,
       MonitorDot,
@@ -17529,7 +17529,7 @@ var require_lucide_react = __commonJS({
       ServerCrash,
       ServerOff,
       Settings,
-      Settings2: Settings24,
+      Settings2: Settings23,
       Shapes,
       Share,
       Share2,
@@ -17538,7 +17538,7 @@ var require_lucide_react = __commonJS({
       Shield,
       ShieldAlert,
       ShieldBan,
-      ShieldCheck: ShieldCheck3,
+      ShieldCheck: ShieldCheck2,
       ShieldEllipsis,
       ShieldHalf,
       ShieldMinus,
@@ -18037,12 +18037,12 @@ var require_lucide_react = __commonJS({
     exports2.ArrowDownLeftSquareIcon = SquareArrowDownLeft;
     exports2.ArrowDownNarrowWide = ArrowDownNarrowWide;
     exports2.ArrowDownNarrowWideIcon = ArrowDownNarrowWide;
-    exports2.ArrowDownRight = ArrowDownRight2;
+    exports2.ArrowDownRight = ArrowDownRight;
     exports2.ArrowDownRightFromCircle = CircleArrowOutDownRight;
     exports2.ArrowDownRightFromCircleIcon = CircleArrowOutDownRight;
     exports2.ArrowDownRightFromSquare = SquareArrowOutDownRight;
     exports2.ArrowDownRightFromSquareIcon = SquareArrowOutDownRight;
-    exports2.ArrowDownRightIcon = ArrowDownRight2;
+    exports2.ArrowDownRightIcon = ArrowDownRight;
     exports2.ArrowDownRightSquare = SquareArrowDownRight;
     exports2.ArrowDownRightSquareIcon = SquareArrowDownRight;
     exports2.ArrowDownSquare = SquareArrowDown;
@@ -18383,8 +18383,8 @@ var require_lucide_react = __commonJS({
     exports2.BoxIcon = Box;
     exports2.BoxSelect = SquareDashed;
     exports2.BoxSelectIcon = SquareDashed;
-    exports2.Boxes = Boxes5;
-    exports2.BoxesIcon = Boxes5;
+    exports2.Boxes = Boxes4;
+    exports2.BoxesIcon = Boxes4;
     exports2.Braces = Braces;
     exports2.BracesIcon = Braces;
     exports2.Brackets = Brackets;
@@ -18395,8 +18395,8 @@ var require_lucide_react = __commonJS({
     exports2.BrainCog = BrainCog;
     exports2.BrainCogIcon = BrainCog;
     exports2.BrainIcon = Brain;
-    exports2.BrickWall = BrickWall2;
-    exports2.BrickWallIcon = BrickWall2;
+    exports2.BrickWall = BrickWall;
+    exports2.BrickWallIcon = BrickWall;
     exports2.Briefcase = Briefcase;
     exports2.BriefcaseBusiness = BriefcaseBusiness;
     exports2.BriefcaseBusinessIcon = BriefcaseBusiness;
@@ -18728,8 +18728,8 @@ var require_lucide_react = __commonJS({
     exports2.Clapperboard = Clapperboard;
     exports2.ClapperboardIcon = Clapperboard;
     exports2.Clipboard = Clipboard;
-    exports2.ClipboardCheck = ClipboardCheck4;
-    exports2.ClipboardCheckIcon = ClipboardCheck4;
+    exports2.ClipboardCheck = ClipboardCheck3;
+    exports2.ClipboardCheckIcon = ClipboardCheck3;
     exports2.ClipboardCopy = ClipboardCopy;
     exports2.ClipboardCopyIcon = ClipboardCopy;
     exports2.ClipboardEdit = ClipboardPen;
@@ -18753,7 +18753,7 @@ var require_lucide_react = __commonJS({
     exports2.ClipboardTypeIcon = ClipboardType;
     exports2.ClipboardX = ClipboardX;
     exports2.ClipboardXIcon = ClipboardX;
-    exports2.Clock = Clock13;
+    exports2.Clock = Clock;
     exports2.Clock1 = Clock1;
     exports2.Clock10 = Clock10;
     exports2.Clock10Icon = Clock10;
@@ -18784,7 +18784,7 @@ var require_lucide_react = __commonJS({
     exports2.ClockArrowDownIcon = ClockArrowDown;
     exports2.ClockArrowUp = ClockArrowUp;
     exports2.ClockArrowUpIcon = ClockArrowUp;
-    exports2.ClockIcon = Clock13;
+    exports2.ClockIcon = Clock;
     exports2.Cloud = Cloud;
     exports2.CloudAlert = CloudAlert;
     exports2.CloudAlertIcon = CloudAlert;
@@ -19511,10 +19511,10 @@ var require_lucide_react = __commonJS({
     exports2.HandPlatterIcon = HandPlatter;
     exports2.Handshake = Handshake;
     exports2.HandshakeIcon = Handshake;
-    exports2.HardDrive = HardDrive2;
+    exports2.HardDrive = HardDrive;
     exports2.HardDriveDownload = HardDriveDownload;
     exports2.HardDriveDownloadIcon = HardDriveDownload;
-    exports2.HardDriveIcon = HardDrive2;
+    exports2.HardDriveIcon = HardDrive;
     exports2.HardDriveUpload = HardDriveUpload;
     exports2.HardDriveUploadIcon = HardDriveUpload;
     exports2.HardHat = HardHat;
@@ -19751,8 +19751,8 @@ var require_lucide_react = __commonJS({
     exports2.List = List;
     exports2.ListCheck = ListCheck;
     exports2.ListCheckIcon = ListCheck;
-    exports2.ListChecks = ListChecks2;
-    exports2.ListChecksIcon = ListChecks2;
+    exports2.ListChecks = ListChecks;
+    exports2.ListChecksIcon = ListChecks;
     exports2.ListCollapse = ListCollapse;
     exports2.ListCollapseIcon = ListCollapse;
     exports2.ListEnd = ListEnd;
@@ -19796,8 +19796,8 @@ var require_lucide_react = __commonJS({
     exports2.LocateOffIcon = LocateOff;
     exports2.Lock = Lock;
     exports2.LockIcon = Lock;
-    exports2.LockKeyhole = LockKeyhole3;
-    exports2.LockKeyholeIcon = LockKeyhole3;
+    exports2.LockKeyhole = LockKeyhole2;
+    exports2.LockKeyholeIcon = LockKeyhole2;
     exports2.LockKeyholeOpen = LockKeyholeOpen;
     exports2.LockKeyholeOpenIcon = LockKeyholeOpen;
     exports2.LockOpen = LockOpen;
@@ -19895,7 +19895,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideArrowDownLeftFromSquare = SquareArrowOutDownLeft;
     exports2.LucideArrowDownLeftSquare = SquareArrowDownLeft;
     exports2.LucideArrowDownNarrowWide = ArrowDownNarrowWide;
-    exports2.LucideArrowDownRight = ArrowDownRight2;
+    exports2.LucideArrowDownRight = ArrowDownRight;
     exports2.LucideArrowDownRightFromCircle = CircleArrowOutDownRight;
     exports2.LucideArrowDownRightFromSquare = SquareArrowOutDownRight;
     exports2.LucideArrowDownRightSquare = SquareArrowDownRight;
@@ -20068,13 +20068,13 @@ var require_lucide_react = __commonJS({
     exports2.LucideBotOff = BotOff;
     exports2.LucideBox = Box;
     exports2.LucideBoxSelect = SquareDashed;
-    exports2.LucideBoxes = Boxes5;
+    exports2.LucideBoxes = Boxes4;
     exports2.LucideBraces = Braces;
     exports2.LucideBrackets = Brackets;
     exports2.LucideBrain = Brain;
     exports2.LucideBrainCircuit = BrainCircuit;
     exports2.LucideBrainCog = BrainCog;
-    exports2.LucideBrickWall = BrickWall2;
+    exports2.LucideBrickWall = BrickWall;
     exports2.LucideBriefcase = Briefcase;
     exports2.LucideBriefcaseBusiness = BriefcaseBusiness;
     exports2.LucideBriefcaseConveyorBelt = BriefcaseConveyorBelt;
@@ -20241,7 +20241,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideCitrus = Citrus;
     exports2.LucideClapperboard = Clapperboard;
     exports2.LucideClipboard = Clipboard;
-    exports2.LucideClipboardCheck = ClipboardCheck4;
+    exports2.LucideClipboardCheck = ClipboardCheck3;
     exports2.LucideClipboardCopy = ClipboardCopy;
     exports2.LucideClipboardEdit = ClipboardPen;
     exports2.LucideClipboardList = ClipboardList2;
@@ -20253,7 +20253,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideClipboardSignature = ClipboardPenLine;
     exports2.LucideClipboardType = ClipboardType;
     exports2.LucideClipboardX = ClipboardX;
-    exports2.LucideClock = Clock13;
+    exports2.LucideClock = Clock;
     exports2.LucideClock1 = Clock1;
     exports2.LucideClock10 = Clock10;
     exports2.LucideClock11 = Clock11;
@@ -20632,7 +20632,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideHandMetal = HandMetal;
     exports2.LucideHandPlatter = HandPlatter;
     exports2.LucideHandshake = Handshake;
-    exports2.LucideHardDrive = HardDrive2;
+    exports2.LucideHardDrive = HardDrive;
     exports2.LucideHardDriveDownload = HardDriveDownload;
     exports2.LucideHardDriveUpload = HardDriveUpload;
     exports2.LucideHardHat = HardHat;
@@ -20752,7 +20752,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideLinkedin = Linkedin;
     exports2.LucideList = List;
     exports2.LucideListCheck = ListCheck;
-    exports2.LucideListChecks = ListChecks2;
+    exports2.LucideListChecks = ListChecks;
     exports2.LucideListCollapse = ListCollapse;
     exports2.LucideListEnd = ListEnd;
     exports2.LucideListFilter = ListFilter;
@@ -20774,7 +20774,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideLocateFixed = LocateFixed;
     exports2.LucideLocateOff = LocateOff;
     exports2.LucideLock = Lock;
-    exports2.LucideLockKeyhole = LockKeyhole3;
+    exports2.LucideLockKeyhole = LockKeyhole2;
     exports2.LucideLockKeyholeOpen = LockKeyholeOpen;
     exports2.LucideLockOpen = LockOpen;
     exports2.LucideLogIn = LogIn;
@@ -20862,7 +20862,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideMinus = Minus;
     exports2.LucideMinusCircle = CircleMinus;
     exports2.LucideMinusSquare = SquareMinus;
-    exports2.LucideMonitor = Monitor3;
+    exports2.LucideMonitor = Monitor;
     exports2.LucideMonitorCheck = MonitorCheck;
     exports2.LucideMonitorCog = MonitorCog;
     exports2.LucideMonitorDot = MonitorDot;
@@ -21172,7 +21172,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideServerCrash = ServerCrash;
     exports2.LucideServerOff = ServerOff;
     exports2.LucideSettings = Settings;
-    exports2.LucideSettings2 = Settings24;
+    exports2.LucideSettings2 = Settings23;
     exports2.LucideShapes = Shapes;
     exports2.LucideShare = Share;
     exports2.LucideShare2 = Share2;
@@ -21181,7 +21181,7 @@ var require_lucide_react = __commonJS({
     exports2.LucideShield = Shield;
     exports2.LucideShieldAlert = ShieldAlert;
     exports2.LucideShieldBan = ShieldBan;
-    exports2.LucideShieldCheck = ShieldCheck3;
+    exports2.LucideShieldCheck = ShieldCheck2;
     exports2.LucideShieldClose = ShieldX;
     exports2.LucideShieldEllipsis = ShieldEllipsis;
     exports2.LucideShieldHalf = ShieldHalf;
@@ -21711,7 +21711,7 @@ var require_lucide_react = __commonJS({
     exports2.MinusIcon = Minus;
     exports2.MinusSquare = SquareMinus;
     exports2.MinusSquareIcon = SquareMinus;
-    exports2.Monitor = Monitor3;
+    exports2.Monitor = Monitor;
     exports2.MonitorCheck = MonitorCheck;
     exports2.MonitorCheckIcon = MonitorCheck;
     exports2.MonitorCog = MonitorCog;
@@ -21720,7 +21720,7 @@ var require_lucide_react = __commonJS({
     exports2.MonitorDotIcon = MonitorDot;
     exports2.MonitorDown = MonitorDown;
     exports2.MonitorDownIcon = MonitorDown;
-    exports2.MonitorIcon = Monitor3;
+    exports2.MonitorIcon = Monitor;
     exports2.MonitorOff = MonitorOff;
     exports2.MonitorOffIcon = MonitorOff;
     exports2.MonitorPause = MonitorPause;
@@ -22330,8 +22330,8 @@ var require_lucide_react = __commonJS({
     exports2.ServerOff = ServerOff;
     exports2.ServerOffIcon = ServerOff;
     exports2.Settings = Settings;
-    exports2.Settings2 = Settings24;
-    exports2.Settings2Icon = Settings24;
+    exports2.Settings2 = Settings23;
+    exports2.Settings2Icon = Settings23;
     exports2.SettingsIcon = Settings;
     exports2.Shapes = Shapes;
     exports2.ShapesIcon = Shapes;
@@ -22348,8 +22348,8 @@ var require_lucide_react = __commonJS({
     exports2.ShieldAlertIcon = ShieldAlert;
     exports2.ShieldBan = ShieldBan;
     exports2.ShieldBanIcon = ShieldBan;
-    exports2.ShieldCheck = ShieldCheck3;
-    exports2.ShieldCheckIcon = ShieldCheck3;
+    exports2.ShieldCheck = ShieldCheck2;
+    exports2.ShieldCheckIcon = ShieldCheck2;
     exports2.ShieldClose = ShieldX;
     exports2.ShieldCloseIcon = ShieldX;
     exports2.ShieldEllipsis = ShieldEllipsis;
@@ -25826,7 +25826,6 @@ function Badge({ className, variant, ...props }) {
 
 // src/pages/DeviceReview.tsx
 var import_lucide_react7 = __toESM(require_lucide_react(), 1);
-var import_lucide_react8 = __toESM(require_lucide_react(), 1);
 
 // node_modules/zod/lib/index.mjs
 var util;
@@ -29861,8 +29860,8 @@ function decodeMode(input, labels) {
 function projectDevice(raw, alias, sha256, now) {
   const data = report.extend({ synthetic: z.literal(false).optional() }).parse(raw);
   const device = z.string().regex(/^[A-Za-z0-9][A-Za-z0-9._-]{0,39}$/).parse(alias);
-  const observed = Date.parse(data.observedAt);
-  if (!Number.isFinite(observed) || observed > now || Object.keys(data.checks).length !== Object.keys(checks).length)
+  const observed2 = Date.parse(data.observedAt);
+  if (!Number.isFinite(observed2) || observed2 > now || Object.keys(data.checks).length !== Object.keys(checks).length)
     throw new Error("Invalid time or check count");
   const coverage = Object.entries(checks).map(([key, name]) => {
     const result = data.checks[key];
@@ -30071,12 +30070,12 @@ function readCase(file, native, now) {
   validateCaseTime(combined, Date.parse(native.observedAt), now);
   return combined;
 }
-function validateCaseTime(result, observed, now) {
+function validateCaseTime(result, observed2, now) {
   const time = Date.parse(result.createdAtUtc);
-  if (time < observed || time > now) throw new Error("case");
+  if (time < observed2 || time > now) throw new Error("case");
   if (result.supportedApps?.status === "succeeded") {
     const captured = Date.parse(result.supportedApps.observedAtUtc);
-    if (captured > time || captured < observed) throw new Error("case");
+    if (captured > time || captured < observed2) throw new Error("case");
   }
 }
 function readPlan(file, native, now) {
@@ -30308,176 +30307,197 @@ function ReviewNavigation({ review }) {
 // src/pages/ReviewOverview.tsx
 var import_lucide_react5 = __toESM(require_lucide_react(), 1);
 var import_jsx_runtime7 = __toESM(require_jsx_runtime(), 1);
-function ReviewMetrics({ review: r2, interactive, settingCount }) {
-  const apps = r2.registrations;
-  const metrics = [
-    { label: "Findings", value: r2.findings.length, icon: import_lucide_react5.ListChecks, tone: r2.findings.some((item) => item.level === "high") ? "bg-danger-subtle" : r2.findings.length ? "bg-warning-subtle" : "bg-secondary", target: "findings" },
-    { label: "Windows settings", value: settingCount, icon: import_lucide_react5.Settings2, tone: "bg-info-subtle", target: "settings" },
-    ...apps ? [
-      { label: "Desktop records", value: apps.desktopStatus === "unknown" ? "Unknown" : apps.desktop.length, icon: import_lucide_react5.Monitor, tone: "bg-secondary", target: "desktop" },
-      { label: "Packaged apps", value: apps.packageStatus === "unknown" ? "Unknown" : apps.packages.length, icon: import_lucide_react5.Boxes, tone: "bg-secondary", target: "packages" }
-    ] : []
-  ];
-  return /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: apps ? "grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4" : "grid grid-cols-2 gap-3 sm:gap-4", children: metrics.map(({ label, value, icon: Icon, tone, target }) => {
-    const contents = /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(import_jsx_runtime7.Fragment, { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "flex justify-between items-center gap-1", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "inline-flex p-2 rounded-lg text-cyber-navy " + tone, children: /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(Icon, { size: 18, "aria-hidden": true }) }),
-        interactive && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.ArrowDownRight, { className: "text-muted-foreground", size: 18, "aria-hidden": true })
-      ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "block my-1 font-bold tracking-tight " + (typeof value === "number" ? "text-3xl" : "text-lg"), children: value }),
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "block text-sm font-medium text-muted-foreground", children: label })
-    ] });
-    return /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(Card, { className: "cg-stat min-w-0", children: interactive ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { "data-jump": target, type: "button", className: "block w-full h-full text-left p-3 sm:p-4 rounded-lg hover:bg-secondary", children: contents }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "p-4", children: contents }) }, label);
-  }) });
+var levels = { high: "High", review: "Needs review", unknown: "Unknown" };
+var states = { complete: "Complete", partial: "Partial", unknown: "Unknown" };
+var plural = (count2, word) => count2 + " " + word + (count2 === 1 ? "" : "s");
+var settingChecks = /* @__PURE__ */ new Map([
+  ["Public firewall drop logging", "firewall"],
+  ["Unwanted app protection", "defender"],
+  ["Task Scheduler history", "eventLogAvailability"]
+]);
+function findingCheck(finding) {
+  const route2 = findingRoute(finding.id);
+  return route2 && (settingChecks.get(route2) ?? route2);
 }
-var states = [
-  ["complete", "Complete", "text-primary", "bg-success-subtle"],
-  ["partial", "Partial", "text-cyber-lightBlue", "bg-info-subtle"],
-  ["unknown", "Unknown", "text-muted-foreground", "bg-secondary"]
+function observed(review, name) {
+  return review.observations.find((item) => item.name === name)?.value ?? "Unknown";
+}
+function firewallProfiles(review) {
+  return ["Domain", "Private", "Public"].map((name) => ({ name, value: observed(review, name + " firewall") }));
+}
+function overviewStatement({ findings, coverage }) {
+  const high = findings.filter((f) => f.level === "high").length;
+  const rest = findings.length - high;
+  const unknown = findings.filter((f) => f.level === "unknown").length;
+  const listed = !findings.length ? "No findings listed" : high ? plural(high, "high-priority finding") + (rest ? " and " + rest + " more listed" : "") : unknown === 0 ? plural(rest, "finding") + " to review" : plural(findings.length, "finding") + " listed";
+  const unread = coverage.filter((c) => c.status === "unknown");
+  const gap = !unread.length ? "" : unread.length === 1 ? unread[0].name + " could not be read." : unread.length + " of " + coverage.length + " checks could not be read.";
+  return { listed: listed + ".", gap };
+}
+function Jump({ target, interactive, className, filter, children }) {
+  return interactive ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { type: "button", "data-jump": target, "data-filter": filter, className, children }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className, children });
+}
+var mapAreas = [
+  { name: "Ports and access", checks: ["tcpListeners", "udpBindings", "remoteAccess"] },
+  { name: "Windows", checks: ["os", "windowsHotfixes", "localAccounts", "eventLogAvailability"] },
+  { name: "Protection and storage", checks: ["defender", "osVolumeProtection"] }
 ];
-function CoverageSummary({ review, interactive }) {
-  const checks2 = review.coverage;
-  const slices = states.flatMap(([status2, , color]) => checks2.filter((c) => c.status === status2).map(() => color));
-  const arc = slices.length ? 100 / slices.length : 0;
-  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(Card, { className: "p-5 sm:p-6", children: [
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("h2", { className: "flex gap-2 items-center font-semibold text-lg", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.ClipboardCheck, { size: 19, "aria-hidden": true }),
-      "Check coverage"
+function CheckNode({ review, check: check2, interactive, children }) {
+  const pinned = review.findings.filter((f) => findingCheck(f) === check2.key);
+  const worst = ["high", "review", "unknown"].find((level) => pinned.some((f) => f.level === level));
+  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(Jump, { target: "check-" + check2.key, interactive, className: "cg-node", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "cg-node-name", children: check2.name }),
+    children,
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "cg-node-state", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("i", { "aria-hidden": true, "data-mark": check2.status }),
+      states[check2.status]
     ] }),
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex flex-wrap items-center justify-evenly gap-4 my-5", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "relative w-40 h-40", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("svg", { viewBox: "0 0 100 100", "aria-hidden": true, className: "w-full h-full -rotate-90", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("circle", { cx: "50", cy: "50", r: "42", fill: "none", className: "text-secondary", stroke: "currentColor", strokeWidth: "14" }),
-          slices.map((tone, i) => /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
-            "circle",
-            {
-              cx: "50",
-              cy: "50",
-              r: "42",
-              fill: "none",
-              stroke: "currentColor",
-              className: tone,
-              strokeWidth: "14",
-              pathLength: "100",
-              strokeDasharray: `${arc * 0.92} ${100 - arc * 0.92}`,
-              strokeDashoffset: -i * arc
-            },
-            i
-          ))
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "absolute inset-0 flex flex-col items-center justify-center", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("strong", { className: "text-3xl", children: checks2.length }),
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-sm text-muted-foreground", children: "checks" })
-        ] })
+    pinned.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "cg-pin", "data-pin": worst, children: plural(pinned.length, "finding") })
+  ] });
+}
+function CheckMap({ review, interactive }) {
+  const node = (key, children) => {
+    const check2 = review.coverage.find((item) => item.key === key);
+    return check2 && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(CheckNode, { review, check: check2, interactive, children }, key);
+  };
+  const unplaced = review.findings.filter((f) => !findingCheck(f)).length;
+  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("section", { "aria-labelledby": "map-heading", className: "cg-map", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "cg-map-head", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h2", { id: "map-heading", children: "Check map" }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("p", { children: [
+        "Windows checks grouped by area.",
+        interactive && " Select a check for its result and directions."
+      ] })
+    ] }),
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "cg-map-plan", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "cg-map-area", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h3", { children: "Network" }),
+        node("networkProfiles")
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("dl", { className: "space-y-3 min-w-32 text-sm", children: states.map(([status2, label, tone]) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex gap-4 justify-between", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("dt", { className: "flex items-center gap-2", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "rounded-sm w-3 h-3 bg-current " + tone }),
-          interactive && checks2.some((c) => c.status === status2) ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { className: "cg-chart-chip", "data-jump": "coverage", "data-filter": status2, children: label }) : label
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("dd", { className: "font-semibold", children: checks2.filter((c) => c.status === status2).length })
-      ] }, status2)) })
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "cg-map-area cg-map-wall", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h3", { children: "Firewall" }),
+        node("firewall", /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "cg-wall", children: firewallProfiles(review).map(({ name, value }) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { "data-wall": value, children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { children: name }),
+          " ",
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("b", { children: value })
+        ] }, name)) })),
+        node("firewallExplicitAdminPortAllows")
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "cg-map-pc", children: mapAreas.map(({ name, checks: checks2 }) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "cg-map-area", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h3", { children: name }),
+        checks2.map((key) => node(key))
+      ] }, name)) })
     ] }),
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-muted-foreground text-sm leading-relaxed", children: "Each segment is one Windows check. Partial means limited scope. Unknown means no verified result." }),
-    interactive && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("button", { type: "button", "data-jump": "coverage", className: "cg-chart-action", children: [
-      "Inspect all ",
-      checks2.length,
-      " checks ",
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "cg-map-key", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("dl", { "aria-label": "Check coverage", children: Object.keys(states).map((status2) => {
+        const count2 = review.coverage.filter((c) => c.status === status2).length;
+        return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("dt", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("i", { "aria-hidden": true, "data-mark": status2 }),
+            interactive && count2 > 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { type: "button", "data-jump": "coverage", "data-filter": status2, children: states[status2] }) : states[status2]
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("dd", { children: count2 })
+        ] }, status2);
+      }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("p", { children: [
+        "Partial covers part of an area. Unknown means no verified result.",
+        unplaced > 0 && " " + plural(unplaced, "finding") + " could not be placed on the map."
+      ] })
+    ] })
+  ] });
+}
+function FindingList({ review, findings, interactive }) {
+  const shown = findings.slice(0, 6);
+  const total = findings.length;
+  const levelNames = Object.keys(levels);
+  let start = 0;
+  const bars = levelNames.map((level) => ({ level, share: total ? 100 * findings.filter((f) => f.level === level).length / total : 0 })).filter((bar) => bar.share > 0).map(({ level, share }) => {
+    const x = start;
+    start += share;
+    return { level, x, width: start < 99.9 ? Math.max(share - 0.5, 0.2) : share };
+  });
+  const names = new Map(review.coverage.map((c) => [c.key, c.name]));
+  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("section", { "aria-labelledby": "finding-heading", className: "cg-block", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h2", { id: "finding-heading", children: "Findings" }),
+    total === 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "cg-note", children: "No findings listed. Check coverage for gaps before drawing conclusions." }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(import_jsx_runtime7.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("svg", { "aria-hidden": true, className: "cg-severity", viewBox: "0 0 100 8", preserveAspectRatio: "none", children: bars.map(({ level, x, width }) => /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("rect", { "data-severity": level, x, width, height: "8" }, level)) }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("dl", { "aria-label": "Finding breakdown", className: "cg-severity-key", children: levelNames.map((level) => {
+        const count2 = findings.filter((f) => f.level === level).length;
+        return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("dt", { children: [
+            /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("i", { "aria-hidden": true, "data-severity": level }),
+            interactive && count2 > 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { type: "button", "data-jump": "findings", "data-filter": level, children: levels[level] }) : levels[level]
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("dd", { children: count2 })
+        ] }, level);
+      }) }),
+      interactive && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("ul", { className: "cg-findings", children: shown.map((f) => /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("button", { type: "button", "aria-haspopup": "dialog", "data-open-finding": "finding-" + f.item, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("i", { "aria-hidden": true, "data-severity": f.level }),
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "cg-finding-title", children: [
+          f.title,
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("small", { children: [
+            f.item === review.focus ? "Agent follow-up \xB7 " : "",
+            levels[f.level],
+            names.has(findingCheck(f) ?? "") && " \xB7 " + names.get(findingCheck(f))
+          ] })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "cg-open", children: "Open" })
+      ] }) }, f.item)) }),
+      interactive && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("button", { type: "button", "data-jump": "findings", className: "cg-more", children: [
+        total > shown.length ? "See all " + total + " findings" : "Go to findings",
+        " ",
+        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.ArrowRight, { size: 16, "aria-hidden": true })
+      ] })
+    ] })
+  ] });
+}
+function FindingDialog() {
+  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("dialog", { "data-finding-dialog": "", "aria-label": "Finding details", className: "cg-dialog", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("form", { method: "dialog", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { className: "min-h-11 text-sm font-semibold hover:underline", children: "\u2190 Back to overview" }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { "aria-label": "Close finding", className: "p-3", children: /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.X, { size: 18, "aria-hidden": true }) })
+    ] }),
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { "data-finding-body": "", className: "break-words" })
+  ] });
+}
+function ProtectionReadings({ review, interactive, settingCount }) {
+  const drive = review.coverage.find((check2) => check2.key === "osVolumeProtection");
+  const profiles = firewallProfiles(review);
+  const on = profiles.filter((p) => p.value === "On").length;
+  const readings = [
+    { label: "Real-time protection", value: observed(review, "Real-time protection"), target: "setting-real-time-protection" },
+    { label: "Tamper protection", value: observed(review, "Tamper protection"), target: "setting-tamper-protection" },
+    { label: "Firewall profiles", value: profiles.every((p) => p.value === "Unknown") ? "Unknown" : on + " of 3 on", target: "check-firewall" },
+    { label: "Drive protection", value: drive && drive.status !== "unknown" ? "Data returned" : "Unverified", target: "check-osVolumeProtection" }
+  ];
+  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("section", { "aria-labelledby": "protection-heading", className: "cg-block", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h2", { id: "protection-heading", children: "Windows protection" }),
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "cg-readings", children: readings.map(({ label, value, target }) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(Jump, { target, interactive, className: "cg-reading", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { children: label }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("strong", { className: value === "Unknown" || value === "Unverified" ? "cg-unread" : void 0, children: value })
+    ] }, target)) }),
+    interactive && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("button", { type: "button", "data-jump": "settings", className: "cg-more", children: [
+      "See all ",
+      settingCount,
+      " settings ",
       /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.ArrowRight, { size: 16, "aria-hidden": true })
     ] })
   ] });
 }
-function FindingChart({ review, interactive }) {
+function InstalledCounts({ review, interactive }) {
+  const apps = review.registrations;
+  if (!apps) return null;
   const rows = [
-    ["high", "High priority", "text-danger"],
-    ["review", "Needs review", "text-warning"],
-    ["unknown", "Unknown", "text-cyber-lightBlue"]
+    { label: "Desktop records", value: apps.desktopStatus === "unknown" ? "Unknown" : apps.desktop.length, target: "desktop" },
+    { label: "Packaged apps", value: apps.packageStatus === "unknown" ? "Unknown" : apps.packages.length, target: "packages" }
   ];
-  const total = review.findings.length;
-  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(Card, { className: "p-5 sm:p-6", children: [
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("h2", { className: "flex gap-2 items-center font-semibold text-lg", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.ListChecks, { size: 19 }),
-      "Finding breakdown"
-    ] }),
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("dl", { className: "space-y-4 my-5", children: rows.map(([level, label, tone]) => {
-      const count2 = review.findings.filter((f) => f.level === level).length;
-      return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "text-sm", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "flex justify-between mb-1", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("dt", { children: interactive && count2 > 0 ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { className: "cg-chart-chip", "data-jump": "findings", "data-filter": level, children: label }) : label }),
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("dd", { className: "font-semibold tabular-nums", children: [
-            count2,
-            total > 0 && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "ml-2 text-xs font-normal text-muted-foreground", children: [
-              "(",
-              Math.round(100 * count2 / total),
-              "%)"
-            ] })
-          ] })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("svg", { "aria-hidden": true, className: "w-full h-3 rounded-full bg-secondary", viewBox: "0 0 100 8", preserveAspectRatio: "none", children: /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("rect", { width: total ? 100 * count2 / total : 0, height: "8", rx: "1", className: tone, fill: "currentColor" }) })
-      ] }, level);
-    }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-muted-foreground text-sm", children: total ? "Bars show each category\u2019s share of this snapshot." : "No findings listed. Check coverage for gaps." }),
-    interactive && /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("button", { "data-jump": "findings", className: "cg-chart-action", children: [
-      "Review findings ",
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.ArrowRight, { size: 16 })
-    ] })
-  ] });
-}
-function OverviewTile({ target, interactive, children }) {
-  const classes = "cg-overview-tile";
-  return interactive ? /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("button", { type: "button", "data-jump": target, className: classes, children: [
-    children,
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.ArrowDownRight, { size: 16, "aria-hidden": true, className: "absolute right-3 top-3 text-muted-foreground" })
-  ] }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: classes, children });
-}
-function ProtectionTiles({ review, interactive }) {
-  const observations = new Map(review.observations.map((item) => [item.name, item.value]));
-  const driveCheck = review.coverage.find((check2) => check2.key === "osVolumeProtection");
-  const profiles = ["Domain", "Private", "Public"].map((name) => ({
-    name,
-    value: observations.get(name + " firewall") ?? "Unknown"
-  }));
-  const tiles = [
-    { label: "Real-time protection", icon: import_lucide_react5.ShieldCheck, value: observations.get("Real-time protection") ?? "Unknown", target: "setting-real-time-protection" },
-    { label: "Firewall profiles", icon: import_lucide_react5.BrickWall, value: profiles.filter((profile) => profile.value === "On").length + " of 3 reported on", target: "check-firewall" },
-    { label: "Tamper protection", icon: import_lucide_react5.LockKeyhole, value: observations.get("Tamper protection") ?? "Unknown", target: "setting-tamper-protection" },
-    { label: "Drive protection", icon: import_lucide_react5.HardDrive, value: driveCheck && driveCheck.status !== "unknown" ? "Check returned data" : "Unverified", target: "check-osVolumeProtection" }
-  ];
-  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("section", { "aria-labelledby": "protection-heading", children: [
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "mb-3 flex flex-wrap items-baseline gap-x-3 gap-y-1", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h2", { id: "protection-heading", className: "text-lg font-semibold", children: "Windows protection" }),
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "text-sm text-muted-foreground", children: "Status at the time of this check" })
-    ] }),
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "cg-protection-grid", children: tiles.map(({ label, icon: Icon, value, target }) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(OverviewTile, { target, interactive, children: [
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(Icon, { size: 19, "aria-hidden": true, className: "text-cyber-darkBlue" }),
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-sm font-medium", children: label }),
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("strong", { className: "text-lg leading-tight", children: value }),
-      target === "check-firewall" && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "flex flex-wrap gap-1", children: profiles.map((profile) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "rounded-md px-1.5 py-0.5 text-xs " + (profile.value === "On" ? "bg-success-subtle" : "bg-secondary"), children: [
-        profile.name,
-        " ",
-        profile.value.toLowerCase()
-      ] }, profile.name)) }),
-      value === "Unverified" && /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "text-xs text-muted-foreground", children: "Encryption state unavailable" })
-    ] }, target)) })
-  ] });
-}
-function CheckMap({ review, interactive }) {
-  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(Card, { className: "p-4 sm:p-6", children: [
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("h2", { className: "flex items-center gap-2 text-lg font-semibold", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(import_lucide_react5.ClipboardCheck, { size: 19, "aria-hidden": true }),
-      "Check map"
-    ] }),
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "mt-1 mb-4 text-sm text-muted-foreground", children: interactive ? "Select a check to see its result and directions." : "Coverage for each Windows check in this snapshot." }),
-    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "cg-check-grid", children: review.coverage.map((check2) => {
-      const [, label, tone, surface] = states.find(([status2]) => status2 === check2.status) ?? states[2];
-      return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(OverviewTile, { target: "check-" + check2.key, interactive, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: "pr-4 text-sm font-medium", children: check2.name }),
-        /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("span", { className: "inline-flex items-center gap-1.5 self-start rounded-full px-2 py-0.5 text-xs font-semibold " + surface, children: [
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { "aria-hidden": true, className: "size-2 shrink-0 rounded-full bg-current " + tone }),
-          label
-        ] })
-      ] }, check2.key);
-    }) })
+  return /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("section", { "aria-labelledby": "installed-heading", className: "cg-block", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("h2", { id: "installed-heading", children: "Installed apps" }),
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("div", { className: "cg-readings", children: rows.map(({ label, value, target }) => /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)(Jump, { target, interactive, className: "cg-reading", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { children: label }),
+      /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("span", { className: value === "Unknown" ? "cg-value cg-unread" : "cg-value", children: value })
+    ] }, target)) }),
+    /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("p", { className: "cg-note", children: "The two lists can overlap." })
   ] });
 }
 
@@ -30556,13 +30576,13 @@ function DeviceReview({ review: r2, onClose, interactive = true }) {
     ["Security log enabled", c.securityLog]
   ] : [];
   const findings = [...r2.findings].sort((a, b) => Number(b.item === r2.focus) - Number(a.item === r2.focus));
-  const highlight = findings[0];
+  const statement = overviewStatement(r2);
   const captured = new Date(r2.observedAt).toLocaleString("en-US", {
     timeZone: "UTC",
     dateStyle: "medium",
     timeStyle: "medium"
   });
-  const labels = { review: "Review", high: "High", unknown: "Unknown" };
+  const labels = { review: "Needs review", high: "High", unknown: "Unknown" };
   const colors = { review: "bg-warning-subtle", high: "bg-danger-subtle", unknown: "bg-secondary" };
   const missing = r2.coverage.filter((c2) => c2.status === "unknown");
   const limited = r2.coverage.filter((c2) => c2.status === "partial");
@@ -30581,92 +30601,65 @@ function DeviceReview({ review: r2, onClose, interactive = true }) {
         /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("button", { "data-jump": "overview", className: "text-sm font-semibold min-h-11 hover:underline", children: "\u2190 Back to overview" }),
         onClose && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("button", { onClick: onClose, className: "ml-auto text-sm font-medium min-h-11", children: "Close report" })
       ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("header", { id: "overview", "data-section": "", tabIndex: -1, className: "space-y-5", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "flex flex-wrap items-center gap-3 justify-between", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "min-w-0", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("h1", { tabIndex: -1, className: "text-2xl sm:text-3xl font-bold tracking-tight", children: "Windows security overview" }),
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "flex items-center gap-2 text-sm mt-2 text-muted-foreground ", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(import_lucide_react7.Monitor, { size: 16, "aria-hidden": true, className: "shrink-0" }),
-              /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("b", { className: "text-foreground break-all", children: ["My-PC", "This-PC"].includes(r2.device) ? "Windows PC" : r2.device })
-            ] })
+      /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("header", { id: "overview", "data-section": "", tabIndex: -1, className: "cg-overview", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "cg-lead", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("h1", { tabIndex: -1, children: [
+            statement.listed,
+            " ",
+            statement.gap && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { children: statement.gap })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "text-sm space-y-1 text-muted-foreground", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "flex gap-2 items-center font-semibold text-foreground", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(import_lucide_react7.Clock, { size: 16, "aria-hidden": true }),
-              r2.olderThanDayAtRender ? "Historical snapshot \xB7 Over 24h old at review" : "Saved snapshot"
-            ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("p", { children: [
+            "Windows security overview of ",
+            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("b", { children: ["My-PC", "This-PC"].includes(r2.device) ? "this Windows PC" : r2.device }),
+            ".",
+            " ",
+            r2.olderThanDayAtRender ? "Historical snapshot, over 24 hours old when opened," : "Saved snapshot",
+            " from ",
             /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("time", { dateTime: r2.observedAt, children: [
               captured,
               " UTC"
-            ] })
+            ] }),
+            "."
           ] })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(ProtectionTiles, { review: r2, interactive }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(ReviewMetrics, { review: r2, interactive, settingCount: settings2.length }),
-        r2.registrations && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { className: "text-xs text-muted-foreground", children: "Desktop and packaged app lists can overlap." }),
-        interactive && highlight && /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(Card, { className: "cg-start flex flex-wrap items-center justify-between gap-3 p-5", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("h2", { className: "text-sm font-semibold text-muted-foreground mb-1", children: r2.focus ? "Agent follow-up \xB7 Item " + r2.focus : "Start here" }),
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { className: "font-semibold", children: highlight.title })
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(
-            "button",
-            {
-              type: "button",
-              "aria-haspopup": "dialog",
-              "data-open-finding": `finding-${highlight.item}`,
-              className: "min-h-11 rounded-md bg-cyber-navy px-4 text-sm font-semibold text-background hover:opacity-90",
-              children: "Open finding"
-            }
-          ),
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(
-            "dialog",
-            {
-              "data-finding-dialog": "",
-              "aria-label": "Finding details",
-              className: "m-auto w-[min(36rem,92vw)] max-h-[85dvh] overflow-auto rounded-lg bg-card text-card-foreground shadow-xl backdrop:bg-cyber-navy/60",
-              children: [
-                /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("form", { method: "dialog", className: "sticky top-0 z-10 flex items-center justify-between bg-cyber-navy text-background px-4 py-2", children: [
-                  /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("button", { className: "min-h-11 text-sm font-semibold hover:underline", children: "\u2190 Back to overview" }),
-                  /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("button", { "aria-label": "Close finding", className: "p-3", children: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(import_lucide_react8.X, { size: 18, "aria-hidden": true }) })
+        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(CheckMap, { review: r2, interactive }),
+        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "cg-columns", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "cg-stack", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(FindingList, { review: r2, findings, interactive }),
+            gaps.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("section", { className: "cg-gap", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("p", { className: "font-semibold", children: [
+                "Could not verify ",
+                gaps.join(", ")
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("details", { className: "mt-2 group/help", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("summary", { className: "flex items-center gap-2 cursor-pointer font-medium text-cyber-darkBlue min-h-11", children: [
+                  "How to check this ",
+                  /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(import_lucide_react7.ChevronDown, { size: 16, className: "group-open/help:rotate-180" })
                 ] }),
-                /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { "data-finding-body": "", className: "break-words" })
-              ]
-            }
-          )
-        ] }),
-        gaps.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(Card, { className: "border-l-4 border-l-warning p-4 text-sm", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("p", { className: "font-semibold", children: [
-            "Could not verify ",
-            gaps.join(", ")
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("details", { className: "mt-2 group/help", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("summary", { className: "flex items-center gap-2 cursor-pointer font-medium text-cyber-darkBlue min-h-11", children: [
-              "How to check this ",
-              /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(import_lucide_react7.ChevronDown, { size: 16, className: "group-open/help:rotate-180" })
-            ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "space-y-3 leading-relaxed", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { children: "Windows may limit access, or a source may be unavailable. An unknown result does not mean protection is off. Keep CyberGuard in a standard session." }),
-              missing.some((c2) => c2.key === "osVolumeProtection") && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { children: "Open Start and search for Manage BitLocker or Device encryption. Look for the status of your Windows drive. If the status is hidden, leave it unverified. Never share a recovery key." }),
-              gaps.length > missing.length && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { children: "Compare the list with Settings \u2192 Apps \u2192 Installed apps in the same Windows account. Portable apps and other accounts can be missing." }),
-              interactive && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("button", { "data-jump": "coverage", className: "underline font-medium", children: "Review Windows checks" }),
-              /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("details", { className: "rounded-md bg-secondary p-3", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("summary", { className: "cursor-pointer font-semibold", children: "Ask my agent to investigate" }),
-                /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(AgentRequest, { interactive, request: `Review my local CyberGuard snapshot from ${r2.observedAt}. Help me verify these missing results: ${gaps.join(", ")}. Check the saved evidence first. Explain whether a setup step, access restriction or unavailable source is supported by the evidence. Give manual steps and propose the smallest next check. Do not elevate, collect new data, change settings, request recovery keys or upload files.` })
+                /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "space-y-3 leading-relaxed", children: [
+                  /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { children: "Windows may limit access, or a source may be unavailable. An unknown result does not mean protection is off. Keep CyberGuard in a standard session." }),
+                  missing.some((c2) => c2.key === "osVolumeProtection") && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { children: "Open Start and search for Manage BitLocker or Device encryption. Look for the status of your Windows drive. If the status is hidden, leave it unverified. Never share a recovery key." }),
+                  gaps.length > missing.length && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { children: "Compare the list with Settings \u2192 Apps \u2192 Installed apps in the same Windows account. Portable apps and other accounts can be missing." }),
+                  interactive && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("button", { "data-jump": "coverage", className: "underline font-medium", children: "Review Windows checks" }),
+                  /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("details", { className: "rounded-md bg-secondary p-3", children: [
+                    /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("summary", { className: "cursor-pointer font-semibold", children: "Ask my agent to investigate" }),
+                    /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(AgentRequest, { interactive, request: `Review my local CyberGuard snapshot from ${r2.observedAt}. Help me verify these missing results: ${gaps.join(", ")}. Check the saved evidence first. Explain whether a setup step, access restriction or unavailable source is supported by the evidence. Give manual steps and propose the smallest next check. Do not elevate, collect new data, change settings, request recovery keys or upload files.` })
+                  ] })
+                ] })
               ] })
             ] })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "cg-stack", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(ProtectionReadings, { review: r2, interactive, settingCount: settings2.length }),
+            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(InstalledCounts, { review: r2, interactive })
           ] })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "cg-charts", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(FindingChart, { review: r2, interactive }),
-          /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(CoverageSummary, { review: r2, interactive })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(CheckMap, { review: r2, interactive })
+        interactive && findings.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(FindingDialog, {})
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)(Card, { id: "findings", "data-section": "", tabIndex: -1, className: "min-w-0 overflow-hidden", children: [
         /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "bg-secondary text-foreground p-5", children: [
           /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("h2", { className: "font-semibold text-xl flex gap-2 items-center", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(import_lucide_react8.Bot, { className: "text-primary shrink-0", "aria-hidden": true }),
+            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(import_lucide_react7.Bot, { className: "text-primary shrink-0", "aria-hidden": true }),
             r2.focus ? "Agent follow-up \xB7 Item " + r2.focus : "Agent review"
           ] }),
           findings.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("p", { className: "mt-2 text-sm text-muted-foreground", children: interactive ? "Expand a finding, choose \u201CAsk my agent about this item\u201D and copy the request." : "Select the request under a finding and paste it into your agent chat." })
@@ -30728,7 +30721,7 @@ function DeviceReview({ review: r2, onClose, interactive = true }) {
         interactive ? /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { className: "grid md:grid-cols-2 gap-x-8 mt-4", children: r2.coverage.map((check2) => /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("div", { id: "check-" + check2.key, "data-detail-target": "", "data-status": check2.status, tabIndex: -1, className: "rounded-md border-t", children: /* @__PURE__ */ (0, import_jsx_runtime9.jsx)(WindowsAction, { name: check2.key, title: check2.name, value: check2.status }) }, check2.key)) }) : /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("dl", { className: "grid md:grid-cols-2 gap-x-10 text-sm mt-4", children: r2.coverage.map((check2) => /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("div", { className: "flex justify-between items-center gap-2 py-3 border-t", children: [
           /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("dt", { children: check2.name }),
           /* @__PURE__ */ (0, import_jsx_runtime9.jsxs)("dd", { className: "flex gap-2 items-center font-medium capitalize", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("span", { className: "shrink-0 w-3 h-3 rounded-sm " + { complete: "bg-primary", partial: "bg-cyber-lightBlue", unknown: "bg-cyber-gray" }[check2.status] }),
+            /* @__PURE__ */ (0, import_jsx_runtime9.jsx)("i", { "aria-hidden": true, "data-mark": check2.status }),
             check2.status
           ] })
         ] }, check2.key)) })
@@ -30829,10 +30822,3016 @@ function run(args) {
   const summary = JSON.stringify(review);
   const payload = Buffer.from(summary).toString("base64");
   const markup = (0, import_server.renderToStaticMarkup)(/* @__PURE__ */ (0, import_jsx_runtime10.jsx)(DeviceReview, { review, interactive }));
-  const styleHash = (0, import_node_crypto.createHash)("sha256").update("*, ::before, ::after {\n  --tw-border-spacing-x: 0;\n  --tw-border-spacing-y: 0;\n  --tw-translate-x: 0;\n  --tw-translate-y: 0;\n  --tw-rotate: 0;\n  --tw-skew-x: 0;\n  --tw-skew-y: 0;\n  --tw-scale-x: 1;\n  --tw-scale-y: 1;\n  --tw-pan-x:  ;\n  --tw-pan-y:  ;\n  --tw-pinch-zoom:  ;\n  --tw-scroll-snap-strictness: proximity;\n  --tw-gradient-from-position:  ;\n  --tw-gradient-via-position:  ;\n  --tw-gradient-to-position:  ;\n  --tw-ordinal:  ;\n  --tw-slashed-zero:  ;\n  --tw-numeric-figure:  ;\n  --tw-numeric-spacing:  ;\n  --tw-numeric-fraction:  ;\n  --tw-ring-inset:  ;\n  --tw-ring-offset-width: 0px;\n  --tw-ring-offset-color: #fff;\n  --tw-ring-color: rgb(59 130 246 / 0.5);\n  --tw-ring-offset-shadow: 0 0 #0000;\n  --tw-ring-shadow: 0 0 #0000;\n  --tw-shadow: 0 0 #0000;\n  --tw-shadow-colored: 0 0 #0000;\n  --tw-blur:  ;\n  --tw-brightness:  ;\n  --tw-contrast:  ;\n  --tw-grayscale:  ;\n  --tw-hue-rotate:  ;\n  --tw-invert:  ;\n  --tw-saturate:  ;\n  --tw-sepia:  ;\n  --tw-drop-shadow:  ;\n  --tw-backdrop-blur:  ;\n  --tw-backdrop-brightness:  ;\n  --tw-backdrop-contrast:  ;\n  --tw-backdrop-grayscale:  ;\n  --tw-backdrop-hue-rotate:  ;\n  --tw-backdrop-invert:  ;\n  --tw-backdrop-opacity:  ;\n  --tw-backdrop-saturate:  ;\n  --tw-backdrop-sepia:  ;\n  --tw-contain-size:  ;\n  --tw-contain-layout:  ;\n  --tw-contain-paint:  ;\n  --tw-contain-style:  ;\n}\n\n::backdrop {\n  --tw-border-spacing-x: 0;\n  --tw-border-spacing-y: 0;\n  --tw-translate-x: 0;\n  --tw-translate-y: 0;\n  --tw-rotate: 0;\n  --tw-skew-x: 0;\n  --tw-skew-y: 0;\n  --tw-scale-x: 1;\n  --tw-scale-y: 1;\n  --tw-pan-x:  ;\n  --tw-pan-y:  ;\n  --tw-pinch-zoom:  ;\n  --tw-scroll-snap-strictness: proximity;\n  --tw-gradient-from-position:  ;\n  --tw-gradient-via-position:  ;\n  --tw-gradient-to-position:  ;\n  --tw-ordinal:  ;\n  --tw-slashed-zero:  ;\n  --tw-numeric-figure:  ;\n  --tw-numeric-spacing:  ;\n  --tw-numeric-fraction:  ;\n  --tw-ring-inset:  ;\n  --tw-ring-offset-width: 0px;\n  --tw-ring-offset-color: #fff;\n  --tw-ring-color: rgb(59 130 246 / 0.5);\n  --tw-ring-offset-shadow: 0 0 #0000;\n  --tw-ring-shadow: 0 0 #0000;\n  --tw-shadow: 0 0 #0000;\n  --tw-shadow-colored: 0 0 #0000;\n  --tw-blur:  ;\n  --tw-brightness:  ;\n  --tw-contrast:  ;\n  --tw-grayscale:  ;\n  --tw-hue-rotate:  ;\n  --tw-invert:  ;\n  --tw-saturate:  ;\n  --tw-sepia:  ;\n  --tw-drop-shadow:  ;\n  --tw-backdrop-blur:  ;\n  --tw-backdrop-brightness:  ;\n  --tw-backdrop-contrast:  ;\n  --tw-backdrop-grayscale:  ;\n  --tw-backdrop-hue-rotate:  ;\n  --tw-backdrop-invert:  ;\n  --tw-backdrop-opacity:  ;\n  --tw-backdrop-saturate:  ;\n  --tw-backdrop-sepia:  ;\n  --tw-contain-size:  ;\n  --tw-contain-layout:  ;\n  --tw-contain-paint:  ;\n  --tw-contain-style:  ;\n}/*\n! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com\n*//*\n1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)\n2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)\n*/\n\n*,\n::before,\n::after {\n  box-sizing: border-box; /* 1 */\n  border-width: 0; /* 2 */\n  border-style: solid; /* 2 */\n  border-color: #e5e7eb; /* 2 */\n}\n\n::before,\n::after {\n  --tw-content: '';\n}\n\n/*\n1. Use a consistent sensible line-height in all browsers.\n2. Prevent adjustments of font size after orientation changes in iOS.\n3. Use a more readable tab size.\n4. Use the user's configured `sans` font-family by default.\n5. Use the user's configured `sans` font-feature-settings by default.\n6. Use the user's configured `sans` font-variation-settings by default.\n7. Disable tap highlights on iOS\n*/\n\nhtml,\n:host {\n  line-height: 1.5; /* 1 */\n  -webkit-text-size-adjust: 100%; /* 2 */\n  -moz-tab-size: 4; /* 3 */\n  tab-size: 4; /* 3 */\n  font-family: Poppins, system-ui, sans-serif; /* 4 */\n  font-feature-settings: normal; /* 5 */\n  font-variation-settings: normal; /* 6 */\n  -webkit-tap-highlight-color: transparent; /* 7 */\n}\n\n/*\n1. Remove the margin in all browsers.\n2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.\n*/\n\nbody {\n  margin: 0; /* 1 */\n  line-height: inherit; /* 2 */\n}\n\n/*\n1. Add the correct height in Firefox.\n2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)\n3. Ensure horizontal rules are visible by default.\n*/\n\nhr {\n  height: 0; /* 1 */\n  color: inherit; /* 2 */\n  border-top-width: 1px; /* 3 */\n}\n\n/*\nAdd the correct text decoration in Chrome, Edge, and Safari.\n*/\n\nabbr:where([title]) {\n  text-decoration: underline dotted;\n}\n\n/*\nRemove the default font size and weight for headings.\n*/\n\nh1,\nh2,\nh3,\nh4,\nh5,\nh6 {\n  font-size: inherit;\n  font-weight: inherit;\n}\n\n/*\nReset links to optimize for opt-in styling instead of opt-out.\n*/\n\na {\n  color: inherit;\n  text-decoration: inherit;\n}\n\n/*\nAdd the correct font weight in Edge and Safari.\n*/\n\nb,\nstrong {\n  font-weight: bolder;\n}\n\n/*\n1. Use the user's configured `mono` font-family by default.\n2. Use the user's configured `mono` font-feature-settings by default.\n3. Use the user's configured `mono` font-variation-settings by default.\n4. Correct the odd `em` font sizing in all browsers.\n*/\n\ncode,\nkbd,\nsamp,\npre {\n  font-family: ui-monospace, SFMono-Regular, Consolas, monospace; /* 1 */\n  font-feature-settings: normal; /* 2 */\n  font-variation-settings: normal; /* 3 */\n  font-size: 1em; /* 4 */\n}\n\n/*\nAdd the correct font size in all browsers.\n*/\n\nsmall {\n  font-size: 80%;\n}\n\n/*\nPrevent `sub` and `sup` elements from affecting the line height in all browsers.\n*/\n\nsub,\nsup {\n  font-size: 75%;\n  line-height: 0;\n  position: relative;\n  vertical-align: baseline;\n}\n\nsub {\n  bottom: -0.25em;\n}\n\nsup {\n  top: -0.5em;\n}\n\n/*\n1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)\n2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)\n3. Remove gaps between table borders by default.\n*/\n\ntable {\n  text-indent: 0; /* 1 */\n  border-color: inherit; /* 2 */\n  border-collapse: collapse; /* 3 */\n}\n\n/*\n1. Change the font styles in all browsers.\n2. Remove the margin in Firefox and Safari.\n3. Remove default padding in all browsers.\n*/\n\nbutton,\ninput,\noptgroup,\nselect,\ntextarea {\n  font-family: inherit; /* 1 */\n  font-feature-settings: inherit; /* 1 */\n  font-variation-settings: inherit; /* 1 */\n  font-size: 100%; /* 1 */\n  font-weight: inherit; /* 1 */\n  line-height: inherit; /* 1 */\n  letter-spacing: inherit; /* 1 */\n  color: inherit; /* 1 */\n  margin: 0; /* 2 */\n  padding: 0; /* 3 */\n}\n\n/*\nRemove the inheritance of text transform in Edge and Firefox.\n*/\n\nbutton,\nselect {\n  text-transform: none;\n}\n\n/*\n1. Correct the inability to style clickable types in iOS and Safari.\n2. Remove default button styles.\n*/\n\nbutton,\ninput:where([type='button']),\ninput:where([type='reset']),\ninput:where([type='submit']) {\n  -webkit-appearance: button; /* 1 */\n  background-color: transparent; /* 2 */\n  background-image: none; /* 2 */\n}\n\n/*\nUse the modern Firefox focus style for all focusable elements.\n*/\n\n:-moz-focusring {\n  outline: auto;\n}\n\n/*\nRemove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)\n*/\n\n:-moz-ui-invalid {\n  box-shadow: none;\n}\n\n/*\nAdd the correct vertical alignment in Chrome and Firefox.\n*/\n\nprogress {\n  vertical-align: baseline;\n}\n\n/*\nCorrect the cursor style of increment and decrement buttons in Safari.\n*/\n\n::-webkit-inner-spin-button,\n::-webkit-outer-spin-button {\n  height: auto;\n}\n\n/*\n1. Correct the odd appearance in Chrome and Safari.\n2. Correct the outline style in Safari.\n*/\n\n[type='search'] {\n  -webkit-appearance: textfield; /* 1 */\n  outline-offset: -2px; /* 2 */\n}\n\n/*\nRemove the inner padding in Chrome and Safari on macOS.\n*/\n\n::-webkit-search-decoration {\n  -webkit-appearance: none;\n}\n\n/*\n1. Correct the inability to style clickable types in iOS and Safari.\n2. Change font properties to `inherit` in Safari.\n*/\n\n::-webkit-file-upload-button {\n  -webkit-appearance: button; /* 1 */\n  font: inherit; /* 2 */\n}\n\n/*\nAdd the correct display in Chrome and Safari.\n*/\n\nsummary {\n  display: list-item;\n}\n\n/*\nRemoves the default spacing and border for appropriate elements.\n*/\n\nblockquote,\ndl,\ndd,\nh1,\nh2,\nh3,\nh4,\nh5,\nh6,\nhr,\nfigure,\np,\npre {\n  margin: 0;\n}\n\nfieldset {\n  margin: 0;\n  padding: 0;\n}\n\nlegend {\n  padding: 0;\n}\n\nol,\nul,\nmenu {\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}\n\n/*\nReset default styling for dialogs.\n*/\ndialog {\n  padding: 0;\n}\n\n/*\nPrevent resizing textareas horizontally by default.\n*/\n\ntextarea {\n  resize: vertical;\n}\n\n/*\n1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)\n2. Set the default placeholder color to the user's configured gray 400 color.\n*/\n\ninput::placeholder,\ntextarea::placeholder {\n  opacity: 1; /* 1 */\n  color: #9ca3af; /* 2 */\n}\n\n/*\nSet the default cursor for buttons.\n*/\n\nbutton,\n[role=\"button\"] {\n  cursor: pointer;\n}\n\n/*\nMake sure disabled buttons don't get the pointer cursor.\n*/\n:disabled {\n  cursor: default;\n}\n\n/*\n1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)\n2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)\n   This can trigger a poorly considered lint error in some tools but is included by design.\n*/\n\nimg,\nsvg,\nvideo,\ncanvas,\naudio,\niframe,\nembed,\nobject {\n  display: block; /* 1 */\n  vertical-align: middle; /* 2 */\n}\n\n/*\nConstrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)\n*/\n\nimg,\nvideo {\n  max-width: 100%;\n  height: auto;\n}\n\n/* Make elements with the HTML hidden attribute stay hidden by default */\n[hidden]:where(:not([hidden=\"until-found\"])) {\n  display: none;\n}\n  :root {\n    --background: 210 40% 98%;\n    --foreground: 222.2 84% 4.9%;\n\n    --card: 0 0% 100%;\n    --card-foreground: 222.2 84% 4.9%;\n\n    --popover: 0 0% 100%;\n    --popover-foreground: 222.2 84% 4.9%;\n\n    --primary: 142 70% 45%;\n    --primary-foreground: 355.7 100% 97.3%;\n\n    --secondary: 210 40% 96.1%;\n    --secondary-foreground: 222.2 47.4% 11.2%;\n\n    --muted: 210 40% 96.1%;\n    --muted-foreground: 215.4 16.3% 46.9%;\n\n    --accent: 142 70% 45%;\n    --accent-foreground: 222.2 47.4% 11.2%;\n\n    --destructive: 0 84.2% 60.2%;\n    --destructive-foreground: 210 40% 98%;\n\n    --border: 214.3 31.8% 91.4%;\n    --input: 214.3 31.8% 91.4%;\n    --ring: 142 70% 45%;\n\n    --radius: 0.75rem;\n\n    --sidebar-background: 220 33% 98%;\n    --sidebar-foreground: 222 47% 11%;\n    --sidebar-primary: 142 70% 45%;\n    --sidebar-primary-foreground: 0 0% 100%;\n    --sidebar-accent: 142 10% 96.1%;\n    --sidebar-accent-foreground: 222.2 47.4% 11.2%;\n    --sidebar-border: 220 13% 91%;\n    --sidebar-ring: 142 70% 45%;\n  }\n  * {\n  border-color: hsl(var(--border));\n}\n\n  body {\n  background-color: hsl(var(--background));\n  color: hsl(var(--foreground));\n  -webkit-font-smoothing: antialiased;\n  -moz-osx-font-smoothing: grayscale;\n    font-family: 'Poppins', 'Segoe UI', sans-serif;\n    font-optical-sizing: auto;\n}\n.fixed {\n  position: fixed;\n}\n.absolute {\n  position: absolute;\n}\n.relative {\n  position: relative;\n}\n.sticky {\n  position: sticky;\n}\n.inset-0 {\n  inset: 0px;\n}\n.right-3 {\n  right: 0.75rem;\n}\n.top-0 {\n  top: 0px;\n}\n.top-3 {\n  top: 0.75rem;\n}\n.z-10 {\n  z-index: 10;\n}\n.m-3 {\n  margin: 0.75rem;\n}\n.m-auto {\n  margin: auto;\n}\n.mx-auto {\n  margin-left: auto;\n  margin-right: auto;\n}\n.my-1 {\n  margin-top: 0.25rem;\n  margin-bottom: 0.25rem;\n}\n.my-3 {\n  margin-top: 0.75rem;\n  margin-bottom: 0.75rem;\n}\n.my-5 {\n  margin-top: 1.25rem;\n  margin-bottom: 1.25rem;\n}\n.mb-1 {\n  margin-bottom: 0.25rem;\n}\n.mb-3 {\n  margin-bottom: 0.75rem;\n}\n.mb-4 {\n  margin-bottom: 1rem;\n}\n.ml-2 {\n  margin-left: 0.5rem;\n}\n.ml-auto {\n  margin-left: auto;\n}\n.mt-1 {\n  margin-top: 0.25rem;\n}\n.mt-2 {\n  margin-top: 0.5rem;\n}\n.mt-3 {\n  margin-top: 0.75rem;\n}\n.mt-4 {\n  margin-top: 1rem;\n}\n.mt-5 {\n  margin-top: 1.25rem;\n}\n.block {\n  display: block;\n}\n.flex {\n  display: flex;\n}\n.inline-flex {\n  display: inline-flex;\n}\n.grid {\n  display: grid;\n}\n.contents {\n  display: contents;\n}\n.hidden {\n  display: none;\n}\n.size-2 {\n  width: 0.5rem;\n  height: 0.5rem;\n}\n.h-2 {\n  height: 0.5rem;\n}\n.h-3 {\n  height: 0.75rem;\n}\n.h-40 {\n  height: 10rem;\n}\n.h-full {\n  height: 100%;\n}\n.max-h-52 {\n  max-height: 13rem;\n}\n.max-h-96 {\n  max-height: 24rem;\n}\n.max-h-\\[85dvh\\] {\n  max-height: 85dvh;\n}\n.min-h-11 {\n  min-height: 2.75rem;\n}\n.min-h-9 {\n  min-height: 2.25rem;\n}\n.w-2 {\n  width: 0.5rem;\n}\n.w-3 {\n  width: 0.75rem;\n}\n.w-40 {\n  width: 10rem;\n}\n.w-\\[min\\(36rem\\2c 92vw\\)\\] {\n  width: min(36rem,92vw);\n}\n.w-full {\n  width: 100%;\n}\n.min-w-0 {\n  min-width: 0px;\n}\n.min-w-32 {\n  min-width: 8rem;\n}\n.max-w-7xl {\n  max-width: 80rem;\n}\n.max-w-xl {\n  max-width: 36rem;\n}\n.flex-1 {\n  flex: 1 1 0%;\n}\n.shrink-0 {\n  flex-shrink: 0;\n}\n.-rotate-90 {\n  --tw-rotate: -90deg;\n  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));\n}\n.cursor-pointer {\n  cursor: pointer;\n}\n.select-all {\n  user-select: all;\n}\n.scroll-mt-20 {\n  scroll-margin-top: 5rem;\n}\n.grid-cols-2 {\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n}\n.flex-col {\n  flex-direction: column;\n}\n.flex-wrap {\n  flex-wrap: wrap;\n}\n.items-start {\n  align-items: flex-start;\n}\n.items-center {\n  align-items: center;\n}\n.items-baseline {\n  align-items: baseline;\n}\n.justify-center {\n  justify-content: center;\n}\n.justify-between {\n  justify-content: space-between;\n}\n.justify-evenly {\n  justify-content: space-evenly;\n}\n.gap-1 {\n  gap: 0.25rem;\n}\n.gap-1\\.5 {\n  gap: 0.375rem;\n}\n.gap-2 {\n  gap: 0.5rem;\n}\n.gap-3 {\n  gap: 0.75rem;\n}\n.gap-4 {\n  gap: 1rem;\n}\n.gap-5 {\n  gap: 1.25rem;\n}\n.gap-x-10 {\n  column-gap: 2.5rem;\n}\n.gap-x-3 {\n  column-gap: 0.75rem;\n}\n.gap-x-8 {\n  column-gap: 2rem;\n}\n.gap-y-1 {\n  row-gap: 0.25rem;\n}\n.space-y-1 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));\n}\n.space-y-1\\.5 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));\n}\n.space-y-3 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));\n}\n.space-y-4 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(1rem * var(--tw-space-y-reverse));\n}\n.space-y-5 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse));\n}\n.space-y-6 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));\n}\n.divide-y > :not([hidden]) ~ :not([hidden]) {\n  --tw-divide-y-reverse: 0;\n  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));\n  border-bottom-width: calc(1px * var(--tw-divide-y-reverse));\n}\n.self-start {\n  align-self: flex-start;\n}\n.overflow-auto {\n  overflow: auto;\n}\n.overflow-hidden {\n  overflow: hidden;\n}\n.overflow-y-auto {\n  overflow-y: auto;\n}\n.whitespace-pre-wrap {\n  white-space: pre-wrap;\n}\n.break-words {\n  overflow-wrap: break-word;\n}\n.break-all {\n  word-break: break-all;\n}\n.rounded-full {\n  border-radius: 9999px;\n}\n.rounded-lg {\n  border-radius: var(--radius);\n}\n.rounded-md {\n  border-radius: calc(var(--radius) - 2px);\n}\n.rounded-sm {\n  border-radius: calc(var(--radius) - 4px);\n}\n.rounded-b-md {\n  border-bottom-right-radius: calc(var(--radius) - 2px);\n  border-bottom-left-radius: calc(var(--radius) - 2px);\n}\n.rounded-t-md {\n  border-top-left-radius: calc(var(--radius) - 2px);\n  border-top-right-radius: calc(var(--radius) - 2px);\n}\n.border {\n  border-width: 1px;\n}\n.border-l-4 {\n  border-left-width: 4px;\n}\n.border-t {\n  border-top-width: 1px;\n}\n.border-cyber-gray {\n  --tw-border-opacity: 1;\n  border-color: rgb(100 116 139 / var(--tw-border-opacity, 1));\n}\n.border-transparent {\n  border-color: transparent;\n}\n.border-l-warning {\n  --tw-border-opacity: 1;\n  border-left-color: rgb(255 149 0 / var(--tw-border-opacity, 1));\n}\n.bg-background {\n  background-color: hsl(var(--background));\n}\n.bg-card {\n  background-color: hsl(var(--card));\n}\n.bg-current {\n  background-color: currentColor;\n}\n.bg-cyber-gray {\n  --tw-bg-opacity: 1;\n  background-color: rgb(100 116 139 / var(--tw-bg-opacity, 1));\n}\n.bg-cyber-lightBlue {\n  --tw-bg-opacity: 1;\n  background-color: rgb(59 130 246 / var(--tw-bg-opacity, 1));\n}\n.bg-cyber-navy {\n  --tw-bg-opacity: 1;\n  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));\n}\n.bg-danger-subtle {\n  --tw-bg-opacity: 1;\n  background-color: rgb(255 206 203 / var(--tw-bg-opacity, 1));\n}\n.bg-destructive {\n  background-color: hsl(var(--destructive));\n}\n.bg-info-subtle {\n  --tw-bg-opacity: 1;\n  background-color: rgb(179 215 255 / var(--tw-bg-opacity, 1));\n}\n.bg-primary {\n  background-color: hsl(var(--primary));\n}\n.bg-secondary {\n  background-color: hsl(var(--secondary));\n}\n.bg-success-subtle {\n  --tw-bg-opacity: 1;\n  background-color: rgb(199 240 208 / var(--tw-bg-opacity, 1));\n}\n.bg-transparent {\n  background-color: transparent;\n}\n.bg-warning-subtle {\n  --tw-bg-opacity: 1;\n  background-color: rgb(255 228 179 / var(--tw-bg-opacity, 1));\n}\n.p-2 {\n  padding: 0.5rem;\n}\n.p-3 {\n  padding: 0.75rem;\n}\n.p-4 {\n  padding: 1rem;\n}\n.p-5 {\n  padding: 1.25rem;\n}\n.p-6 {\n  padding: 1.5rem;\n}\n.px-1\\.5 {\n  padding-left: 0.375rem;\n  padding-right: 0.375rem;\n}\n.px-2 {\n  padding-left: 0.5rem;\n  padding-right: 0.5rem;\n}\n.px-2\\.5 {\n  padding-left: 0.625rem;\n  padding-right: 0.625rem;\n}\n.px-3 {\n  padding-left: 0.75rem;\n  padding-right: 0.75rem;\n}\n.px-4 {\n  padding-left: 1rem;\n  padding-right: 1rem;\n}\n.px-5 {\n  padding-left: 1.25rem;\n  padding-right: 1.25rem;\n}\n.py-0\\.5 {\n  padding-top: 0.125rem;\n  padding-bottom: 0.125rem;\n}\n.py-1 {\n  padding-top: 0.25rem;\n  padding-bottom: 0.25rem;\n}\n.py-1\\.5 {\n  padding-top: 0.375rem;\n  padding-bottom: 0.375rem;\n}\n.py-10 {\n  padding-top: 2.5rem;\n  padding-bottom: 2.5rem;\n}\n.py-2 {\n  padding-top: 0.5rem;\n  padding-bottom: 0.5rem;\n}\n.py-3 {\n  padding-top: 0.75rem;\n  padding-bottom: 0.75rem;\n}\n.py-4 {\n  padding-top: 1rem;\n  padding-bottom: 1rem;\n}\n.py-5 {\n  padding-top: 1.25rem;\n  padding-bottom: 1.25rem;\n}\n.pb-3 {\n  padding-bottom: 0.75rem;\n}\n.pb-5 {\n  padding-bottom: 1.25rem;\n}\n.pr-4 {\n  padding-right: 1rem;\n}\n.pt-0 {\n  padding-top: 0px;\n}\n.text-left {\n  text-align: left;\n}\n.text-right {\n  text-align: right;\n}\n.text-2xl {\n  font-size: 1.5rem;\n  line-height: 2rem;\n}\n.text-3xl {\n  font-size: 1.875rem;\n  line-height: 2.25rem;\n}\n.text-lg {\n  font-size: 1.125rem;\n  line-height: 1.75rem;\n}\n.text-sm {\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n}\n.text-xl {\n  font-size: 1.25rem;\n  line-height: 1.75rem;\n}\n.text-xs {\n  font-size: 0.75rem;\n  line-height: 1rem;\n}\n.font-bold {\n  font-weight: 700;\n}\n.font-medium {\n  font-weight: 500;\n}\n.font-normal {\n  font-weight: 400;\n}\n.font-semibold {\n  font-weight: 600;\n}\n.capitalize {\n  text-transform: capitalize;\n}\n.tabular-nums {\n  --tw-numeric-spacing: tabular-nums;\n  font-variant-numeric: var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction);\n}\n.leading-none {\n  line-height: 1;\n}\n.leading-relaxed {\n  line-height: 1.625;\n}\n.leading-tight {\n  line-height: 1.25;\n}\n.tracking-tight {\n  letter-spacing: -0.025em;\n}\n.text-background {\n  color: hsl(var(--background));\n}\n.text-card-foreground {\n  color: hsl(var(--card-foreground));\n}\n.text-cyber-darkBlue {\n  --tw-text-opacity: 1;\n  color: rgb(30 58 138 / var(--tw-text-opacity, 1));\n}\n.text-cyber-lightBlue {\n  --tw-text-opacity: 1;\n  color: rgb(59 130 246 / var(--tw-text-opacity, 1));\n}\n.text-cyber-navy {\n  --tw-text-opacity: 1;\n  color: rgb(15 23 42 / var(--tw-text-opacity, 1));\n}\n.text-danger {\n  --tw-text-opacity: 1;\n  color: rgb(255 59 48 / var(--tw-text-opacity, 1));\n}\n.text-destructive-foreground {\n  color: hsl(var(--destructive-foreground));\n}\n.text-foreground {\n  color: hsl(var(--foreground));\n}\n.text-muted-foreground {\n  color: hsl(var(--muted-foreground));\n}\n.text-primary {\n  color: hsl(var(--primary));\n}\n.text-primary-foreground {\n  color: hsl(var(--primary-foreground));\n}\n.text-secondary {\n  color: hsl(var(--secondary));\n}\n.text-secondary-foreground {\n  color: hsl(var(--secondary-foreground));\n}\n.text-warning {\n  --tw-text-opacity: 1;\n  color: rgb(255 149 0 / var(--tw-text-opacity, 1));\n}\n.underline {\n  text-decoration-line: underline;\n}\n.shadow-sm {\n  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);\n  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);\n  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);\n}\n.shadow-xl {\n  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);\n  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);\n  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);\n}\n.outline-none {\n  outline: 2px solid transparent;\n  outline-offset: 2px;\n}\n.outline {\n  outline-style: solid;\n}\n.filter {\n  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);\n}\n.transition-colors {\n  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;\n  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);\n  transition-duration: 150ms;\n}\n@keyframes enter {\n\n  from {\n    opacity: var(--tw-enter-opacity, 1);\n    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0) scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), var(--tw-enter-scale, 1)) rotate(var(--tw-enter-rotate, 0));\n  }\n}\n@keyframes exit {\n\n  to {\n    opacity: var(--tw-exit-opacity, 1);\n    transform: translate3d(var(--tw-exit-translate-x, 0), var(--tw-exit-translate-y, 0), 0) scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), var(--tw-exit-scale, 1)) rotate(var(--tw-exit-rotate, 0));\n  }\n}\n.\\[overflow-wrap\\:anywhere\\] {\n  overflow-wrap: anywhere;\n}\n\n\n/* Smooth scrolling */\nhtml {\n  scroll-behavior: smooth;\n}\n\n#root {\n  min-height: 100vh;\n  width: 100%;\n}\n\n/* Keep local review styles separate from the demo shell. */\n.review-shell {\n  --muted-foreground: 215 21% 37%;\n  min-height: 100vh;\n  color: hsl(var(--foreground));\n  background: hsl(var(--background));\n}\n.review-shell :is([data-section], #desktop, #packages) {\n  scroll-margin-top: 5rem;\n}\n.review-shell :is(button, summary, input, select, [tabindex]):focus-visible {\n  outline: 3px solid #3B82F6;\n  outline-offset: -3px;\n}\n.review-shell :is(h1, [data-section], #desktop, #packages):focus-visible {\n  outline: 2px solid #3B82F6;\n  outline-offset: 4px;\n}\n.review-shell summary::-webkit-details-marker {\n  display: none;\n}\n.review-shell [data-app-row][hidden] {\n  display: none;\n}\n@media (min-width: 1024px) {\n  .review-shell :is([data-section], #desktop, #packages) {\n    scroll-margin-top: 5rem;\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  html { scroll-behavior: auto; }\n}\n\nhtml:has([data-finding-dialog][open]) { overflow: hidden; }\n\n/* Shared between the offline report and the saved-report viewer. */\n.cg-app { --rail: 15rem; padding-left: var(--rail); }\n.cg-app:not([data-view]) [data-section]:not(#overview),\n.cg-app [hidden], .cg-app:is(:not([data-view]),[data-view=\"overview\"]) .cg-return button:first-child,\n.cg-app:is(:not([data-view]),[data-view=\"overview\"]) .cg-return:not(:has(button:nth-child(2))) { display:none; }\n.cg-return { display:flex; align-items:center; }\n.cg-side {\n  position: fixed;\n  left: 0px;\n  top: 0px;\n  z-index: 20;\n  display: flex;\n  height: 100vh;\n  flex-direction: column;\n  overflow: auto;\n  border-right-width: 1px;\n  background-color: hsl(var(--sidebar-background));\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side) > span:first-child { flex-basis:100%; }\n}\n.cg-side { width:var(--rail); }\n.cg-brand,.cg-bar {\n  display: flex;\n  height: 4rem;\n  flex-shrink: 0;\n  align-items: center;\n  gap: 0.75rem;\n  border-bottom-width: 1px;\n  padding-left: 1.5rem;\n  padding-right: 1.5rem;\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-brand),.cg-app :is(#settings,#coverage) :is(a,summary.cg-bar) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-brand) > span:first-child,.cg-app :is(#settings,#coverage) :is(a,summary.cg-bar) > span:first-child { flex-basis:100%; }\n}\n.cg-brand {\n  font-size: 1.25rem;\n  line-height: 1.75rem;\n  font-weight: 700;\n  letter-spacing: -0.025em;\n}\n.cg-bar {\n  position: sticky;\n  top: 0px;\n  z-index: 10;\n  background-color: hsl(var(--background));\n}\n.cg-bar button {\n  display: flex;\n  min-height: 2.75rem;\n  align-items: center;\n  justify-content: center;\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-bar button) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-bar button) > span:first-child { flex-basis:100%; }\n}\n.cg-search {\n  margin-left: 1rem;\n  gap: 0.5rem;\n  border-radius: 9999px;\n  background-color: hsl(var(--secondary));\n  padding-left: 1rem;\n  padding-right: 1rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  color: hsl(var(--muted-foreground));\n}\n.cg-side nav > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));\n}\n.cg-side nav {\n  padding: 0.75rem;\n}\n.cg-side [data-nav] {\n  display: flex;\n  width: 100%;\n  align-items: center;\n  gap: 0.75rem;\n  border-radius: var(--radius);\n  padding-left: 1rem;\n  padding-right: 1rem;\n  padding-top: 0.75rem;\n  padding-bottom: 0.75rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  font-weight: 500;\n}\n.cg-app header > div > .cg-side [data-nav] {\n  box-shadow:0 5px 20px hsl(var(--foreground) / .075);\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side [data-nav]) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side [data-nav]) > span:first-child { flex-basis:100%; }\n}\n.cg-side [data-nav]:hover {\n  background-color: hsl(var(--sidebar-accent));\n}\n.cg-side [data-nav][aria-current] {\n  background-color: hsl(var(--primary));\n  font-weight: 700;\n  --tw-text-opacity: 1;\n  color: rgb(15 23 42 / var(--tw-text-opacity, 1));\n}\n.cg-private {\n  margin-top: auto;\n  display: flex;\n  align-items: center;\n  gap: 0.5rem;\n  border-top-width: 1px;\n  padding: 1.25rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  color: hsl(var(--muted-foreground));\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-private) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-private) > span:first-child { flex-basis:100%; }\n}\n.cg-app main > [data-section]:not(header),.cg-app header > div > .rounded-lg,.cg-start {\n  box-shadow:0 5px 20px hsl(var(--foreground) / .075);\n}\n.cg-charts {\n  display: grid;\n  gap: 1.25rem; grid-template-columns:repeat(2,minmax(0,1fr));\n}\n.cg-charts > div {\n  display: flex;\n  flex-direction: column;\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-charts > div) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-charts > div) > span:first-child { flex-basis:100%; }\n}\n.cg-chart-action {\n  margin-top: auto;\n  display: inline-flex;\n  min-height: 2.75rem;\n  align-items: center;\n  gap: 0.5rem;\n  align-self: flex-start;\n  border-radius: calc(var(--radius) - 2px);\n  border-width: 1px;\n  background-color: hsl(var(--secondary));\n  padding-left: 1rem;\n  padding-right: 1rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  font-weight: 600;\n}\n.cg-chart-action:hover {\n  background-color: hsl(var(--muted));\n}\n.cg-start {\n  border-left-width: 4px;\n  border-left-color: hsl(var(--primary));\n}\n.cg-stat button { transition:transform .16s; }\n.cg-stat button:hover { transform:translateY(-2px); }\n.cg-stat button > span:first-child {\n  flex-direction: row-reverse;\n}\n.cg-app main > [data-section] { margin-top:0; }\n.cg-app .cg-return:not(:empty) + [data-section]:not(header) { margin-top:.5rem; }\n.cg-stat button > span:first-child > span {\n  background-color: hsl(var(--primary) / 0.1);\n  color: hsl(var(--primary));\n}\n.cg-stat button > span:first-child > svg {\n  opacity: 0.6;\n}\n.cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:5rem; }\n.cg-app [data-section]:focus-visible { outline-offset:-2px; }\n@media(min-width:1000px) {\n  .cg-compact { --rail:5rem; }\n  .cg-compact .cg-side :is(span,.cg-private) { display:none; }\n  .cg-compact .cg-brand { font-size:0; gap:0; }\n  .cg-compact [data-nav] { justify-content:center; }\n}\n@media(max-width:999px) {\n  .cg-app { padding:0; }\n  .cg-side {\n    position: sticky;\n    height: auto;\n    width: 100%;\n    border-bottom-width: 1px;\n    border-right-width: 0px;\n  }\n  .cg-brand,.cg-private,.cg-bar [data-collapse] { display:none; }\n  .cg-side nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); padding:.35rem; gap:.25rem; }\n  .cg-side nav [data-nav] {\n    margin: 0px;\n    flex-direction: column;\n    justify-content: center;\n    gap: 0.25rem;\n    padding-left: 0px;\n    padding-right: 0px;\n    padding-top: 0.5rem;\n    padding-bottom: 0.5rem;\n    font-size: 0.75rem;\n    line-height: 1rem;\n  }\n  .cg-bar {\n    position: static;\n    height: 3.5rem;\n    padding-left: 1rem;\n    padding-right: 1rem;\n  }\n  .cg-bar:before { content:\"CyberGuard\"; font-weight:700; }\n  .cg-bar strong { display:none; }\n  .cg-search {\n    margin-left: auto;\n  }\n}\n@media(max-width:720px) {\n  .cg-charts { grid-template-columns:1fr; }\n  .cg-search span { display:none; }\n  .cg-side nav { grid-template-columns:repeat(3,minmax(0,1fr)); }\n  .cg-side nav [data-nav] { flex-direction:row; min-height:2.75rem; }\n  .cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:7rem; }\n}\n@media(max-width:385px) { .cg-side nav [data-nav] svg { display:none; } }\n@media(prefers-reduced-motion:no-preference) {\n  .cg-app [data-section]:not([hidden]) { animation:cg-enter .22s ease-out; }\n  @keyframes cg-enter { from { opacity:.45; transform:translateY(5px); } }\n}\n@media print {\n  .cg-app { padding:0; }\n  .cg-app .cg-side,.cg-app .cg-bar,.cg-app .cg-return { display:none; }\n  .cg-app [data-section] { display:block!important; }\n}\n\n.cg-app a:is([href^=\"ms-settings:\"],[href^=\"windowsdefender:\"]):focus-visible { outline: 2px solid currentColor; }\n.cg-chart-chip {\n  display: inline-flex;\n  min-height: 2.75rem;\n  align-items: center;\n  border-radius: 9999px;\n  border-width: 1px;\n  background-color: hsl(var(--secondary));\n  padding-left: 0.75rem;\n  padding-right: 0.75rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  font-weight: 600;\n}\n.cg-chart-chip:hover {\n  border-color: hsl(var(--primary));\n  background-color: hsl(var(--primary) / 0.1);\n}\n\n.cg-app #settings summary, .cg-app #coverage summary { list-style: none; }\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.flex) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.flex) > span:first-child { flex-basis:100%; }\n}\n\n.cg-protection-grid,.cg-check-grid {\n  display:grid;\n  grid-template-columns:repeat(2,minmax(0,1fr));\n  gap:.75rem;\n}\n.cg-overview-tile {\n  position: relative;\n  display: flex;\n  min-width: 0px;\n  flex-direction: column;\n  align-items: flex-start;\n  gap: 0.5rem;\n  border-radius: var(--radius);\n  border-width: 1px;\n  background-color: hsl(var(--card));\n  padding: 0.75rem;\n  text-align: left;\n}\n.cg-app header > div > .cg-overview-tile {\n  box-shadow:0 5px 20px hsl(var(--foreground) / .075);\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-overview-tile) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-overview-tile) > span:first-child { flex-basis:100%; }\n}\n.cg-protection-grid .cg-overview-tile {\n  padding: 1rem;\n  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);\n  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);\n  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);\n}\n.cg-check-grid .cg-overview-tile {\n  background-color: hsl(var(--background));\n}\nbutton.cg-overview-tile:hover {\n  border-color: hsl(var(--primary));\n  background-color: hsl(var(--secondary));\n}\n.cg-app [data-detail-target] { scroll-margin-top:7rem; }\n.cg-app [data-detail-target]:focus {\n  background-color: hsl(var(--secondary));\n  outline-style: solid;\n  outline-width: 2px;\n  outline-color: hsl(var(--primary));\n}\n@media (min-width:640px) {\n  .cg-check-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }\n}\n@media (min-width:1150px) {\n  .cg-protection-grid,.cg-check-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }\n}\n.backdrop\\:bg-cyber-navy\\/60::backdrop {\n  background-color: rgb(15 23 42 / 0.6);\n}\n.focus-within\\:ring-2:focus-within {\n  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);\n  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);\n  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);\n}\n.focus-within\\:ring-ring:focus-within {\n  --tw-ring-color: hsl(var(--ring));\n}\n.hover\\:bg-destructive\\/80:hover {\n  background-color: hsl(var(--destructive) / 0.8);\n}\n.hover\\:bg-muted:hover {\n  background-color: hsl(var(--muted));\n}\n.hover\\:bg-primary\\/80:hover {\n  background-color: hsl(var(--primary) / 0.8);\n}\n.hover\\:bg-secondary:hover {\n  background-color: hsl(var(--secondary));\n}\n.hover\\:bg-secondary\\/80:hover {\n  background-color: hsl(var(--secondary) / 0.8);\n}\n.hover\\:underline:hover {\n  text-decoration-line: underline;\n}\n.hover\\:opacity-90:hover {\n  opacity: 0.9;\n}\n.focus\\:outline-none:focus {\n  outline: 2px solid transparent;\n  outline-offset: 2px;\n}\n.focus\\:ring-2:focus {\n  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);\n  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);\n  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);\n}\n.focus\\:ring-ring:focus {\n  --tw-ring-color: hsl(var(--ring));\n}\n.focus\\:ring-offset-2:focus {\n  --tw-ring-offset-width: 2px;\n}\n.focus-visible\\:outline-offset-4:focus-visible {\n  outline-offset: 4px;\n}\n.focus-visible\\:outline-offset-\\[-3px\\]:focus-visible {\n  outline-offset: -3px;\n}\n.group\\/ask[open] .group-open\\/ask\\:rotate-180 {\n  --tw-rotate: 180deg;\n  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));\n}\n.group\\/help[open] .group-open\\/help\\:rotate-180 {\n  --tw-rotate: 180deg;\n  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));\n}\n.group[open] .group-open\\:rotate-180 {\n  --tw-rotate: 180deg;\n  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));\n}\n@media (min-width: 640px) {\n\n  .sm\\:max-w-sm {\n    max-width: 24rem;\n  }\n\n  .sm\\:gap-3 {\n    gap: 0.75rem;\n  }\n\n  .sm\\:gap-4 {\n    gap: 1rem;\n  }\n\n  .sm\\:p-4 {\n    padding: 1rem;\n  }\n\n  .sm\\:p-6 {\n    padding: 1.5rem;\n  }\n\n  .sm\\:p-7 {\n    padding: 1.75rem;\n  }\n\n  .sm\\:px-5 {\n    padding-left: 1.25rem;\n    padding-right: 1.25rem;\n  }\n\n  .sm\\:text-3xl {\n    font-size: 1.875rem;\n    line-height: 2.25rem;\n  }\n}\n@media (min-width: 768px) {\n\n  .md\\:grid-cols-2 {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n\n  .md\\:grid-cols-4 {\n    grid-template-columns: repeat(4, minmax(0, 1fr));\n  }\n}\n@media (min-width: 1280px) {\n\n  .xl\\:grid-cols-2 {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n\n  .xl\\:px-9 {\n    padding-left: 2.25rem;\n    padding-right: 2.25rem;\n  }\n\n  .xl\\:py-6 {\n    padding-top: 1.5rem;\n    padding-bottom: 1.5rem;\n  }\n}\n").digest("base64");
+  const styleHash = (0, import_node_crypto.createHash)("sha256").update(`*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured \`sans\` font-family by default.
+5. Use the user's configured \`sans\` font-feature-settings by default.
+6. Use the user's configured \`sans\` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: Poppins, system-ui, sans-serif; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from \`html\` so users can set them as a class directly on the \`html\` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured \`mono\` font-family by default.
+2. Use the user's configured \`mono\` font-feature-settings by default.
+3. Use the user's configured \`mono\` font-variation-settings by default.
+4. Correct the odd \`em\` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent \`sub\` and \`sup\` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional \`:invalid\` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to \`inherit\` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements \`display: block\` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add \`vertical-align: middle\` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 142 70% 45%;
+    --primary-foreground: 355.7 100% 97.3%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 142 70% 45%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 142 70% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 220 33% 98%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 142 70% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 10% 96.1%;
+    --sidebar-accent-foreground: 222.2 47.4% 11.2%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 142 70% 45%;
+  }
+  * {
+  border-color: hsl(var(--border));
+}
+
+  body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    font-optical-sizing: auto;
+}
+.fixed {
+  position: fixed;
+}
+.m-3 {
+  margin: 0.75rem;
+}
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+.my-3 {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.ml-2 {
+  margin-left: 0.5rem;
+}
+.ml-auto {
+  margin-left: auto;
+}
+.mt-1 {
+  margin-top: 0.25rem;
+}
+.mt-2 {
+  margin-top: 0.5rem;
+}
+.mt-3 {
+  margin-top: 0.75rem;
+}
+.mt-4 {
+  margin-top: 1rem;
+}
+.mt-5 {
+  margin-top: 1.25rem;
+}
+.block {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.grid {
+  display: grid;
+}
+.contents {
+  display: contents;
+}
+.hidden {
+  display: none;
+}
+.h-2 {
+  height: 0.5rem;
+}
+.max-h-52 {
+  max-height: 13rem;
+}
+.max-h-96 {
+  max-height: 24rem;
+}
+.min-h-11 {
+  min-height: 2.75rem;
+}
+.min-h-9 {
+  min-height: 2.25rem;
+}
+.w-2 {
+  width: 0.5rem;
+}
+.w-full {
+  width: 100%;
+}
+.min-w-0 {
+  min-width: 0px;
+}
+.max-w-7xl {
+  max-width: 80rem;
+}
+.max-w-xl {
+  max-width: 36rem;
+}
+.flex-1 {
+  flex: 1 1 0%;
+}
+.shrink-0 {
+  flex-shrink: 0;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.select-all {
+  user-select: all;
+}
+.scroll-mt-20 {
+  scroll-margin-top: 5rem;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.items-start {
+  align-items: flex-start;
+}
+.items-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.gap-2 {
+  gap: 0.5rem;
+}
+.gap-3 {
+  gap: 0.75rem;
+}
+.gap-5 {
+  gap: 1.25rem;
+}
+.gap-x-10 {
+  column-gap: 2.5rem;
+}
+.gap-x-8 {
+  column-gap: 2rem;
+}
+.space-y-1\\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));
+}
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse));
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}
+.divide-y > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-y-reverse: 0;
+  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+  border-bottom-width: calc(1px * var(--tw-divide-y-reverse));
+}
+.overflow-auto {
+  overflow: auto;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.overflow-y-auto {
+  overflow-y: auto;
+}
+.whitespace-pre-wrap {
+  white-space: pre-wrap;
+}
+.break-words {
+  overflow-wrap: break-word;
+}
+.break-all {
+  word-break: break-all;
+}
+.rounded-full {
+  border-radius: 9999px;
+}
+.rounded-lg {
+  border-radius: var(--radius);
+}
+.rounded-md {
+  border-radius: calc(var(--radius) - 2px);
+}
+.rounded-b-md {
+  border-bottom-right-radius: calc(var(--radius) - 2px);
+  border-bottom-left-radius: calc(var(--radius) - 2px);
+}
+.rounded-t-md {
+  border-top-left-radius: calc(var(--radius) - 2px);
+  border-top-right-radius: calc(var(--radius) - 2px);
+}
+.border {
+  border-width: 1px;
+}
+.border-t {
+  border-top-width: 1px;
+}
+.border-cyber-gray {
+  --tw-border-opacity: 1;
+  border-color: rgb(100 116 139 / var(--tw-border-opacity, 1));
+}
+.border-transparent {
+  border-color: transparent;
+}
+.bg-background {
+  background-color: hsl(var(--background));
+}
+.bg-card {
+  background-color: hsl(var(--card));
+}
+.bg-cyber-gray {
+  --tw-bg-opacity: 1;
+  background-color: rgb(100 116 139 / var(--tw-bg-opacity, 1));
+}
+.bg-cyber-lightBlue {
+  --tw-bg-opacity: 1;
+  background-color: rgb(59 130 246 / var(--tw-bg-opacity, 1));
+}
+.bg-cyber-navy {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}
+.bg-danger-subtle {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 206 203 / var(--tw-bg-opacity, 1));
+}
+.bg-destructive {
+  background-color: hsl(var(--destructive));
+}
+.bg-primary {
+  background-color: hsl(var(--primary));
+}
+.bg-secondary {
+  background-color: hsl(var(--secondary));
+}
+.bg-transparent {
+  background-color: transparent;
+}
+.bg-warning-subtle {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 228 179 / var(--tw-bg-opacity, 1));
+}
+.p-3 {
+  padding: 0.75rem;
+}
+.p-5 {
+  padding: 1.25rem;
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+.px-2\\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+.py-0\\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.py-1\\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+.py-10 {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.py-5 {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.pb-3 {
+  padding-bottom: 0.75rem;
+}
+.pb-5 {
+  padding-bottom: 1.25rem;
+}
+.pt-0 {
+  padding-top: 0px;
+}
+.text-right {
+  text-align: right;
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+.font-bold {
+  font-weight: 700;
+}
+.font-medium {
+  font-weight: 500;
+}
+.font-normal {
+  font-weight: 400;
+}
+.font-semibold {
+  font-weight: 600;
+}
+.capitalize {
+  text-transform: capitalize;
+}
+.leading-none {
+  line-height: 1;
+}
+.leading-relaxed {
+  line-height: 1.625;
+}
+.tracking-tight {
+  letter-spacing: -0.025em;
+}
+.text-background {
+  color: hsl(var(--background));
+}
+.text-card-foreground {
+  color: hsl(var(--card-foreground));
+}
+.text-cyber-darkBlue {
+  --tw-text-opacity: 1;
+  color: rgb(30 58 138 / var(--tw-text-opacity, 1));
+}
+.text-destructive-foreground {
+  color: hsl(var(--destructive-foreground));
+}
+.text-foreground {
+  color: hsl(var(--foreground));
+}
+.text-muted-foreground {
+  color: hsl(var(--muted-foreground));
+}
+.text-primary {
+  color: hsl(var(--primary));
+}
+.text-primary-foreground {
+  color: hsl(var(--primary-foreground));
+}
+.text-secondary-foreground {
+  color: hsl(var(--secondary-foreground));
+}
+.underline {
+  text-decoration-line: underline;
+}
+.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.outline-none {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.outline {
+  outline-style: solid;
+}
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+@keyframes enter {
+
+  from {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0) scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), var(--tw-enter-scale, 1)) rotate(var(--tw-enter-rotate, 0));
+  }
+}
+@keyframes exit {
+
+  to {
+    opacity: var(--tw-exit-opacity, 1);
+    transform: translate3d(var(--tw-exit-translate-x, 0), var(--tw-exit-translate-y, 0), 0) scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), var(--tw-exit-scale, 1)) rotate(var(--tw-exit-rotate, 0));
+  }
+}
+.\\[overflow-wrap\\:anywhere\\] {
+  overflow-wrap: anywhere;
+}
+
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Local review styles, separate from the demo shell above.
+   Brand colors come from the :root tokens and the cyber/danger/warning palette in tailwind.config.ts.
+   Change them there. This block only names how the report uses them. */
+.review-shell {
+  --muted-foreground: 215 21% 37%;
+  --radius: .375rem;
+  --plate: #0F172A;
+  --plate-line: hsl(var(--primary));
+  --on-plate: hsl(var(--background));
+  --on-plate-soft: #E2E8F0;
+  --on-brand: #0F172A;
+  --link: #1E3A8A;
+  --high-mark: #FF3B30;
+  --review-mark: #FF9500;
+  --unknown-mark: #3B82F6;
+  --display: 'Bahnschrift', 'DIN Alternate', 'Segoe UI Variable Display', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+  font-family: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+}
+.review-shell :is(h1,h2) { font-family:var(--display); letter-spacing:0; text-wrap:balance; }
+.review-shell :is(button, summary, input, select, a, [tabindex]):focus-visible {
+  outline: 3px solid #3B82F6;
+  outline-offset: 2px;
+}
+.review-shell summary::-webkit-details-marker { display:none; }
+.review-shell [data-app-row][hidden] { display:none; }
+html:has([data-finding-dialog][open]) { overflow:hidden; }
+
+/* Shared between the offline report and the saved-report viewer. */
+.cg-app { --rail:13rem; padding-left:var(--rail); }
+.cg-app:not([data-view]) [data-section]:not(#overview),
+.cg-app [hidden], .cg-app:is(:not([data-view]),[data-view="overview"]) .cg-return button:first-child,
+.cg-app:is(:not([data-view]),[data-view="overview"]) .cg-return:not(:has(button:nth-child(2))) { display:none; }
+.cg-return { display:flex; align-items:center; }
+.cg-side {
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  z-index: 20;
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  overflow: auto;
+  border-right-width: 1px;
+  background-color: hsl(var(--background));
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side) > span:first-child { flex-basis:100%; }
+}
+.cg-side { width:var(--rail); }
+.cg-brand,.cg-bar {
+  display: flex;
+  height: 3.5rem;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.75rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-brand),.cg-app :is(#settings,#coverage) :is(a,summary.cg-bar) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-brand) > span:first-child,.cg-app :is(#settings,#coverage) :is(a,summary.cg-bar) > span:first-child { flex-basis:100%; }
+}
+.cg-brand {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+}
+#coverage :is(a,summary) > .cg-brand::first-letter { text-transform:uppercase; }
+.cg-brand { font-family:var(--display); }
+.cg-bar {
+  position: sticky;
+  top: 0px;
+  z-index: 10;
+  border-bottom-width: 1px;
+  background-color: hsl(var(--background));
+}
+.cg-bar strong {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+#coverage :is(a,summary) > .cg-bar strong::first-letter { text-transform:uppercase; }
+.cg-bar button {
+  display: flex;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: calc(var(--radius) - 2px);
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-bar button) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-bar button) > span:first-child { flex-basis:100%; }
+}
+.cg-bar button:hover {
+  background-color: hsl(var(--secondary));
+}
+.cg-search {
+  gap: 0.5rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--muted-foreground));
+}
+.cg-side nav > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}
+.cg-side nav {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.cg-side [data-nav] {
+  display: flex;
+  min-height: 2.75rem;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: calc(var(--radius) - 2px);
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side [data-nav]) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side [data-nav]) > span:first-child { flex-basis:100%; }
+}
+.cg-side [data-nav]:hover {
+  background-color: hsl(var(--secondary));
+}
+.cg-side [data-nav][aria-current] {
+  background-color: hsl(var(--primary));
+  font-weight: 700; color:var(--on-brand);
+}
+.cg-private {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--muted-foreground));
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-private) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-private) > span:first-child { flex-basis:100%; }
+}
+.cg-app main > [data-section] { margin-top:0; }
+.cg-app .cg-return:not(:empty) + [data-section]:not(header) { margin-top:.5rem; }
+.cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:5rem; }
+.cg-app [data-detail-target] { scroll-margin-top:7rem; }
+.cg-app [data-detail-target]:focus {
+  background-color: hsl(var(--secondary));
+  outline-style: solid;
+  outline-width: 2px;
+  outline-color: hsl(var(--primary));
+}
+.cg-app [data-section]:focus-visible,.cg-app h1:focus-visible { outline:none; }
+
+/* Overview: statement, map, then the details behind it. */
+.cg-overview { display:grid; gap:1.75rem; }
+.cg-lead h1 { font-size:clamp(1.75rem,1.2rem + 1.9vw,2.5rem); line-height:1.12; font-weight:600; }
+.cg-lead h1 span { color:hsl(var(--muted-foreground)); }
+.cg-lead p {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--muted-foreground));
+}
+.cg-lead b {
+  font-weight: 600;
+  color: hsl(var(--foreground));
+}
+#coverage :is(a,summary) > .cg-lead b::first-letter { text-transform:uppercase; }
+.cg-lead b { overflow-wrap:anywhere; }
+
+/* Coverage marks: full, half, dashed outline. */
+[data-mark] { display:inline-block; flex:none; width:.7rem; height:.7rem; border:1.5px solid currentColor; }
+[data-mark="complete"] { background:currentColor; }
+[data-mark="partial"] { background:linear-gradient(to right,currentColor 50%,transparent 50%); }
+[data-mark="unknown"] { border-style:dashed; }
+
+.cg-map {
+  container-type:inline-size;
+  border-radius:.625rem;
+  background:var(--plate);
+  color:var(--on-plate);
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+.cg-map-head { display:flex; flex-wrap:wrap; align-items:baseline; gap:.15rem 1rem; padding:1.1rem 1.25rem .35rem; }
+.cg-map-head h2 { font-size:1.25rem; font-weight:600; }
+.cg-map-head p,.cg-map-key p { font-size:.8125rem; color:var(--on-plate-soft); }
+.cg-map-plan { display:grid; gap:1rem; padding:.75rem 1.25rem 1.1rem; }
+.cg-map-area { display:grid; align-content:start; gap:.5rem; min-width:0; }
+.cg-map-area h3 { font-size:.8125rem; font-weight:600; color:var(--on-plate-soft); }
+.cg-map-pc { display:grid; gap:1rem; padding:.85rem; border:2px solid var(--plate-line); border-radius:.5rem; }
+.cg-node {
+  display:flex; flex-wrap:wrap; align-items:center; gap:.2rem .6rem; width:100%; min-height:3.4rem; padding:.45rem .65rem;
+  text-align:left; font-size:.875rem; border-radius:.3rem; background:hsl(var(--background) / .1);
+}
+.cg-node-name { flex-basis:100%; font-weight:600; line-height:1.25; }
+.cg-node-state { display:inline-flex; align-items:center; gap:.4rem; font-size:.8125rem; color:var(--on-plate-soft); }
+button.cg-node { transition:background-color .15s; }
+button.cg-node:hover { background:hsl(var(--background) / .2); }
+.cg-map button:focus-visible { outline-color:var(--on-plate); }
+.cg-pin { margin-left:auto; padding:.05rem .45rem; border-radius:.25rem; font-size:.8125rem; font-weight:600;
+  border:1.5px solid transparent; }
+.cg-pin[data-pin="review"] { background:var(--review-mark); color:hsl(var(--foreground)); }
+.cg-pin[data-pin="high"] { background:var(--high-mark); color:var(--on-brand); }
+.cg-pin[data-pin="unknown"] { border:1.5px dashed currentColor; }
+
+/* The wall: a solid course per profile that is on, an open gap for off, dashes for unknown. */
+.cg-wall { display:grid; gap:3px; width:100%; margin:.3rem 0; font-size:.8125rem; }
+.cg-wall > span { display:flex; justify-content:space-between; gap:.5rem; padding:.3rem .55rem; border:1.5px solid transparent; border-radius:2px; }
+.cg-wall b { font-weight:600; }
+[data-wall="On"] { background:hsl(var(--primary)); color:var(--on-brand); }
+.cg-wall [data-wall="Off"] { border-color:var(--on-plate); }
+.cg-wall [data-wall="Unknown"] { border:1.5px dashed var(--on-plate-soft); }
+
+.cg-map-key { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem 1.5rem; padding:.35rem 1.25rem .5rem; border-top:1px solid hsl(var(--background) / .2); }
+.cg-map-key dl { display:flex; flex-wrap:wrap; gap:0 1.5rem; font-size:.875rem; }
+.cg-map-key dl > div { display:flex; align-items:center; gap:.5rem; min-height:2.75rem; }
+.cg-map-key dt { display:flex; align-items:center; gap:.5rem; }
+.cg-map-key dd { font-weight:600; font-variant-numeric:tabular-nums; }
+:is(.cg-map-key,.cg-severity-key) button { min-height:2.75rem; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.25em; }
+:is(.cg-map-key,.cg-severity-key) button:hover { text-decoration-thickness:2px; }
+@container (min-width:34rem) {
+  .cg-map-plan { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .cg-map-pc { grid-column:1 / -1; grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@container (min-width:56rem) {
+  .cg-map-plan { grid-template-columns:minmax(0,.85fr) minmax(0,1.05fr) minmax(0,3.6fr); gap:.85rem; }
+  .cg-map-area:not(.cg-map-pc *) { padding-top:calc(.85rem + 2px); }
+  .cg-map-pc { grid-column:auto; }
+}
+
+.cg-columns { display:grid; gap:2rem 3rem; }
+.cg-stack { display:grid; align-content:start; gap:2rem; min-width:0; }
+.cg-block { min-width:0; }
+.cg-block h2 { font-size:1.25rem; font-weight:600; }
+.cg-note {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--muted-foreground));
+}
+.cg-more {
+  margin-top: 0.25rem;
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+#coverage :is(a,summary) > .cg-more::first-letter { text-transform:uppercase; }
+.cg-more:hover {
+  text-decoration-line: underline;
+}
+.cg-more { color:var(--link); }
+@media(min-width:1100px) { .cg-columns { grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); } }
+
+.cg-severity { display:block; width:100%; height:.5rem; margin-top:.8rem; }
+rect[data-severity="high"] { fill:var(--high-mark); }
+rect[data-severity="review"] { fill:var(--review-mark); }
+rect[data-severity="unknown"] { fill:var(--unknown-mark); }
+i[data-severity] { display:inline-block; flex:none; width:.7rem; height:.7rem; border-radius:50%; }
+i[data-severity="high"] { background:var(--high-mark); }
+i[data-severity="review"] { background:var(--review-mark); }
+i[data-severity="unknown"] { border:2px dashed var(--unknown-mark); }
+.cg-severity-key { display:flex; flex-wrap:wrap; gap:0 1.5rem; font-size:.875rem; }
+.cg-severity-key > div { display:flex; align-items:center; gap:.5rem; min-height:2.75rem; }
+.cg-severity-key dt { display:flex; align-items:center; gap:.5rem; }
+.cg-severity-key dd { font-weight:600; font-variant-numeric:tabular-nums; }
+
+.cg-findings { border-top:1px solid hsl(var(--border)); }
+.cg-findings li { border-bottom:1px solid hsl(var(--border)); }
+.cg-findings button { display:flex; align-items:center; gap:.85rem; width:100%; min-height:3.75rem; padding:.6rem .5rem; text-align:left; }
+.cg-findings button:hover { background:hsl(var(--card)); }
+.cg-finding-title { flex:1; min-width:0; font-weight:600; line-height:1.35; overflow-wrap:anywhere; }
+:is(.cg-finding-title,[data-finding] summary > span,[data-finding-body] h2 > span)::first-letter,#coverage :is(a,summary) > .font-semibold::first-letter { text-transform:uppercase; }
+.cg-finding-title small { display:block; font-size:.8125rem; font-weight:400; color:hsl(var(--muted-foreground)); }
+.cg-open { font-size:.875rem; font-weight:600; color:var(--link); border:1px solid hsl(var(--border)); background:hsl(var(--card)); padding:.3rem .7rem; border-radius:.375rem; }
+
+.cg-readings { margin-top:.5rem; border-top:1px solid hsl(var(--border)); }
+.cg-reading { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; width:100%; min-height:2.9rem; padding:.55rem .5rem; text-align:left; font-size:.875rem; border-bottom:1px solid hsl(var(--border)); }
+button.cg-reading:hover { background:hsl(var(--card)); }
+.cg-reading > :last-child { font-family:var(--display); font-size:1.25rem; line-height:1.2; font-weight:600; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.cg-reading > .cg-unread { font-weight:400; color:hsl(var(--muted-foreground)); text-decoration:underline dashed 1px; text-underline-offset:.3em; }
+
+.cg-gap {
+  border-radius: calc(var(--radius) - 2px);
+  background-color: hsl(var(--card));
+  padding: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.cg-gap button {
+  min-height: 2.75rem;
+}
+.cg-dialog {
+  margin: auto;
+  max-height: 85dvh;
+  width: min(36rem,92vw);
+  overflow: auto;
+  border-radius: var(--radius);
+  background-color: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.cg-dialog::backdrop {
+  background-color: rgb(15 23 42 / 0.6);
+}
+.cg-dialog > form {
+  position: sticky;
+  top: 0px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom-width: 1px;
+  background-color: hsl(var(--card));
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-dialog > form) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-dialog > form) > span:first-child { flex-basis:100%; }
+}
+
+@media(min-width:1000px) {
+  .cg-compact { --rail:4.5rem; }
+  .cg-compact .cg-side :is(span,.cg-private) { display:none; }
+  .cg-compact .cg-brand { font-size:0; gap:0; }
+  .cg-compact [data-nav] { justify-content:center; }
+}
+@media(max-width:999px) {
+  .cg-app { padding:0; }
+  .cg-side {
+    position: sticky;
+    height: auto;
+    width: 100%;
+    border-bottom-width: 1px;
+    border-right-width: 0px;
+  }
+  .cg-brand,.cg-private,.cg-bar [data-collapse] { display:none; }
+  .cg-side nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); padding:.35rem; gap:.25rem; }
+  .cg-side nav [data-nav] {
+    margin: 0px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.25rem;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  .cg-bar {
+    position: static;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .cg-bar:before { content:"CyberGuard"; font:600 1.125rem var(--display); }
+  .cg-bar strong { display:none; }
+  .cg-search {
+    margin-left: auto;
+  }
+}
+@media(max-width:720px) {
+  .cg-search span { display:none; }
+  .cg-side nav { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .cg-side nav [data-nav] { flex-direction:row; min-height:2.75rem; }
+  .cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:7rem; }
+}
+@media(max-width:385px) { .cg-side nav [data-nav] svg { display:none; } }
+@media(prefers-reduced-motion:no-preference) {
+  .cg-app [data-section]:not([hidden]) { animation:cg-enter .18s ease-out; }
+  @keyframes cg-enter { from { opacity:.6; } }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+@media print {
+  .cg-app { padding:0; }
+  .cg-app .cg-side,.cg-app .cg-bar,.cg-app .cg-return { display:none; }
+  .cg-app [data-section] { display:block!important; }
+}
+
+.cg-app #settings summary, .cg-app #coverage summary { list-style:none; }
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.flex) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.flex) > span:first-child { flex-basis:100%; }
+}
+.focus-within\\:ring-2:focus-within {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.focus-within\\:ring-ring:focus-within {
+  --tw-ring-color: hsl(var(--ring));
+}
+.hover\\:bg-destructive\\/80:hover {
+  background-color: hsl(var(--destructive) / 0.8);
+}
+.hover\\:bg-muted:hover {
+  background-color: hsl(var(--muted));
+}
+.hover\\:bg-primary\\/80:hover {
+  background-color: hsl(var(--primary) / 0.8);
+}
+.hover\\:bg-secondary:hover {
+  background-color: hsl(var(--secondary));
+}
+.hover\\:bg-secondary\\/80:hover {
+  background-color: hsl(var(--secondary) / 0.8);
+}
+.hover\\:underline:hover {
+  text-decoration-line: underline;
+}
+.hover\\:opacity-90:hover {
+  opacity: 0.9;
+}
+.focus\\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.focus\\:ring-2:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.focus\\:ring-ring:focus {
+  --tw-ring-color: hsl(var(--ring));
+}
+.focus\\:ring-offset-2:focus {
+  --tw-ring-offset-width: 2px;
+}
+.focus-visible\\:outline-offset-4:focus-visible {
+  outline-offset: 4px;
+}
+.focus-visible\\:outline-offset-\\[-3px\\]:focus-visible {
+  outline-offset: -3px;
+}
+.group\\/ask[open] .group-open\\/ask\\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.group\\/help[open] .group-open\\/help\\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.group[open] .group-open\\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+@media (min-width: 640px) {
+
+  .sm\\:max-w-sm {
+    max-width: 24rem;
+  }
+
+  .sm\\:gap-3 {
+    gap: 0.75rem;
+  }
+
+  .sm\\:p-6 {
+    padding: 1.5rem;
+  }
+
+  .sm\\:p-7 {
+    padding: 1.75rem;
+  }
+
+  .sm\\:px-5 {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+}
+@media (min-width: 768px) {
+
+  .md\\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1280px) {
+
+  .xl\\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .xl\\:px-9 {
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
+  }
+
+  .xl\\:py-6 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+}
+`).digest("base64");
   const scriptHash = (0, import_node_crypto.createHash)("sha256").update('(()=>{function y(e,s=!0){let o=document.querySelector(".cg-app"),n=document.getElementById(e),a=n?.closest("[data-section]");if(!o||!n||!a||!o.contains(a))return;n.hasAttribute("data-detail-target")&&m(a);let l=n.hasAttribute("data-detail-target")?e:a.id,i=o.querySelector("[data-nav][aria-current]")?.dataset.jump;if(s&&(location.hash.slice(1)||i)!==l)try{history.pushState(null,"","#"+l)}catch{}let c=document.getElementById(i||"overview");c&&(c.dataset.position=String(window.scrollY)),o.querySelectorAll("[data-section]").forEach(t=>{t.hidden=t!==a}),o.dataset.view=a.id;let r=o.querySelector("[data-location]");if(o.querySelectorAll("[data-nav]").forEach(t=>{t.dataset.jump===a.id?(t.setAttribute("aria-current","page"),r&&(r.textContent=t.getAttribute("aria-label"))):t.removeAttribute("aria-current")}),e==="desktop"||e==="packages"){let t=a.querySelector("[data-app-search]");t?.value&&(t.value="",t.dispatchEvent(new Event("input",{bubbles:!0}))),n.querySelector("ul")?.scrollTo(0,0)}((e==="apps"&&s?n.querySelector("[data-app-search]"):n)??n).focus({preventScroll:!0}),n!==a?n.scrollIntoView({behavior:"instant",block:"start"}):window.scrollTo({top:e==="apps"&&s?0:Number(a.dataset.position||0),behavior:"instant"})}function m(e,s,o=""){let n=e.querySelector("[data-reset-filter]");n&&(e.querySelectorAll("[data-level],[data-status]").forEach(a=>{a.hidden=!!s&&(a.dataset.level??a.dataset.status)!==s}),n.hidden=!s,n.textContent=s?o+" \\xB7 Show all":"")}function S(){let e=location.hash.slice(1);y(document.getElementById(e)?.matches("[data-section],[data-detail-target]")?e:"overview",!1)}window.addEventListener("popstate",S);document.querySelector(".cg-app")&&location.hash&&S();document.addEventListener("click",async e=>{let s=e.target instanceof Element?e.target.closest("[data-collapse]"):null;if(s){let t=s.closest(".cg-app")?.classList.toggle("cg-compact");s.setAttribute("aria-pressed",String(t));return}let o=e.target instanceof Element?e.target.closest("[data-open-finding]")?.dataset.openFinding:void 0;if(o){let t=document.getElementById(o),d=document.querySelector("[data-finding-dialog]"),f=d?.querySelector("[data-finding-body]");if(t instanceof HTMLDetailsElement&&d&&f){let p=document.createElement("h2");p.className="flex flex-wrap items-center gap-3 p-5";let g=t.querySelector("summary"),h=t.querySelector(":scope > div");if(!g||!h)return;for(let E of g.children)E.tagName!=="svg"&&p.append(E.cloneNode(!0));f.replaceChildren(p,h.cloneNode(!0)),d.showModal(),d.scrollTop=0}return}let n=e.target instanceof Element?e.target.closest("[data-reset-filter]"):null;if(n){let t=n.closest("[data-section]");t&&m(t),t?.focus();return}let a=e.target instanceof Element?e.target.closest("[data-jump]"):null;if(a?.dataset.jump){let t=document.getElementById(a.dataset.jump);t&&!a.hasAttribute("data-nav")&&m(t,a.dataset.filter,a.textContent??""),y(a.dataset.jump),a.dataset.filter&&window.scrollTo({top:0,behavior:"instant"});return}let l=e.target instanceof Element?e.target.closest("[data-clear-search]"):null;if(l){let t=l.closest("[data-inventory]")?.querySelector("[data-app-search]");t&&(t.value="",t.focus(),t.dispatchEvent(new Event("input",{bubbles:!0})));return}let i=e.target instanceof Element?e.target.closest("button[data-copy-request]"):null,c=i?.closest("[data-request]"),r=c?.querySelector("[data-copy-text]"),u=c?.querySelector("[data-copy-status]");if(!(!i||!r||!u||!r.textContent))try{await navigator.clipboard.writeText(r.textContent),u.textContent=r.hidden?"Copied.":"Copied. Paste into your agent chat to continue."}catch{r.hidden=!1,r.focus();let t=document.createRange();t.selectNodeContents(r);let d=window.getSelection();d?.removeAllRanges(),d?.addRange(t),u.textContent="Copy is unavailable. Select the text and press Ctrl+C, or use your device\\u2019s Copy action."}});document.addEventListener("input",e=>{let s=e.target;if(!(s instanceof HTMLInputElement)||!s.matches("[data-app-search]"))return;let o=s.closest("[data-inventory]");if(!o)return;let n=s.value.trim().toLowerCase(),a=0;o.querySelectorAll("[data-app-row]").forEach(c=>{c.hidden=!Array.from(c.querySelectorAll("bdi")).some(r=>r.textContent?.toLowerCase().includes(n)),c.hidden||a++});let l=o.querySelector("[data-clear-search]");l&&(l.hidden=!n),o.querySelectorAll("[data-no-matches]").forEach(c=>{let r=c.previousElementSibling;c.hidden=!!r?.querySelector("[data-app-row]:not([hidden])")});let i=o.querySelector("[data-results]");i&&(i.textContent=n?a+" matching records":"")});})();\n').digest("base64");
   const policy = "default-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-" + styleHash + "'" + (interactive ? "; script-src 'sha256-" + scriptHash + "'" : "");
-  const html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="' + policy + "\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>CyberGuard | Windows device review</title><style>*, ::before, ::after {\n  --tw-border-spacing-x: 0;\n  --tw-border-spacing-y: 0;\n  --tw-translate-x: 0;\n  --tw-translate-y: 0;\n  --tw-rotate: 0;\n  --tw-skew-x: 0;\n  --tw-skew-y: 0;\n  --tw-scale-x: 1;\n  --tw-scale-y: 1;\n  --tw-pan-x:  ;\n  --tw-pan-y:  ;\n  --tw-pinch-zoom:  ;\n  --tw-scroll-snap-strictness: proximity;\n  --tw-gradient-from-position:  ;\n  --tw-gradient-via-position:  ;\n  --tw-gradient-to-position:  ;\n  --tw-ordinal:  ;\n  --tw-slashed-zero:  ;\n  --tw-numeric-figure:  ;\n  --tw-numeric-spacing:  ;\n  --tw-numeric-fraction:  ;\n  --tw-ring-inset:  ;\n  --tw-ring-offset-width: 0px;\n  --tw-ring-offset-color: #fff;\n  --tw-ring-color: rgb(59 130 246 / 0.5);\n  --tw-ring-offset-shadow: 0 0 #0000;\n  --tw-ring-shadow: 0 0 #0000;\n  --tw-shadow: 0 0 #0000;\n  --tw-shadow-colored: 0 0 #0000;\n  --tw-blur:  ;\n  --tw-brightness:  ;\n  --tw-contrast:  ;\n  --tw-grayscale:  ;\n  --tw-hue-rotate:  ;\n  --tw-invert:  ;\n  --tw-saturate:  ;\n  --tw-sepia:  ;\n  --tw-drop-shadow:  ;\n  --tw-backdrop-blur:  ;\n  --tw-backdrop-brightness:  ;\n  --tw-backdrop-contrast:  ;\n  --tw-backdrop-grayscale:  ;\n  --tw-backdrop-hue-rotate:  ;\n  --tw-backdrop-invert:  ;\n  --tw-backdrop-opacity:  ;\n  --tw-backdrop-saturate:  ;\n  --tw-backdrop-sepia:  ;\n  --tw-contain-size:  ;\n  --tw-contain-layout:  ;\n  --tw-contain-paint:  ;\n  --tw-contain-style:  ;\n}\n\n::backdrop {\n  --tw-border-spacing-x: 0;\n  --tw-border-spacing-y: 0;\n  --tw-translate-x: 0;\n  --tw-translate-y: 0;\n  --tw-rotate: 0;\n  --tw-skew-x: 0;\n  --tw-skew-y: 0;\n  --tw-scale-x: 1;\n  --tw-scale-y: 1;\n  --tw-pan-x:  ;\n  --tw-pan-y:  ;\n  --tw-pinch-zoom:  ;\n  --tw-scroll-snap-strictness: proximity;\n  --tw-gradient-from-position:  ;\n  --tw-gradient-via-position:  ;\n  --tw-gradient-to-position:  ;\n  --tw-ordinal:  ;\n  --tw-slashed-zero:  ;\n  --tw-numeric-figure:  ;\n  --tw-numeric-spacing:  ;\n  --tw-numeric-fraction:  ;\n  --tw-ring-inset:  ;\n  --tw-ring-offset-width: 0px;\n  --tw-ring-offset-color: #fff;\n  --tw-ring-color: rgb(59 130 246 / 0.5);\n  --tw-ring-offset-shadow: 0 0 #0000;\n  --tw-ring-shadow: 0 0 #0000;\n  --tw-shadow: 0 0 #0000;\n  --tw-shadow-colored: 0 0 #0000;\n  --tw-blur:  ;\n  --tw-brightness:  ;\n  --tw-contrast:  ;\n  --tw-grayscale:  ;\n  --tw-hue-rotate:  ;\n  --tw-invert:  ;\n  --tw-saturate:  ;\n  --tw-sepia:  ;\n  --tw-drop-shadow:  ;\n  --tw-backdrop-blur:  ;\n  --tw-backdrop-brightness:  ;\n  --tw-backdrop-contrast:  ;\n  --tw-backdrop-grayscale:  ;\n  --tw-backdrop-hue-rotate:  ;\n  --tw-backdrop-invert:  ;\n  --tw-backdrop-opacity:  ;\n  --tw-backdrop-saturate:  ;\n  --tw-backdrop-sepia:  ;\n  --tw-contain-size:  ;\n  --tw-contain-layout:  ;\n  --tw-contain-paint:  ;\n  --tw-contain-style:  ;\n}/*\n! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com\n*//*\n1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)\n2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)\n*/\n\n*,\n::before,\n::after {\n  box-sizing: border-box; /* 1 */\n  border-width: 0; /* 2 */\n  border-style: solid; /* 2 */\n  border-color: #e5e7eb; /* 2 */\n}\n\n::before,\n::after {\n  --tw-content: '';\n}\n\n/*\n1. Use a consistent sensible line-height in all browsers.\n2. Prevent adjustments of font size after orientation changes in iOS.\n3. Use a more readable tab size.\n4. Use the user's configured `sans` font-family by default.\n5. Use the user's configured `sans` font-feature-settings by default.\n6. Use the user's configured `sans` font-variation-settings by default.\n7. Disable tap highlights on iOS\n*/\n\nhtml,\n:host {\n  line-height: 1.5; /* 1 */\n  -webkit-text-size-adjust: 100%; /* 2 */\n  -moz-tab-size: 4; /* 3 */\n  tab-size: 4; /* 3 */\n  font-family: Poppins, system-ui, sans-serif; /* 4 */\n  font-feature-settings: normal; /* 5 */\n  font-variation-settings: normal; /* 6 */\n  -webkit-tap-highlight-color: transparent; /* 7 */\n}\n\n/*\n1. Remove the margin in all browsers.\n2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.\n*/\n\nbody {\n  margin: 0; /* 1 */\n  line-height: inherit; /* 2 */\n}\n\n/*\n1. Add the correct height in Firefox.\n2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)\n3. Ensure horizontal rules are visible by default.\n*/\n\nhr {\n  height: 0; /* 1 */\n  color: inherit; /* 2 */\n  border-top-width: 1px; /* 3 */\n}\n\n/*\nAdd the correct text decoration in Chrome, Edge, and Safari.\n*/\n\nabbr:where([title]) {\n  text-decoration: underline dotted;\n}\n\n/*\nRemove the default font size and weight for headings.\n*/\n\nh1,\nh2,\nh3,\nh4,\nh5,\nh6 {\n  font-size: inherit;\n  font-weight: inherit;\n}\n\n/*\nReset links to optimize for opt-in styling instead of opt-out.\n*/\n\na {\n  color: inherit;\n  text-decoration: inherit;\n}\n\n/*\nAdd the correct font weight in Edge and Safari.\n*/\n\nb,\nstrong {\n  font-weight: bolder;\n}\n\n/*\n1. Use the user's configured `mono` font-family by default.\n2. Use the user's configured `mono` font-feature-settings by default.\n3. Use the user's configured `mono` font-variation-settings by default.\n4. Correct the odd `em` font sizing in all browsers.\n*/\n\ncode,\nkbd,\nsamp,\npre {\n  font-family: ui-monospace, SFMono-Regular, Consolas, monospace; /* 1 */\n  font-feature-settings: normal; /* 2 */\n  font-variation-settings: normal; /* 3 */\n  font-size: 1em; /* 4 */\n}\n\n/*\nAdd the correct font size in all browsers.\n*/\n\nsmall {\n  font-size: 80%;\n}\n\n/*\nPrevent `sub` and `sup` elements from affecting the line height in all browsers.\n*/\n\nsub,\nsup {\n  font-size: 75%;\n  line-height: 0;\n  position: relative;\n  vertical-align: baseline;\n}\n\nsub {\n  bottom: -0.25em;\n}\n\nsup {\n  top: -0.5em;\n}\n\n/*\n1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)\n2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)\n3. Remove gaps between table borders by default.\n*/\n\ntable {\n  text-indent: 0; /* 1 */\n  border-color: inherit; /* 2 */\n  border-collapse: collapse; /* 3 */\n}\n\n/*\n1. Change the font styles in all browsers.\n2. Remove the margin in Firefox and Safari.\n3. Remove default padding in all browsers.\n*/\n\nbutton,\ninput,\noptgroup,\nselect,\ntextarea {\n  font-family: inherit; /* 1 */\n  font-feature-settings: inherit; /* 1 */\n  font-variation-settings: inherit; /* 1 */\n  font-size: 100%; /* 1 */\n  font-weight: inherit; /* 1 */\n  line-height: inherit; /* 1 */\n  letter-spacing: inherit; /* 1 */\n  color: inherit; /* 1 */\n  margin: 0; /* 2 */\n  padding: 0; /* 3 */\n}\n\n/*\nRemove the inheritance of text transform in Edge and Firefox.\n*/\n\nbutton,\nselect {\n  text-transform: none;\n}\n\n/*\n1. Correct the inability to style clickable types in iOS and Safari.\n2. Remove default button styles.\n*/\n\nbutton,\ninput:where([type='button']),\ninput:where([type='reset']),\ninput:where([type='submit']) {\n  -webkit-appearance: button; /* 1 */\n  background-color: transparent; /* 2 */\n  background-image: none; /* 2 */\n}\n\n/*\nUse the modern Firefox focus style for all focusable elements.\n*/\n\n:-moz-focusring {\n  outline: auto;\n}\n\n/*\nRemove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)\n*/\n\n:-moz-ui-invalid {\n  box-shadow: none;\n}\n\n/*\nAdd the correct vertical alignment in Chrome and Firefox.\n*/\n\nprogress {\n  vertical-align: baseline;\n}\n\n/*\nCorrect the cursor style of increment and decrement buttons in Safari.\n*/\n\n::-webkit-inner-spin-button,\n::-webkit-outer-spin-button {\n  height: auto;\n}\n\n/*\n1. Correct the odd appearance in Chrome and Safari.\n2. Correct the outline style in Safari.\n*/\n\n[type='search'] {\n  -webkit-appearance: textfield; /* 1 */\n  outline-offset: -2px; /* 2 */\n}\n\n/*\nRemove the inner padding in Chrome and Safari on macOS.\n*/\n\n::-webkit-search-decoration {\n  -webkit-appearance: none;\n}\n\n/*\n1. Correct the inability to style clickable types in iOS and Safari.\n2. Change font properties to `inherit` in Safari.\n*/\n\n::-webkit-file-upload-button {\n  -webkit-appearance: button; /* 1 */\n  font: inherit; /* 2 */\n}\n\n/*\nAdd the correct display in Chrome and Safari.\n*/\n\nsummary {\n  display: list-item;\n}\n\n/*\nRemoves the default spacing and border for appropriate elements.\n*/\n\nblockquote,\ndl,\ndd,\nh1,\nh2,\nh3,\nh4,\nh5,\nh6,\nhr,\nfigure,\np,\npre {\n  margin: 0;\n}\n\nfieldset {\n  margin: 0;\n  padding: 0;\n}\n\nlegend {\n  padding: 0;\n}\n\nol,\nul,\nmenu {\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}\n\n/*\nReset default styling for dialogs.\n*/\ndialog {\n  padding: 0;\n}\n\n/*\nPrevent resizing textareas horizontally by default.\n*/\n\ntextarea {\n  resize: vertical;\n}\n\n/*\n1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)\n2. Set the default placeholder color to the user's configured gray 400 color.\n*/\n\ninput::placeholder,\ntextarea::placeholder {\n  opacity: 1; /* 1 */\n  color: #9ca3af; /* 2 */\n}\n\n/*\nSet the default cursor for buttons.\n*/\n\nbutton,\n[role=\"button\"] {\n  cursor: pointer;\n}\n\n/*\nMake sure disabled buttons don't get the pointer cursor.\n*/\n:disabled {\n  cursor: default;\n}\n\n/*\n1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)\n2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)\n   This can trigger a poorly considered lint error in some tools but is included by design.\n*/\n\nimg,\nsvg,\nvideo,\ncanvas,\naudio,\niframe,\nembed,\nobject {\n  display: block; /* 1 */\n  vertical-align: middle; /* 2 */\n}\n\n/*\nConstrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)\n*/\n\nimg,\nvideo {\n  max-width: 100%;\n  height: auto;\n}\n\n/* Make elements with the HTML hidden attribute stay hidden by default */\n[hidden]:where(:not([hidden=\"until-found\"])) {\n  display: none;\n}\n  :root {\n    --background: 210 40% 98%;\n    --foreground: 222.2 84% 4.9%;\n\n    --card: 0 0% 100%;\n    --card-foreground: 222.2 84% 4.9%;\n\n    --popover: 0 0% 100%;\n    --popover-foreground: 222.2 84% 4.9%;\n\n    --primary: 142 70% 45%;\n    --primary-foreground: 355.7 100% 97.3%;\n\n    --secondary: 210 40% 96.1%;\n    --secondary-foreground: 222.2 47.4% 11.2%;\n\n    --muted: 210 40% 96.1%;\n    --muted-foreground: 215.4 16.3% 46.9%;\n\n    --accent: 142 70% 45%;\n    --accent-foreground: 222.2 47.4% 11.2%;\n\n    --destructive: 0 84.2% 60.2%;\n    --destructive-foreground: 210 40% 98%;\n\n    --border: 214.3 31.8% 91.4%;\n    --input: 214.3 31.8% 91.4%;\n    --ring: 142 70% 45%;\n\n    --radius: 0.75rem;\n\n    --sidebar-background: 220 33% 98%;\n    --sidebar-foreground: 222 47% 11%;\n    --sidebar-primary: 142 70% 45%;\n    --sidebar-primary-foreground: 0 0% 100%;\n    --sidebar-accent: 142 10% 96.1%;\n    --sidebar-accent-foreground: 222.2 47.4% 11.2%;\n    --sidebar-border: 220 13% 91%;\n    --sidebar-ring: 142 70% 45%;\n  }\n  * {\n  border-color: hsl(var(--border));\n}\n\n  body {\n  background-color: hsl(var(--background));\n  color: hsl(var(--foreground));\n  -webkit-font-smoothing: antialiased;\n  -moz-osx-font-smoothing: grayscale;\n    font-family: 'Poppins', 'Segoe UI', sans-serif;\n    font-optical-sizing: auto;\n}\n.fixed {\n  position: fixed;\n}\n.absolute {\n  position: absolute;\n}\n.relative {\n  position: relative;\n}\n.sticky {\n  position: sticky;\n}\n.inset-0 {\n  inset: 0px;\n}\n.right-3 {\n  right: 0.75rem;\n}\n.top-0 {\n  top: 0px;\n}\n.top-3 {\n  top: 0.75rem;\n}\n.z-10 {\n  z-index: 10;\n}\n.m-3 {\n  margin: 0.75rem;\n}\n.m-auto {\n  margin: auto;\n}\n.mx-auto {\n  margin-left: auto;\n  margin-right: auto;\n}\n.my-1 {\n  margin-top: 0.25rem;\n  margin-bottom: 0.25rem;\n}\n.my-3 {\n  margin-top: 0.75rem;\n  margin-bottom: 0.75rem;\n}\n.my-5 {\n  margin-top: 1.25rem;\n  margin-bottom: 1.25rem;\n}\n.mb-1 {\n  margin-bottom: 0.25rem;\n}\n.mb-3 {\n  margin-bottom: 0.75rem;\n}\n.mb-4 {\n  margin-bottom: 1rem;\n}\n.ml-2 {\n  margin-left: 0.5rem;\n}\n.ml-auto {\n  margin-left: auto;\n}\n.mt-1 {\n  margin-top: 0.25rem;\n}\n.mt-2 {\n  margin-top: 0.5rem;\n}\n.mt-3 {\n  margin-top: 0.75rem;\n}\n.mt-4 {\n  margin-top: 1rem;\n}\n.mt-5 {\n  margin-top: 1.25rem;\n}\n.block {\n  display: block;\n}\n.flex {\n  display: flex;\n}\n.inline-flex {\n  display: inline-flex;\n}\n.grid {\n  display: grid;\n}\n.contents {\n  display: contents;\n}\n.hidden {\n  display: none;\n}\n.size-2 {\n  width: 0.5rem;\n  height: 0.5rem;\n}\n.h-2 {\n  height: 0.5rem;\n}\n.h-3 {\n  height: 0.75rem;\n}\n.h-40 {\n  height: 10rem;\n}\n.h-full {\n  height: 100%;\n}\n.max-h-52 {\n  max-height: 13rem;\n}\n.max-h-96 {\n  max-height: 24rem;\n}\n.max-h-\\[85dvh\\] {\n  max-height: 85dvh;\n}\n.min-h-11 {\n  min-height: 2.75rem;\n}\n.min-h-9 {\n  min-height: 2.25rem;\n}\n.w-2 {\n  width: 0.5rem;\n}\n.w-3 {\n  width: 0.75rem;\n}\n.w-40 {\n  width: 10rem;\n}\n.w-\\[min\\(36rem\\2c 92vw\\)\\] {\n  width: min(36rem,92vw);\n}\n.w-full {\n  width: 100%;\n}\n.min-w-0 {\n  min-width: 0px;\n}\n.min-w-32 {\n  min-width: 8rem;\n}\n.max-w-7xl {\n  max-width: 80rem;\n}\n.max-w-xl {\n  max-width: 36rem;\n}\n.flex-1 {\n  flex: 1 1 0%;\n}\n.shrink-0 {\n  flex-shrink: 0;\n}\n.-rotate-90 {\n  --tw-rotate: -90deg;\n  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));\n}\n.cursor-pointer {\n  cursor: pointer;\n}\n.select-all {\n  user-select: all;\n}\n.scroll-mt-20 {\n  scroll-margin-top: 5rem;\n}\n.grid-cols-2 {\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n}\n.flex-col {\n  flex-direction: column;\n}\n.flex-wrap {\n  flex-wrap: wrap;\n}\n.items-start {\n  align-items: flex-start;\n}\n.items-center {\n  align-items: center;\n}\n.items-baseline {\n  align-items: baseline;\n}\n.justify-center {\n  justify-content: center;\n}\n.justify-between {\n  justify-content: space-between;\n}\n.justify-evenly {\n  justify-content: space-evenly;\n}\n.gap-1 {\n  gap: 0.25rem;\n}\n.gap-1\\.5 {\n  gap: 0.375rem;\n}\n.gap-2 {\n  gap: 0.5rem;\n}\n.gap-3 {\n  gap: 0.75rem;\n}\n.gap-4 {\n  gap: 1rem;\n}\n.gap-5 {\n  gap: 1.25rem;\n}\n.gap-x-10 {\n  column-gap: 2.5rem;\n}\n.gap-x-3 {\n  column-gap: 0.75rem;\n}\n.gap-x-8 {\n  column-gap: 2rem;\n}\n.gap-y-1 {\n  row-gap: 0.25rem;\n}\n.space-y-1 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));\n}\n.space-y-1\\.5 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));\n}\n.space-y-3 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));\n}\n.space-y-4 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(1rem * var(--tw-space-y-reverse));\n}\n.space-y-5 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse));\n}\n.space-y-6 > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));\n}\n.divide-y > :not([hidden]) ~ :not([hidden]) {\n  --tw-divide-y-reverse: 0;\n  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));\n  border-bottom-width: calc(1px * var(--tw-divide-y-reverse));\n}\n.self-start {\n  align-self: flex-start;\n}\n.overflow-auto {\n  overflow: auto;\n}\n.overflow-hidden {\n  overflow: hidden;\n}\n.overflow-y-auto {\n  overflow-y: auto;\n}\n.whitespace-pre-wrap {\n  white-space: pre-wrap;\n}\n.break-words {\n  overflow-wrap: break-word;\n}\n.break-all {\n  word-break: break-all;\n}\n.rounded-full {\n  border-radius: 9999px;\n}\n.rounded-lg {\n  border-radius: var(--radius);\n}\n.rounded-md {\n  border-radius: calc(var(--radius) - 2px);\n}\n.rounded-sm {\n  border-radius: calc(var(--radius) - 4px);\n}\n.rounded-b-md {\n  border-bottom-right-radius: calc(var(--radius) - 2px);\n  border-bottom-left-radius: calc(var(--radius) - 2px);\n}\n.rounded-t-md {\n  border-top-left-radius: calc(var(--radius) - 2px);\n  border-top-right-radius: calc(var(--radius) - 2px);\n}\n.border {\n  border-width: 1px;\n}\n.border-l-4 {\n  border-left-width: 4px;\n}\n.border-t {\n  border-top-width: 1px;\n}\n.border-cyber-gray {\n  --tw-border-opacity: 1;\n  border-color: rgb(100 116 139 / var(--tw-border-opacity, 1));\n}\n.border-transparent {\n  border-color: transparent;\n}\n.border-l-warning {\n  --tw-border-opacity: 1;\n  border-left-color: rgb(255 149 0 / var(--tw-border-opacity, 1));\n}\n.bg-background {\n  background-color: hsl(var(--background));\n}\n.bg-card {\n  background-color: hsl(var(--card));\n}\n.bg-current {\n  background-color: currentColor;\n}\n.bg-cyber-gray {\n  --tw-bg-opacity: 1;\n  background-color: rgb(100 116 139 / var(--tw-bg-opacity, 1));\n}\n.bg-cyber-lightBlue {\n  --tw-bg-opacity: 1;\n  background-color: rgb(59 130 246 / var(--tw-bg-opacity, 1));\n}\n.bg-cyber-navy {\n  --tw-bg-opacity: 1;\n  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));\n}\n.bg-danger-subtle {\n  --tw-bg-opacity: 1;\n  background-color: rgb(255 206 203 / var(--tw-bg-opacity, 1));\n}\n.bg-destructive {\n  background-color: hsl(var(--destructive));\n}\n.bg-info-subtle {\n  --tw-bg-opacity: 1;\n  background-color: rgb(179 215 255 / var(--tw-bg-opacity, 1));\n}\n.bg-primary {\n  background-color: hsl(var(--primary));\n}\n.bg-secondary {\n  background-color: hsl(var(--secondary));\n}\n.bg-success-subtle {\n  --tw-bg-opacity: 1;\n  background-color: rgb(199 240 208 / var(--tw-bg-opacity, 1));\n}\n.bg-transparent {\n  background-color: transparent;\n}\n.bg-warning-subtle {\n  --tw-bg-opacity: 1;\n  background-color: rgb(255 228 179 / var(--tw-bg-opacity, 1));\n}\n.p-2 {\n  padding: 0.5rem;\n}\n.p-3 {\n  padding: 0.75rem;\n}\n.p-4 {\n  padding: 1rem;\n}\n.p-5 {\n  padding: 1.25rem;\n}\n.p-6 {\n  padding: 1.5rem;\n}\n.px-1\\.5 {\n  padding-left: 0.375rem;\n  padding-right: 0.375rem;\n}\n.px-2 {\n  padding-left: 0.5rem;\n  padding-right: 0.5rem;\n}\n.px-2\\.5 {\n  padding-left: 0.625rem;\n  padding-right: 0.625rem;\n}\n.px-3 {\n  padding-left: 0.75rem;\n  padding-right: 0.75rem;\n}\n.px-4 {\n  padding-left: 1rem;\n  padding-right: 1rem;\n}\n.px-5 {\n  padding-left: 1.25rem;\n  padding-right: 1.25rem;\n}\n.py-0\\.5 {\n  padding-top: 0.125rem;\n  padding-bottom: 0.125rem;\n}\n.py-1 {\n  padding-top: 0.25rem;\n  padding-bottom: 0.25rem;\n}\n.py-1\\.5 {\n  padding-top: 0.375rem;\n  padding-bottom: 0.375rem;\n}\n.py-10 {\n  padding-top: 2.5rem;\n  padding-bottom: 2.5rem;\n}\n.py-2 {\n  padding-top: 0.5rem;\n  padding-bottom: 0.5rem;\n}\n.py-3 {\n  padding-top: 0.75rem;\n  padding-bottom: 0.75rem;\n}\n.py-4 {\n  padding-top: 1rem;\n  padding-bottom: 1rem;\n}\n.py-5 {\n  padding-top: 1.25rem;\n  padding-bottom: 1.25rem;\n}\n.pb-3 {\n  padding-bottom: 0.75rem;\n}\n.pb-5 {\n  padding-bottom: 1.25rem;\n}\n.pr-4 {\n  padding-right: 1rem;\n}\n.pt-0 {\n  padding-top: 0px;\n}\n.text-left {\n  text-align: left;\n}\n.text-right {\n  text-align: right;\n}\n.text-2xl {\n  font-size: 1.5rem;\n  line-height: 2rem;\n}\n.text-3xl {\n  font-size: 1.875rem;\n  line-height: 2.25rem;\n}\n.text-lg {\n  font-size: 1.125rem;\n  line-height: 1.75rem;\n}\n.text-sm {\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n}\n.text-xl {\n  font-size: 1.25rem;\n  line-height: 1.75rem;\n}\n.text-xs {\n  font-size: 0.75rem;\n  line-height: 1rem;\n}\n.font-bold {\n  font-weight: 700;\n}\n.font-medium {\n  font-weight: 500;\n}\n.font-normal {\n  font-weight: 400;\n}\n.font-semibold {\n  font-weight: 600;\n}\n.capitalize {\n  text-transform: capitalize;\n}\n.tabular-nums {\n  --tw-numeric-spacing: tabular-nums;\n  font-variant-numeric: var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction);\n}\n.leading-none {\n  line-height: 1;\n}\n.leading-relaxed {\n  line-height: 1.625;\n}\n.leading-tight {\n  line-height: 1.25;\n}\n.tracking-tight {\n  letter-spacing: -0.025em;\n}\n.text-background {\n  color: hsl(var(--background));\n}\n.text-card-foreground {\n  color: hsl(var(--card-foreground));\n}\n.text-cyber-darkBlue {\n  --tw-text-opacity: 1;\n  color: rgb(30 58 138 / var(--tw-text-opacity, 1));\n}\n.text-cyber-lightBlue {\n  --tw-text-opacity: 1;\n  color: rgb(59 130 246 / var(--tw-text-opacity, 1));\n}\n.text-cyber-navy {\n  --tw-text-opacity: 1;\n  color: rgb(15 23 42 / var(--tw-text-opacity, 1));\n}\n.text-danger {\n  --tw-text-opacity: 1;\n  color: rgb(255 59 48 / var(--tw-text-opacity, 1));\n}\n.text-destructive-foreground {\n  color: hsl(var(--destructive-foreground));\n}\n.text-foreground {\n  color: hsl(var(--foreground));\n}\n.text-muted-foreground {\n  color: hsl(var(--muted-foreground));\n}\n.text-primary {\n  color: hsl(var(--primary));\n}\n.text-primary-foreground {\n  color: hsl(var(--primary-foreground));\n}\n.text-secondary {\n  color: hsl(var(--secondary));\n}\n.text-secondary-foreground {\n  color: hsl(var(--secondary-foreground));\n}\n.text-warning {\n  --tw-text-opacity: 1;\n  color: rgb(255 149 0 / var(--tw-text-opacity, 1));\n}\n.underline {\n  text-decoration-line: underline;\n}\n.shadow-sm {\n  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);\n  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);\n  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);\n}\n.shadow-xl {\n  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);\n  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);\n  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);\n}\n.outline-none {\n  outline: 2px solid transparent;\n  outline-offset: 2px;\n}\n.outline {\n  outline-style: solid;\n}\n.filter {\n  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);\n}\n.transition-colors {\n  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;\n  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);\n  transition-duration: 150ms;\n}\n@keyframes enter {\n\n  from {\n    opacity: var(--tw-enter-opacity, 1);\n    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0) scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), var(--tw-enter-scale, 1)) rotate(var(--tw-enter-rotate, 0));\n  }\n}\n@keyframes exit {\n\n  to {\n    opacity: var(--tw-exit-opacity, 1);\n    transform: translate3d(var(--tw-exit-translate-x, 0), var(--tw-exit-translate-y, 0), 0) scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), var(--tw-exit-scale, 1)) rotate(var(--tw-exit-rotate, 0));\n  }\n}\n.\\[overflow-wrap\\:anywhere\\] {\n  overflow-wrap: anywhere;\n}\n\n\n/* Smooth scrolling */\nhtml {\n  scroll-behavior: smooth;\n}\n\n#root {\n  min-height: 100vh;\n  width: 100%;\n}\n\n/* Keep local review styles separate from the demo shell. */\n.review-shell {\n  --muted-foreground: 215 21% 37%;\n  min-height: 100vh;\n  color: hsl(var(--foreground));\n  background: hsl(var(--background));\n}\n.review-shell :is([data-section], #desktop, #packages) {\n  scroll-margin-top: 5rem;\n}\n.review-shell :is(button, summary, input, select, [tabindex]):focus-visible {\n  outline: 3px solid #3B82F6;\n  outline-offset: -3px;\n}\n.review-shell :is(h1, [data-section], #desktop, #packages):focus-visible {\n  outline: 2px solid #3B82F6;\n  outline-offset: 4px;\n}\n.review-shell summary::-webkit-details-marker {\n  display: none;\n}\n.review-shell [data-app-row][hidden] {\n  display: none;\n}\n@media (min-width: 1024px) {\n  .review-shell :is([data-section], #desktop, #packages) {\n    scroll-margin-top: 5rem;\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  html { scroll-behavior: auto; }\n}\n\nhtml:has([data-finding-dialog][open]) { overflow: hidden; }\n\n/* Shared between the offline report and the saved-report viewer. */\n.cg-app { --rail: 15rem; padding-left: var(--rail); }\n.cg-app:not([data-view]) [data-section]:not(#overview),\n.cg-app [hidden], .cg-app:is(:not([data-view]),[data-view=\"overview\"]) .cg-return button:first-child,\n.cg-app:is(:not([data-view]),[data-view=\"overview\"]) .cg-return:not(:has(button:nth-child(2))) { display:none; }\n.cg-return { display:flex; align-items:center; }\n.cg-side {\n  position: fixed;\n  left: 0px;\n  top: 0px;\n  z-index: 20;\n  display: flex;\n  height: 100vh;\n  flex-direction: column;\n  overflow: auto;\n  border-right-width: 1px;\n  background-color: hsl(var(--sidebar-background));\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side) > span:first-child { flex-basis:100%; }\n}\n.cg-side { width:var(--rail); }\n.cg-brand,.cg-bar {\n  display: flex;\n  height: 4rem;\n  flex-shrink: 0;\n  align-items: center;\n  gap: 0.75rem;\n  border-bottom-width: 1px;\n  padding-left: 1.5rem;\n  padding-right: 1.5rem;\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-brand),.cg-app :is(#settings,#coverage) :is(a,summary.cg-bar) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-brand) > span:first-child,.cg-app :is(#settings,#coverage) :is(a,summary.cg-bar) > span:first-child { flex-basis:100%; }\n}\n.cg-brand {\n  font-size: 1.25rem;\n  line-height: 1.75rem;\n  font-weight: 700;\n  letter-spacing: -0.025em;\n}\n.cg-bar {\n  position: sticky;\n  top: 0px;\n  z-index: 10;\n  background-color: hsl(var(--background));\n}\n.cg-bar button {\n  display: flex;\n  min-height: 2.75rem;\n  align-items: center;\n  justify-content: center;\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-bar button) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-bar button) > span:first-child { flex-basis:100%; }\n}\n.cg-search {\n  margin-left: 1rem;\n  gap: 0.5rem;\n  border-radius: 9999px;\n  background-color: hsl(var(--secondary));\n  padding-left: 1rem;\n  padding-right: 1rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  color: hsl(var(--muted-foreground));\n}\n.cg-side nav > :not([hidden]) ~ :not([hidden]) {\n  --tw-space-y-reverse: 0;\n  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));\n  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));\n}\n.cg-side nav {\n  padding: 0.75rem;\n}\n.cg-side [data-nav] {\n  display: flex;\n  width: 100%;\n  align-items: center;\n  gap: 0.75rem;\n  border-radius: var(--radius);\n  padding-left: 1rem;\n  padding-right: 1rem;\n  padding-top: 0.75rem;\n  padding-bottom: 0.75rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  font-weight: 500;\n}\n.cg-app header > div > .cg-side [data-nav] {\n  box-shadow:0 5px 20px hsl(var(--foreground) / .075);\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side [data-nav]) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side [data-nav]) > span:first-child { flex-basis:100%; }\n}\n.cg-side [data-nav]:hover {\n  background-color: hsl(var(--sidebar-accent));\n}\n.cg-side [data-nav][aria-current] {\n  background-color: hsl(var(--primary));\n  font-weight: 700;\n  --tw-text-opacity: 1;\n  color: rgb(15 23 42 / var(--tw-text-opacity, 1));\n}\n.cg-private {\n  margin-top: auto;\n  display: flex;\n  align-items: center;\n  gap: 0.5rem;\n  border-top-width: 1px;\n  padding: 1.25rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  color: hsl(var(--muted-foreground));\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-private) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-private) > span:first-child { flex-basis:100%; }\n}\n.cg-app main > [data-section]:not(header),.cg-app header > div > .rounded-lg,.cg-start {\n  box-shadow:0 5px 20px hsl(var(--foreground) / .075);\n}\n.cg-charts {\n  display: grid;\n  gap: 1.25rem; grid-template-columns:repeat(2,minmax(0,1fr));\n}\n.cg-charts > div {\n  display: flex;\n  flex-direction: column;\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-charts > div) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-charts > div) > span:first-child { flex-basis:100%; }\n}\n.cg-chart-action {\n  margin-top: auto;\n  display: inline-flex;\n  min-height: 2.75rem;\n  align-items: center;\n  gap: 0.5rem;\n  align-self: flex-start;\n  border-radius: calc(var(--radius) - 2px);\n  border-width: 1px;\n  background-color: hsl(var(--secondary));\n  padding-left: 1rem;\n  padding-right: 1rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  font-weight: 600;\n}\n.cg-chart-action:hover {\n  background-color: hsl(var(--muted));\n}\n.cg-start {\n  border-left-width: 4px;\n  border-left-color: hsl(var(--primary));\n}\n.cg-stat button { transition:transform .16s; }\n.cg-stat button:hover { transform:translateY(-2px); }\n.cg-stat button > span:first-child {\n  flex-direction: row-reverse;\n}\n.cg-app main > [data-section] { margin-top:0; }\n.cg-app .cg-return:not(:empty) + [data-section]:not(header) { margin-top:.5rem; }\n.cg-stat button > span:first-child > span {\n  background-color: hsl(var(--primary) / 0.1);\n  color: hsl(var(--primary));\n}\n.cg-stat button > span:first-child > svg {\n  opacity: 0.6;\n}\n.cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:5rem; }\n.cg-app [data-section]:focus-visible { outline-offset:-2px; }\n@media(min-width:1000px) {\n  .cg-compact { --rail:5rem; }\n  .cg-compact .cg-side :is(span,.cg-private) { display:none; }\n  .cg-compact .cg-brand { font-size:0; gap:0; }\n  .cg-compact [data-nav] { justify-content:center; }\n}\n@media(max-width:999px) {\n  .cg-app { padding:0; }\n  .cg-side {\n    position: sticky;\n    height: auto;\n    width: 100%;\n    border-bottom-width: 1px;\n    border-right-width: 0px;\n  }\n  .cg-brand,.cg-private,.cg-bar [data-collapse] { display:none; }\n  .cg-side nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); padding:.35rem; gap:.25rem; }\n  .cg-side nav [data-nav] {\n    margin: 0px;\n    flex-direction: column;\n    justify-content: center;\n    gap: 0.25rem;\n    padding-left: 0px;\n    padding-right: 0px;\n    padding-top: 0.5rem;\n    padding-bottom: 0.5rem;\n    font-size: 0.75rem;\n    line-height: 1rem;\n  }\n  .cg-bar {\n    position: static;\n    height: 3.5rem;\n    padding-left: 1rem;\n    padding-right: 1rem;\n  }\n  .cg-bar:before { content:\"CyberGuard\"; font-weight:700; }\n  .cg-bar strong { display:none; }\n  .cg-search {\n    margin-left: auto;\n  }\n}\n@media(max-width:720px) {\n  .cg-charts { grid-template-columns:1fr; }\n  .cg-search span { display:none; }\n  .cg-side nav { grid-template-columns:repeat(3,minmax(0,1fr)); }\n  .cg-side nav [data-nav] { flex-direction:row; min-height:2.75rem; }\n  .cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:7rem; }\n}\n@media(max-width:385px) { .cg-side nav [data-nav] svg { display:none; } }\n@media(prefers-reduced-motion:no-preference) {\n  .cg-app [data-section]:not([hidden]) { animation:cg-enter .22s ease-out; }\n  @keyframes cg-enter { from { opacity:.45; transform:translateY(5px); } }\n}\n@media print {\n  .cg-app { padding:0; }\n  .cg-app .cg-side,.cg-app .cg-bar,.cg-app .cg-return { display:none; }\n  .cg-app [data-section] { display:block!important; }\n}\n\n.cg-app a:is([href^=\"ms-settings:\"],[href^=\"windowsdefender:\"]):focus-visible { outline: 2px solid currentColor; }\n.cg-chart-chip {\n  display: inline-flex;\n  min-height: 2.75rem;\n  align-items: center;\n  border-radius: 9999px;\n  border-width: 1px;\n  background-color: hsl(var(--secondary));\n  padding-left: 0.75rem;\n  padding-right: 0.75rem;\n  font-size: 0.875rem;\n  line-height: 1.25rem;\n  font-weight: 600;\n}\n.cg-chart-chip:hover {\n  border-color: hsl(var(--primary));\n  background-color: hsl(var(--primary) / 0.1);\n}\n\n.cg-app #settings summary, .cg-app #coverage summary { list-style: none; }\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.flex) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.flex) > span:first-child { flex-basis:100%; }\n}\n\n.cg-protection-grid,.cg-check-grid {\n  display:grid;\n  grid-template-columns:repeat(2,minmax(0,1fr));\n  gap:.75rem;\n}\n.cg-overview-tile {\n  position: relative;\n  display: flex;\n  min-width: 0px;\n  flex-direction: column;\n  align-items: flex-start;\n  gap: 0.5rem;\n  border-radius: var(--radius);\n  border-width: 1px;\n  background-color: hsl(var(--card));\n  padding: 0.75rem;\n  text-align: left;\n}\n.cg-app header > div > .cg-overview-tile {\n  box-shadow:0 5px 20px hsl(var(--foreground) / .075);\n}\n@media(max-width:520px){\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-overview-tile) { flex-wrap:wrap; }\n  .cg-app :is(#settings,#coverage) :is(a,summary.cg-overview-tile) > span:first-child { flex-basis:100%; }\n}\n.cg-protection-grid .cg-overview-tile {\n  padding: 1rem;\n  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);\n  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);\n  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);\n}\n.cg-check-grid .cg-overview-tile {\n  background-color: hsl(var(--background));\n}\nbutton.cg-overview-tile:hover {\n  border-color: hsl(var(--primary));\n  background-color: hsl(var(--secondary));\n}\n.cg-app [data-detail-target] { scroll-margin-top:7rem; }\n.cg-app [data-detail-target]:focus {\n  background-color: hsl(var(--secondary));\n  outline-style: solid;\n  outline-width: 2px;\n  outline-color: hsl(var(--primary));\n}\n@media (min-width:640px) {\n  .cg-check-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }\n}\n@media (min-width:1150px) {\n  .cg-protection-grid,.cg-check-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }\n}\n.backdrop\\:bg-cyber-navy\\/60::backdrop {\n  background-color: rgb(15 23 42 / 0.6);\n}\n.focus-within\\:ring-2:focus-within {\n  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);\n  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);\n  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);\n}\n.focus-within\\:ring-ring:focus-within {\n  --tw-ring-color: hsl(var(--ring));\n}\n.hover\\:bg-destructive\\/80:hover {\n  background-color: hsl(var(--destructive) / 0.8);\n}\n.hover\\:bg-muted:hover {\n  background-color: hsl(var(--muted));\n}\n.hover\\:bg-primary\\/80:hover {\n  background-color: hsl(var(--primary) / 0.8);\n}\n.hover\\:bg-secondary:hover {\n  background-color: hsl(var(--secondary));\n}\n.hover\\:bg-secondary\\/80:hover {\n  background-color: hsl(var(--secondary) / 0.8);\n}\n.hover\\:underline:hover {\n  text-decoration-line: underline;\n}\n.hover\\:opacity-90:hover {\n  opacity: 0.9;\n}\n.focus\\:outline-none:focus {\n  outline: 2px solid transparent;\n  outline-offset: 2px;\n}\n.focus\\:ring-2:focus {\n  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);\n  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);\n  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);\n}\n.focus\\:ring-ring:focus {\n  --tw-ring-color: hsl(var(--ring));\n}\n.focus\\:ring-offset-2:focus {\n  --tw-ring-offset-width: 2px;\n}\n.focus-visible\\:outline-offset-4:focus-visible {\n  outline-offset: 4px;\n}\n.focus-visible\\:outline-offset-\\[-3px\\]:focus-visible {\n  outline-offset: -3px;\n}\n.group\\/ask[open] .group-open\\/ask\\:rotate-180 {\n  --tw-rotate: 180deg;\n  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));\n}\n.group\\/help[open] .group-open\\/help\\:rotate-180 {\n  --tw-rotate: 180deg;\n  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));\n}\n.group[open] .group-open\\:rotate-180 {\n  --tw-rotate: 180deg;\n  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));\n}\n@media (min-width: 640px) {\n\n  .sm\\:max-w-sm {\n    max-width: 24rem;\n  }\n\n  .sm\\:gap-3 {\n    gap: 0.75rem;\n  }\n\n  .sm\\:gap-4 {\n    gap: 1rem;\n  }\n\n  .sm\\:p-4 {\n    padding: 1rem;\n  }\n\n  .sm\\:p-6 {\n    padding: 1.5rem;\n  }\n\n  .sm\\:p-7 {\n    padding: 1.75rem;\n  }\n\n  .sm\\:px-5 {\n    padding-left: 1.25rem;\n    padding-right: 1.25rem;\n  }\n\n  .sm\\:text-3xl {\n    font-size: 1.875rem;\n    line-height: 2.25rem;\n  }\n}\n@media (min-width: 768px) {\n\n  .md\\:grid-cols-2 {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n\n  .md\\:grid-cols-4 {\n    grid-template-columns: repeat(4, minmax(0, 1fr));\n  }\n}\n@media (min-width: 1280px) {\n\n  .xl\\:grid-cols-2 {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n\n  .xl\\:px-9 {\n    padding-left: 2.25rem;\n    padding-right: 2.25rem;\n  }\n\n  .xl\\:py-6 {\n    padding-top: 1.5rem;\n    padding-bottom: 1.5rem;\n  }\n}\n</style></head><body>" + markup + '<template id="cyberguard-review">' + payload + "</template>" + (interactive ? '<script>(()=>{function y(e,s=!0){let o=document.querySelector(".cg-app"),n=document.getElementById(e),a=n?.closest("[data-section]");if(!o||!n||!a||!o.contains(a))return;n.hasAttribute("data-detail-target")&&m(a);let l=n.hasAttribute("data-detail-target")?e:a.id,i=o.querySelector("[data-nav][aria-current]")?.dataset.jump;if(s&&(location.hash.slice(1)||i)!==l)try{history.pushState(null,"","#"+l)}catch{}let c=document.getElementById(i||"overview");c&&(c.dataset.position=String(window.scrollY)),o.querySelectorAll("[data-section]").forEach(t=>{t.hidden=t!==a}),o.dataset.view=a.id;let r=o.querySelector("[data-location]");if(o.querySelectorAll("[data-nav]").forEach(t=>{t.dataset.jump===a.id?(t.setAttribute("aria-current","page"),r&&(r.textContent=t.getAttribute("aria-label"))):t.removeAttribute("aria-current")}),e==="desktop"||e==="packages"){let t=a.querySelector("[data-app-search]");t?.value&&(t.value="",t.dispatchEvent(new Event("input",{bubbles:!0}))),n.querySelector("ul")?.scrollTo(0,0)}((e==="apps"&&s?n.querySelector("[data-app-search]"):n)??n).focus({preventScroll:!0}),n!==a?n.scrollIntoView({behavior:"instant",block:"start"}):window.scrollTo({top:e==="apps"&&s?0:Number(a.dataset.position||0),behavior:"instant"})}function m(e,s,o=""){let n=e.querySelector("[data-reset-filter]");n&&(e.querySelectorAll("[data-level],[data-status]").forEach(a=>{a.hidden=!!s&&(a.dataset.level??a.dataset.status)!==s}),n.hidden=!s,n.textContent=s?o+" \\xB7 Show all":"")}function S(){let e=location.hash.slice(1);y(document.getElementById(e)?.matches("[data-section],[data-detail-target]")?e:"overview",!1)}window.addEventListener("popstate",S);document.querySelector(".cg-app")&&location.hash&&S();document.addEventListener("click",async e=>{let s=e.target instanceof Element?e.target.closest("[data-collapse]"):null;if(s){let t=s.closest(".cg-app")?.classList.toggle("cg-compact");s.setAttribute("aria-pressed",String(t));return}let o=e.target instanceof Element?e.target.closest("[data-open-finding]")?.dataset.openFinding:void 0;if(o){let t=document.getElementById(o),d=document.querySelector("[data-finding-dialog]"),f=d?.querySelector("[data-finding-body]");if(t instanceof HTMLDetailsElement&&d&&f){let p=document.createElement("h2");p.className="flex flex-wrap items-center gap-3 p-5";let g=t.querySelector("summary"),h=t.querySelector(":scope > div");if(!g||!h)return;for(let E of g.children)E.tagName!=="svg"&&p.append(E.cloneNode(!0));f.replaceChildren(p,h.cloneNode(!0)),d.showModal(),d.scrollTop=0}return}let n=e.target instanceof Element?e.target.closest("[data-reset-filter]"):null;if(n){let t=n.closest("[data-section]");t&&m(t),t?.focus();return}let a=e.target instanceof Element?e.target.closest("[data-jump]"):null;if(a?.dataset.jump){let t=document.getElementById(a.dataset.jump);t&&!a.hasAttribute("data-nav")&&m(t,a.dataset.filter,a.textContent??""),y(a.dataset.jump),a.dataset.filter&&window.scrollTo({top:0,behavior:"instant"});return}let l=e.target instanceof Element?e.target.closest("[data-clear-search]"):null;if(l){let t=l.closest("[data-inventory]")?.querySelector("[data-app-search]");t&&(t.value="",t.focus(),t.dispatchEvent(new Event("input",{bubbles:!0})));return}let i=e.target instanceof Element?e.target.closest("button[data-copy-request]"):null,c=i?.closest("[data-request]"),r=c?.querySelector("[data-copy-text]"),u=c?.querySelector("[data-copy-status]");if(!(!i||!r||!u||!r.textContent))try{await navigator.clipboard.writeText(r.textContent),u.textContent=r.hidden?"Copied.":"Copied. Paste into your agent chat to continue."}catch{r.hidden=!1,r.focus();let t=document.createRange();t.selectNodeContents(r);let d=window.getSelection();d?.removeAllRanges(),d?.addRange(t),u.textContent="Copy is unavailable. Select the text and press Ctrl+C, or use your device\\u2019s Copy action."}});document.addEventListener("input",e=>{let s=e.target;if(!(s instanceof HTMLInputElement)||!s.matches("[data-app-search]"))return;let o=s.closest("[data-inventory]");if(!o)return;let n=s.value.trim().toLowerCase(),a=0;o.querySelectorAll("[data-app-row]").forEach(c=>{c.hidden=!Array.from(c.querySelectorAll("bdi")).some(r=>r.textContent?.toLowerCase().includes(n)),c.hidden||a++});let l=o.querySelector("[data-clear-search]");l&&(l.hidden=!n),o.querySelectorAll("[data-no-matches]").forEach(c=>{let r=c.previousElementSibling;c.hidden=!!r?.querySelector("[data-app-row]:not([hidden])")});let i=o.querySelector("[data-results]");i&&(i.textContent=n?a+" matching records":"")});})();\n</script>' : "") + "</body></html>";
+  const html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="' + policy + `"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CyberGuard | Windows device review</title><style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}/*
+! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured \`sans\` font-family by default.
+5. Use the user's configured \`sans\` font-feature-settings by default.
+6. Use the user's configured \`sans\` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -moz-tab-size: 4; /* 3 */
+  tab-size: 4; /* 3 */
+  font-family: Poppins, system-ui, sans-serif; /* 4 */
+  font-feature-settings: normal; /* 5 */
+  font-variation-settings: normal; /* 6 */
+  -webkit-tap-highlight-color: transparent; /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from \`html\` so users can set them as a class directly on the \`html\` element.
+*/
+
+body {
+  margin: 0; /* 1 */
+  line-height: inherit; /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0; /* 1 */
+  color: inherit; /* 2 */
+  border-top-width: 1px; /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured \`mono\` font-family by default.
+2. Use the user's configured \`mono\` font-feature-settings by default.
+3. Use the user's configured \`mono\` font-variation-settings by default.
+4. Correct the odd \`em\` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace; /* 1 */
+  font-feature-settings: normal; /* 2 */
+  font-variation-settings: normal; /* 3 */
+  font-size: 1em; /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent \`sub\` and \`sup\` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0; /* 1 */
+  border-color: inherit; /* 2 */
+  border-collapse: collapse; /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-feature-settings: inherit; /* 1 */
+  font-variation-settings: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  font-weight: inherit; /* 1 */
+  line-height: inherit; /* 1 */
+  letter-spacing: inherit; /* 1 */
+  color: inherit; /* 1 */
+  margin: 0; /* 2 */
+  padding: 0; /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button; /* 1 */
+  background-color: transparent; /* 2 */
+  background-image: none; /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional \`:invalid\` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to \`inherit\` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1; /* 1 */
+  color: #9ca3af; /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements \`display: block\` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add \`vertical-align: middle\` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block; /* 1 */
+  vertical-align: middle; /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 142 70% 45%;
+    --primary-foreground: 355.7 100% 97.3%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 142 70% 45%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 142 70% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 220 33% 98%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 142 70% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 10% 96.1%;
+    --sidebar-accent-foreground: 222.2 47.4% 11.2%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 142 70% 45%;
+  }
+  * {
+  border-color: hsl(var(--border));
+}
+
+  body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+    font-optical-sizing: auto;
+}
+.fixed {
+  position: fixed;
+}
+.m-3 {
+  margin: 0.75rem;
+}
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+.my-3 {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.ml-2 {
+  margin-left: 0.5rem;
+}
+.ml-auto {
+  margin-left: auto;
+}
+.mt-1 {
+  margin-top: 0.25rem;
+}
+.mt-2 {
+  margin-top: 0.5rem;
+}
+.mt-3 {
+  margin-top: 0.75rem;
+}
+.mt-4 {
+  margin-top: 1rem;
+}
+.mt-5 {
+  margin-top: 1.25rem;
+}
+.block {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.grid {
+  display: grid;
+}
+.contents {
+  display: contents;
+}
+.hidden {
+  display: none;
+}
+.h-2 {
+  height: 0.5rem;
+}
+.max-h-52 {
+  max-height: 13rem;
+}
+.max-h-96 {
+  max-height: 24rem;
+}
+.min-h-11 {
+  min-height: 2.75rem;
+}
+.min-h-9 {
+  min-height: 2.25rem;
+}
+.w-2 {
+  width: 0.5rem;
+}
+.w-full {
+  width: 100%;
+}
+.min-w-0 {
+  min-width: 0px;
+}
+.max-w-7xl {
+  max-width: 80rem;
+}
+.max-w-xl {
+  max-width: 36rem;
+}
+.flex-1 {
+  flex: 1 1 0%;
+}
+.shrink-0 {
+  flex-shrink: 0;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.select-all {
+  user-select: all;
+}
+.scroll-mt-20 {
+  scroll-margin-top: 5rem;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.items-start {
+  align-items: flex-start;
+}
+.items-center {
+  align-items: center;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.gap-2 {
+  gap: 0.5rem;
+}
+.gap-3 {
+  gap: 0.75rem;
+}
+.gap-5 {
+  gap: 1.25rem;
+}
+.gap-x-10 {
+  column-gap: 2.5rem;
+}
+.gap-x-8 {
+  column-gap: 2rem;
+}
+.space-y-1\\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse));
+}
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse));
+}
+.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse));
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}
+.divide-y > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-y-reverse: 0;
+  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+  border-bottom-width: calc(1px * var(--tw-divide-y-reverse));
+}
+.overflow-auto {
+  overflow: auto;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.overflow-y-auto {
+  overflow-y: auto;
+}
+.whitespace-pre-wrap {
+  white-space: pre-wrap;
+}
+.break-words {
+  overflow-wrap: break-word;
+}
+.break-all {
+  word-break: break-all;
+}
+.rounded-full {
+  border-radius: 9999px;
+}
+.rounded-lg {
+  border-radius: var(--radius);
+}
+.rounded-md {
+  border-radius: calc(var(--radius) - 2px);
+}
+.rounded-b-md {
+  border-bottom-right-radius: calc(var(--radius) - 2px);
+  border-bottom-left-radius: calc(var(--radius) - 2px);
+}
+.rounded-t-md {
+  border-top-left-radius: calc(var(--radius) - 2px);
+  border-top-right-radius: calc(var(--radius) - 2px);
+}
+.border {
+  border-width: 1px;
+}
+.border-t {
+  border-top-width: 1px;
+}
+.border-cyber-gray {
+  --tw-border-opacity: 1;
+  border-color: rgb(100 116 139 / var(--tw-border-opacity, 1));
+}
+.border-transparent {
+  border-color: transparent;
+}
+.bg-background {
+  background-color: hsl(var(--background));
+}
+.bg-card {
+  background-color: hsl(var(--card));
+}
+.bg-cyber-gray {
+  --tw-bg-opacity: 1;
+  background-color: rgb(100 116 139 / var(--tw-bg-opacity, 1));
+}
+.bg-cyber-lightBlue {
+  --tw-bg-opacity: 1;
+  background-color: rgb(59 130 246 / var(--tw-bg-opacity, 1));
+}
+.bg-cyber-navy {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}
+.bg-danger-subtle {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 206 203 / var(--tw-bg-opacity, 1));
+}
+.bg-destructive {
+  background-color: hsl(var(--destructive));
+}
+.bg-primary {
+  background-color: hsl(var(--primary));
+}
+.bg-secondary {
+  background-color: hsl(var(--secondary));
+}
+.bg-transparent {
+  background-color: transparent;
+}
+.bg-warning-subtle {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 228 179 / var(--tw-bg-opacity, 1));
+}
+.p-3 {
+  padding: 0.75rem;
+}
+.p-5 {
+  padding: 1.25rem;
+}
+.p-6 {
+  padding: 1.5rem;
+}
+.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+.px-2\\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.px-5 {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+.py-0\\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+.py-1\\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+.py-10 {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+.py-5 {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.pb-3 {
+  padding-bottom: 0.75rem;
+}
+.pb-5 {
+  padding-bottom: 1.25rem;
+}
+.pt-0 {
+  padding-top: 0px;
+}
+.text-right {
+  text-align: right;
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+.font-bold {
+  font-weight: 700;
+}
+.font-medium {
+  font-weight: 500;
+}
+.font-normal {
+  font-weight: 400;
+}
+.font-semibold {
+  font-weight: 600;
+}
+.capitalize {
+  text-transform: capitalize;
+}
+.leading-none {
+  line-height: 1;
+}
+.leading-relaxed {
+  line-height: 1.625;
+}
+.tracking-tight {
+  letter-spacing: -0.025em;
+}
+.text-background {
+  color: hsl(var(--background));
+}
+.text-card-foreground {
+  color: hsl(var(--card-foreground));
+}
+.text-cyber-darkBlue {
+  --tw-text-opacity: 1;
+  color: rgb(30 58 138 / var(--tw-text-opacity, 1));
+}
+.text-destructive-foreground {
+  color: hsl(var(--destructive-foreground));
+}
+.text-foreground {
+  color: hsl(var(--foreground));
+}
+.text-muted-foreground {
+  color: hsl(var(--muted-foreground));
+}
+.text-primary {
+  color: hsl(var(--primary));
+}
+.text-primary-foreground {
+  color: hsl(var(--primary-foreground));
+}
+.text-secondary-foreground {
+  color: hsl(var(--secondary-foreground));
+}
+.underline {
+  text-decoration-line: underline;
+}
+.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.outline-none {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.outline {
+  outline-style: solid;
+}
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+@keyframes enter {
+
+  from {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0) scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), var(--tw-enter-scale, 1)) rotate(var(--tw-enter-rotate, 0));
+  }
+}
+@keyframes exit {
+
+  to {
+    opacity: var(--tw-exit-opacity, 1);
+    transform: translate3d(var(--tw-exit-translate-x, 0), var(--tw-exit-translate-y, 0), 0) scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), var(--tw-exit-scale, 1)) rotate(var(--tw-exit-rotate, 0));
+  }
+}
+.\\[overflow-wrap\\:anywhere\\] {
+  overflow-wrap: anywhere;
+}
+
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Local review styles, separate from the demo shell above.
+   Brand colors come from the :root tokens and the cyber/danger/warning palette in tailwind.config.ts.
+   Change them there. This block only names how the report uses them. */
+.review-shell {
+  --muted-foreground: 215 21% 37%;
+  --radius: .375rem;
+  --plate: #0F172A;
+  --plate-line: hsl(var(--primary));
+  --on-plate: hsl(var(--background));
+  --on-plate-soft: #E2E8F0;
+  --on-brand: #0F172A;
+  --link: #1E3A8A;
+  --high-mark: #FF3B30;
+  --review-mark: #FF9500;
+  --unknown-mark: #3B82F6;
+  --display: 'Bahnschrift', 'DIN Alternate', 'Segoe UI Variable Display', 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+  font-family: 'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif;
+}
+.review-shell :is(h1,h2) { font-family:var(--display); letter-spacing:0; text-wrap:balance; }
+.review-shell :is(button, summary, input, select, a, [tabindex]):focus-visible {
+  outline: 3px solid #3B82F6;
+  outline-offset: 2px;
+}
+.review-shell summary::-webkit-details-marker { display:none; }
+.review-shell [data-app-row][hidden] { display:none; }
+html:has([data-finding-dialog][open]) { overflow:hidden; }
+
+/* Shared between the offline report and the saved-report viewer. */
+.cg-app { --rail:13rem; padding-left:var(--rail); }
+.cg-app:not([data-view]) [data-section]:not(#overview),
+.cg-app [hidden], .cg-app:is(:not([data-view]),[data-view="overview"]) .cg-return button:first-child,
+.cg-app:is(:not([data-view]),[data-view="overview"]) .cg-return:not(:has(button:nth-child(2))) { display:none; }
+.cg-return { display:flex; align-items:center; }
+.cg-side {
+  position: fixed;
+  left: 0px;
+  top: 0px;
+  z-index: 20;
+  display: flex;
+  height: 100vh;
+  flex-direction: column;
+  overflow: auto;
+  border-right-width: 1px;
+  background-color: hsl(var(--background));
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side) > span:first-child { flex-basis:100%; }
+}
+.cg-side { width:var(--rail); }
+.cg-brand,.cg-bar {
+  display: flex;
+  height: 3.5rem;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.75rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-brand),.cg-app :is(#settings,#coverage) :is(a,summary.cg-bar) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-brand) > span:first-child,.cg-app :is(#settings,#coverage) :is(a,summary.cg-bar) > span:first-child { flex-basis:100%; }
+}
+.cg-brand {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+}
+#coverage :is(a,summary) > .cg-brand::first-letter { text-transform:uppercase; }
+.cg-brand { font-family:var(--display); }
+.cg-bar {
+  position: sticky;
+  top: 0px;
+  z-index: 10;
+  border-bottom-width: 1px;
+  background-color: hsl(var(--background));
+}
+.cg-bar strong {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+#coverage :is(a,summary) > .cg-bar strong::first-letter { text-transform:uppercase; }
+.cg-bar button {
+  display: flex;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: calc(var(--radius) - 2px);
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-bar button) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-bar button) > span:first-child { flex-basis:100%; }
+}
+.cg-bar button:hover {
+  background-color: hsl(var(--secondary));
+}
+.cg-search {
+  gap: 0.5rem;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--muted-foreground));
+}
+.cg-side nav > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse));
+}
+.cg-side nav {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.cg-side [data-nav] {
+  display: flex;
+  min-height: 2.75rem;
+  width: 100%;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: calc(var(--radius) - 2px);
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side [data-nav]) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-side [data-nav]) > span:first-child { flex-basis:100%; }
+}
+.cg-side [data-nav]:hover {
+  background-color: hsl(var(--secondary));
+}
+.cg-side [data-nav][aria-current] {
+  background-color: hsl(var(--primary));
+  font-weight: 700; color:var(--on-brand);
+}
+.cg-private {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--muted-foreground));
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-private) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-private) > span:first-child { flex-basis:100%; }
+}
+.cg-app main > [data-section] { margin-top:0; }
+.cg-app .cg-return:not(:empty) + [data-section]:not(header) { margin-top:.5rem; }
+.cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:5rem; }
+.cg-app [data-detail-target] { scroll-margin-top:7rem; }
+.cg-app [data-detail-target]:focus {
+  background-color: hsl(var(--secondary));
+  outline-style: solid;
+  outline-width: 2px;
+  outline-color: hsl(var(--primary));
+}
+.cg-app [data-section]:focus-visible,.cg-app h1:focus-visible { outline:none; }
+
+/* Overview: statement, map, then the details behind it. */
+.cg-overview { display:grid; gap:1.75rem; }
+.cg-lead h1 { font-size:clamp(1.75rem,1.2rem + 1.9vw,2.5rem); line-height:1.12; font-weight:600; }
+.cg-lead h1 span { color:hsl(var(--muted-foreground)); }
+.cg-lead p {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--muted-foreground));
+}
+.cg-lead b {
+  font-weight: 600;
+  color: hsl(var(--foreground));
+}
+#coverage :is(a,summary) > .cg-lead b::first-letter { text-transform:uppercase; }
+.cg-lead b { overflow-wrap:anywhere; }
+
+/* Coverage marks: full, half, dashed outline. */
+[data-mark] { display:inline-block; flex:none; width:.7rem; height:.7rem; border:1.5px solid currentColor; }
+[data-mark="complete"] { background:currentColor; }
+[data-mark="partial"] { background:linear-gradient(to right,currentColor 50%,transparent 50%); }
+[data-mark="unknown"] { border-style:dashed; }
+
+.cg-map {
+  container-type:inline-size;
+  border-radius:.625rem;
+  background:var(--plate);
+  color:var(--on-plate);
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+.cg-map-head { display:flex; flex-wrap:wrap; align-items:baseline; gap:.15rem 1rem; padding:1.1rem 1.25rem .35rem; }
+.cg-map-head h2 { font-size:1.25rem; font-weight:600; }
+.cg-map-head p,.cg-map-key p { font-size:.8125rem; color:var(--on-plate-soft); }
+.cg-map-plan { display:grid; gap:1rem; padding:.75rem 1.25rem 1.1rem; }
+.cg-map-area { display:grid; align-content:start; gap:.5rem; min-width:0; }
+.cg-map-area h3 { font-size:.8125rem; font-weight:600; color:var(--on-plate-soft); }
+.cg-map-pc { display:grid; gap:1rem; padding:.85rem; border:2px solid var(--plate-line); border-radius:.5rem; }
+.cg-node {
+  display:flex; flex-wrap:wrap; align-items:center; gap:.2rem .6rem; width:100%; min-height:3.4rem; padding:.45rem .65rem;
+  text-align:left; font-size:.875rem; border-radius:.3rem; background:hsl(var(--background) / .1);
+}
+.cg-node-name { flex-basis:100%; font-weight:600; line-height:1.25; }
+.cg-node-state { display:inline-flex; align-items:center; gap:.4rem; font-size:.8125rem; color:var(--on-plate-soft); }
+button.cg-node { transition:background-color .15s; }
+button.cg-node:hover { background:hsl(var(--background) / .2); }
+.cg-map button:focus-visible { outline-color:var(--on-plate); }
+.cg-pin { margin-left:auto; padding:.05rem .45rem; border-radius:.25rem; font-size:.8125rem; font-weight:600;
+  border:1.5px solid transparent; }
+.cg-pin[data-pin="review"] { background:var(--review-mark); color:hsl(var(--foreground)); }
+.cg-pin[data-pin="high"] { background:var(--high-mark); color:var(--on-brand); }
+.cg-pin[data-pin="unknown"] { border:1.5px dashed currentColor; }
+
+/* The wall: a solid course per profile that is on, an open gap for off, dashes for unknown. */
+.cg-wall { display:grid; gap:3px; width:100%; margin:.3rem 0; font-size:.8125rem; }
+.cg-wall > span { display:flex; justify-content:space-between; gap:.5rem; padding:.3rem .55rem; border:1.5px solid transparent; border-radius:2px; }
+.cg-wall b { font-weight:600; }
+[data-wall="On"] { background:hsl(var(--primary)); color:var(--on-brand); }
+.cg-wall [data-wall="Off"] { border-color:var(--on-plate); }
+.cg-wall [data-wall="Unknown"] { border:1.5px dashed var(--on-plate-soft); }
+
+.cg-map-key { display:flex; flex-wrap:wrap; align-items:center; gap:.25rem 1.5rem; padding:.35rem 1.25rem .5rem; border-top:1px solid hsl(var(--background) / .2); }
+.cg-map-key dl { display:flex; flex-wrap:wrap; gap:0 1.5rem; font-size:.875rem; }
+.cg-map-key dl > div { display:flex; align-items:center; gap:.5rem; min-height:2.75rem; }
+.cg-map-key dt { display:flex; align-items:center; gap:.5rem; }
+.cg-map-key dd { font-weight:600; font-variant-numeric:tabular-nums; }
+:is(.cg-map-key,.cg-severity-key) button { min-height:2.75rem; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.25em; }
+:is(.cg-map-key,.cg-severity-key) button:hover { text-decoration-thickness:2px; }
+@container (min-width:34rem) {
+  .cg-map-plan { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .cg-map-pc { grid-column:1 / -1; grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@container (min-width:56rem) {
+  .cg-map-plan { grid-template-columns:minmax(0,.85fr) minmax(0,1.05fr) minmax(0,3.6fr); gap:.85rem; }
+  .cg-map-area:not(.cg-map-pc *) { padding-top:calc(.85rem + 2px); }
+  .cg-map-pc { grid-column:auto; }
+}
+
+.cg-columns { display:grid; gap:2rem 3rem; }
+.cg-stack { display:grid; align-content:start; gap:2rem; min-width:0; }
+.cg-block { min-width:0; }
+.cg-block h2 { font-size:1.25rem; font-weight:600; }
+.cg-note {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--muted-foreground));
+}
+.cg-more {
+  margin-top: 0.25rem;
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+#coverage :is(a,summary) > .cg-more::first-letter { text-transform:uppercase; }
+.cg-more:hover {
+  text-decoration-line: underline;
+}
+.cg-more { color:var(--link); }
+@media(min-width:1100px) { .cg-columns { grid-template-columns:minmax(0,1.55fr) minmax(0,1fr); } }
+
+.cg-severity { display:block; width:100%; height:.5rem; margin-top:.8rem; }
+rect[data-severity="high"] { fill:var(--high-mark); }
+rect[data-severity="review"] { fill:var(--review-mark); }
+rect[data-severity="unknown"] { fill:var(--unknown-mark); }
+i[data-severity] { display:inline-block; flex:none; width:.7rem; height:.7rem; border-radius:50%; }
+i[data-severity="high"] { background:var(--high-mark); }
+i[data-severity="review"] { background:var(--review-mark); }
+i[data-severity="unknown"] { border:2px dashed var(--unknown-mark); }
+.cg-severity-key { display:flex; flex-wrap:wrap; gap:0 1.5rem; font-size:.875rem; }
+.cg-severity-key > div { display:flex; align-items:center; gap:.5rem; min-height:2.75rem; }
+.cg-severity-key dt { display:flex; align-items:center; gap:.5rem; }
+.cg-severity-key dd { font-weight:600; font-variant-numeric:tabular-nums; }
+
+.cg-findings { border-top:1px solid hsl(var(--border)); }
+.cg-findings li { border-bottom:1px solid hsl(var(--border)); }
+.cg-findings button { display:flex; align-items:center; gap:.85rem; width:100%; min-height:3.75rem; padding:.6rem .5rem; text-align:left; }
+.cg-findings button:hover { background:hsl(var(--card)); }
+.cg-finding-title { flex:1; min-width:0; font-weight:600; line-height:1.35; overflow-wrap:anywhere; }
+:is(.cg-finding-title,[data-finding] summary > span,[data-finding-body] h2 > span)::first-letter,#coverage :is(a,summary) > .font-semibold::first-letter { text-transform:uppercase; }
+.cg-finding-title small { display:block; font-size:.8125rem; font-weight:400; color:hsl(var(--muted-foreground)); }
+.cg-open { font-size:.875rem; font-weight:600; color:var(--link); border:1px solid hsl(var(--border)); background:hsl(var(--card)); padding:.3rem .7rem; border-radius:.375rem; }
+
+.cg-readings { margin-top:.5rem; border-top:1px solid hsl(var(--border)); }
+.cg-reading { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; width:100%; min-height:2.9rem; padding:.55rem .5rem; text-align:left; font-size:.875rem; border-bottom:1px solid hsl(var(--border)); }
+button.cg-reading:hover { background:hsl(var(--card)); }
+.cg-reading > :last-child { font-family:var(--display); font-size:1.25rem; line-height:1.2; font-weight:600; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.cg-reading > .cg-unread { font-weight:400; color:hsl(var(--muted-foreground)); text-decoration:underline dashed 1px; text-underline-offset:.3em; }
+
+.cg-gap {
+  border-radius: calc(var(--radius) - 2px);
+  background-color: hsl(var(--card));
+  padding: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.cg-gap button {
+  min-height: 2.75rem;
+}
+.cg-dialog {
+  margin: auto;
+  max-height: 85dvh;
+  width: min(36rem,92vw);
+  overflow: auto;
+  border-radius: var(--radius);
+  background-color: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.cg-dialog::backdrop {
+  background-color: rgb(15 23 42 / 0.6);
+}
+.cg-dialog > form {
+  position: sticky;
+  top: 0px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom-width: 1px;
+  background-color: hsl(var(--card));
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-dialog > form) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.cg-dialog > form) > span:first-child { flex-basis:100%; }
+}
+
+@media(min-width:1000px) {
+  .cg-compact { --rail:4.5rem; }
+  .cg-compact .cg-side :is(span,.cg-private) { display:none; }
+  .cg-compact .cg-brand { font-size:0; gap:0; }
+  .cg-compact [data-nav] { justify-content:center; }
+}
+@media(max-width:999px) {
+  .cg-app { padding:0; }
+  .cg-side {
+    position: sticky;
+    height: auto;
+    width: 100%;
+    border-bottom-width: 1px;
+    border-right-width: 0px;
+  }
+  .cg-brand,.cg-private,.cg-bar [data-collapse] { display:none; }
+  .cg-side nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); padding:.35rem; gap:.25rem; }
+  .cg-side nav [data-nav] {
+    margin: 0px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.25rem;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  .cg-bar {
+    position: static;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .cg-bar:before { content:"CyberGuard"; font:600 1.125rem var(--display); }
+  .cg-bar strong { display:none; }
+  .cg-search {
+    margin-left: auto;
+  }
+}
+@media(max-width:720px) {
+  .cg-search span { display:none; }
+  .cg-side nav { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .cg-side nav [data-nav] { flex-direction:row; min-height:2.75rem; }
+  .cg-app :is([data-section],#desktop,#packages) { scroll-margin-top:7rem; }
+}
+@media(max-width:385px) { .cg-side nav [data-nav] svg { display:none; } }
+@media(prefers-reduced-motion:no-preference) {
+  .cg-app [data-section]:not([hidden]) { animation:cg-enter .18s ease-out; }
+  @keyframes cg-enter { from { opacity:.6; } }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+@media print {
+  .cg-app { padding:0; }
+  .cg-app .cg-side,.cg-app .cg-bar,.cg-app .cg-return { display:none; }
+  .cg-app [data-section] { display:block!important; }
+}
+
+.cg-app #settings summary, .cg-app #coverage summary { list-style:none; }
+@media(max-width:520px){
+  .cg-app :is(#settings,#coverage) :is(a,summary.flex) { flex-wrap:wrap; }
+  .cg-app :is(#settings,#coverage) :is(a,summary.flex) > span:first-child { flex-basis:100%; }
+}
+.focus-within\\:ring-2:focus-within {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.focus-within\\:ring-ring:focus-within {
+  --tw-ring-color: hsl(var(--ring));
+}
+.hover\\:bg-destructive\\/80:hover {
+  background-color: hsl(var(--destructive) / 0.8);
+}
+.hover\\:bg-muted:hover {
+  background-color: hsl(var(--muted));
+}
+.hover\\:bg-primary\\/80:hover {
+  background-color: hsl(var(--primary) / 0.8);
+}
+.hover\\:bg-secondary:hover {
+  background-color: hsl(var(--secondary));
+}
+.hover\\:bg-secondary\\/80:hover {
+  background-color: hsl(var(--secondary) / 0.8);
+}
+.hover\\:underline:hover {
+  text-decoration-line: underline;
+}
+.hover\\:opacity-90:hover {
+  opacity: 0.9;
+}
+.focus\\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.focus\\:ring-2:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+.focus\\:ring-ring:focus {
+  --tw-ring-color: hsl(var(--ring));
+}
+.focus\\:ring-offset-2:focus {
+  --tw-ring-offset-width: 2px;
+}
+.focus-visible\\:outline-offset-4:focus-visible {
+  outline-offset: 4px;
+}
+.focus-visible\\:outline-offset-\\[-3px\\]:focus-visible {
+  outline-offset: -3px;
+}
+.group\\/ask[open] .group-open\\/ask\\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.group\\/help[open] .group-open\\/help\\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.group[open] .group-open\\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+@media (min-width: 640px) {
+
+  .sm\\:max-w-sm {
+    max-width: 24rem;
+  }
+
+  .sm\\:gap-3 {
+    gap: 0.75rem;
+  }
+
+  .sm\\:p-6 {
+    padding: 1.5rem;
+  }
+
+  .sm\\:p-7 {
+    padding: 1.75rem;
+  }
+
+  .sm\\:px-5 {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+}
+@media (min-width: 768px) {
+
+  .md\\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1280px) {
+
+  .xl\\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .xl\\:px-9 {
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
+  }
+
+  .xl\\:py-6 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+}
+</style></head><body>` + markup + '<template id="cyberguard-review">' + payload + "</template>" + (interactive ? '<script>(()=>{function y(e,s=!0){let o=document.querySelector(".cg-app"),n=document.getElementById(e),a=n?.closest("[data-section]");if(!o||!n||!a||!o.contains(a))return;n.hasAttribute("data-detail-target")&&m(a);let l=n.hasAttribute("data-detail-target")?e:a.id,i=o.querySelector("[data-nav][aria-current]")?.dataset.jump;if(s&&(location.hash.slice(1)||i)!==l)try{history.pushState(null,"","#"+l)}catch{}let c=document.getElementById(i||"overview");c&&(c.dataset.position=String(window.scrollY)),o.querySelectorAll("[data-section]").forEach(t=>{t.hidden=t!==a}),o.dataset.view=a.id;let r=o.querySelector("[data-location]");if(o.querySelectorAll("[data-nav]").forEach(t=>{t.dataset.jump===a.id?(t.setAttribute("aria-current","page"),r&&(r.textContent=t.getAttribute("aria-label"))):t.removeAttribute("aria-current")}),e==="desktop"||e==="packages"){let t=a.querySelector("[data-app-search]");t?.value&&(t.value="",t.dispatchEvent(new Event("input",{bubbles:!0}))),n.querySelector("ul")?.scrollTo(0,0)}((e==="apps"&&s?n.querySelector("[data-app-search]"):n)??n).focus({preventScroll:!0}),n!==a?n.scrollIntoView({behavior:"instant",block:"start"}):window.scrollTo({top:e==="apps"&&s?0:Number(a.dataset.position||0),behavior:"instant"})}function m(e,s,o=""){let n=e.querySelector("[data-reset-filter]");n&&(e.querySelectorAll("[data-level],[data-status]").forEach(a=>{a.hidden=!!s&&(a.dataset.level??a.dataset.status)!==s}),n.hidden=!s,n.textContent=s?o+" \\xB7 Show all":"")}function S(){let e=location.hash.slice(1);y(document.getElementById(e)?.matches("[data-section],[data-detail-target]")?e:"overview",!1)}window.addEventListener("popstate",S);document.querySelector(".cg-app")&&location.hash&&S();document.addEventListener("click",async e=>{let s=e.target instanceof Element?e.target.closest("[data-collapse]"):null;if(s){let t=s.closest(".cg-app")?.classList.toggle("cg-compact");s.setAttribute("aria-pressed",String(t));return}let o=e.target instanceof Element?e.target.closest("[data-open-finding]")?.dataset.openFinding:void 0;if(o){let t=document.getElementById(o),d=document.querySelector("[data-finding-dialog]"),f=d?.querySelector("[data-finding-body]");if(t instanceof HTMLDetailsElement&&d&&f){let p=document.createElement("h2");p.className="flex flex-wrap items-center gap-3 p-5";let g=t.querySelector("summary"),h=t.querySelector(":scope > div");if(!g||!h)return;for(let E of g.children)E.tagName!=="svg"&&p.append(E.cloneNode(!0));f.replaceChildren(p,h.cloneNode(!0)),d.showModal(),d.scrollTop=0}return}let n=e.target instanceof Element?e.target.closest("[data-reset-filter]"):null;if(n){let t=n.closest("[data-section]");t&&m(t),t?.focus();return}let a=e.target instanceof Element?e.target.closest("[data-jump]"):null;if(a?.dataset.jump){let t=document.getElementById(a.dataset.jump);t&&!a.hasAttribute("data-nav")&&m(t,a.dataset.filter,a.textContent??""),y(a.dataset.jump),a.dataset.filter&&window.scrollTo({top:0,behavior:"instant"});return}let l=e.target instanceof Element?e.target.closest("[data-clear-search]"):null;if(l){let t=l.closest("[data-inventory]")?.querySelector("[data-app-search]");t&&(t.value="",t.focus(),t.dispatchEvent(new Event("input",{bubbles:!0})));return}let i=e.target instanceof Element?e.target.closest("button[data-copy-request]"):null,c=i?.closest("[data-request]"),r=c?.querySelector("[data-copy-text]"),u=c?.querySelector("[data-copy-status]");if(!(!i||!r||!u||!r.textContent))try{await navigator.clipboard.writeText(r.textContent),u.textContent=r.hidden?"Copied.":"Copied. Paste into your agent chat to continue."}catch{r.hidden=!1,r.focus();let t=document.createRange();t.selectNodeContents(r);let d=window.getSelection();d?.removeAllRanges(),d?.addRange(t),u.textContent="Copy is unavailable. Select the text and press Ctrl+C, or use your device\\u2019s Copy action."}});document.addEventListener("input",e=>{let s=e.target;if(!(s instanceof HTMLInputElement)||!s.matches("[data-app-search]"))return;let o=s.closest("[data-inventory]");if(!o)return;let n=s.value.trim().toLowerCase(),a=0;o.querySelectorAll("[data-app-row]").forEach(c=>{c.hidden=!Array.from(c.querySelectorAll("bdi")).some(r=>r.textContent?.toLowerCase().includes(n)),c.hidden||a++});let l=o.querySelector("[data-clear-search]");l&&(l.hidden=!n),o.querySelectorAll("[data-no-matches]").forEach(c=>{let r=c.previousElementSibling;c.hidden=!!r?.querySelector("[data-app-row]:not([hidden])")});let i=o.querySelector("[data-results]");i&&(i.textContent=n?a+" matching records":"")});})();\n</script>' : "") + "</body></html>";
   if (Buffer.byteLength(html) > 8 * 1024 * 1024) throw new Error("size");
   (0, import_node_fs.writeFileSync)(target, html, { flag: "wx", mode: 384 });
   console.log(summary);
