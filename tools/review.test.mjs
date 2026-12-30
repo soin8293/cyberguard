@@ -38,7 +38,7 @@ test("an unreadable drive stays unknown and directs the user to a separate statu
   const {run,cwd}=setup(t);
   const data=fixture();
   data.findings=[{id:"os-volume-protection-unreadable",level:"unknown"}];
-  data.checks.osVolumeProtection.data=null;
+  delete data.checks.osVolumeProtection.data;
   const result=run(data);
   assert.equal(result.status,0);
   const review=JSON.parse(result.stdout);

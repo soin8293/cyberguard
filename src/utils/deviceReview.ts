@@ -12,7 +12,7 @@ const check = z.object({
   checkId: z.string(), target: z.literal("local-machine"),
   coverage: z.enum(["complete", "partial", "unknown"]),
   queryStatus: z.enum(["failed", "succeeded"]),
-  data: z.unknown()
+  data: z.unknown().optional()
 });
 const report = z.object({
   schemaVersion: z.literal(4), evidenceTrust: z.literal("local-unverified"),

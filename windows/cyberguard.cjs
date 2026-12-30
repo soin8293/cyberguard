@@ -45609,7 +45609,7 @@ var check2 = external_exports.object({
   target: external_exports.literal("local-machine"),
   coverage: external_exports.enum(["complete", "partial", "unknown"]),
   queryStatus: external_exports.enum(["failed", "succeeded"]),
-  data: external_exports.unknown()
+  data: external_exports.unknown().optional()
 });
 var report = external_exports.object({
   schemaVersion: external_exports.literal(4),
