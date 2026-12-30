@@ -56,6 +56,11 @@ window.addEventListener("popstate",restoreView);
 if (document.querySelector(".cg-app") && location.hash) restoreView();
 
 document.addEventListener("click",async event=>{
+  const closeFinding=event.target instanceof Element?event.target.closest("[data-close-finding]"):null;
+  if (closeFinding) {
+    closeFinding.closest("dialog")?.close();
+    return;
+  }
   const compact=event.target instanceof Element?event.target.closest("[data-collapse]"):null;
   if (compact) {
     const active=compact.closest(".cg-app")?.classList.toggle("cg-compact");

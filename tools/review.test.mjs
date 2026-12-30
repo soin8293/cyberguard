@@ -277,6 +277,7 @@ test("review overview links only to available evidence and retains severity orde
   const root=html.split('<template id="cyberguard-review">')[0];
   assert.match(root,/class="review-shell cg-app"/);
   assert.match(root,/Finding breakdown/);
+  assert.doesNotMatch(root,/<\/svg>Read only<\/div>/);
   assert.match(root,/Back to overview/);
   assert.doesNotMatch(root,/data-section-menu|Search installed apps/);
   assert.match(root,/Windows protection/);

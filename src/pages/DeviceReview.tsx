@@ -50,7 +50,7 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
           <h1 tabIndex={-1}>{statement.listed} {statement.gap && <span>{statement.gap}</span>}</h1>
           <p>
             Windows security overview of <b>{["My-PC","This-PC"].includes(r.device)?"this Windows PC":r.device}</b>.
-            {" "}{r.olderThanDayAtRender?"Historical snapshot, over 24 hours old when opened,":"Saved snapshot"} from <time dateTime={r.observedAt}>{captured} UTC</time>.
+            {" "}{r.olderThanDayAtRender?"Historical snapshot, over 24 hours old when generated,":"Saved snapshot"} from <time dateTime={r.observedAt}>{captured} UTC</time>.
           </p>
         </div>
         <CheckMap review={r} interactive={interactive}/>
@@ -86,7 +86,7 @@ export default function DeviceReview({ review: r, onClose, interactive=true }: D
         <Card id="findings" data-section="" tabIndex={-1} className="min-w-0 overflow-hidden">
           <div className="bg-secondary text-foreground p-5">
             <h2 className="font-semibold text-xl flex gap-2 items-center">
-              <Bot className="text-primary shrink-0" aria-hidden/>{r.focus?"Agent follow-up · Item "+r.focus:"Agent review"}
+              <Bot className="text-primary shrink-0" aria-hidden/>{r.focus?"Agent follow-up · Item "+r.focus:"Findings"}
             </h2>
             {findings.length>0 && <p className="mt-2 text-sm text-muted-foreground">{interactive?"Expand a finding, choose “Ask my agent about this item” and copy the request.":"Select the request under a finding and paste it into your agent chat."}</p>}
           </div>

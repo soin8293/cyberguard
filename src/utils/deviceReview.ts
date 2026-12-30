@@ -18,7 +18,7 @@ const report = z.object({
   schemaVersion: z.literal(4), evidenceTrust: z.literal("local-unverified"),
   observedAt: z.string().datetime({ offset: true }),
   auditScriptSha256: z.string().regex(/^[a-f0-9]{64}$/i),
-  checks: z.record(check),
+  checks: z.record(z.string(),check),
   findings: z.array(z.object({
     id: z.string().min(1).max(160), level: z.enum(["high","review","unknown"])
   })).max(512)

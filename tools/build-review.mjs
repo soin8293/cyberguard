@@ -62,5 +62,5 @@ const digest = value=>createHash("sha256").update(value).digest("base64");
 const policy = "default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-"+digest(js)+"'; style-src 'sha256-"+digest(style)+"'";
 await writeFile("agent-dist/CyberGuard.html", '<!doctype html><html lang="en"><head><meta charset="utf-8">'+
   '<meta http-equiv="Content-Security-Policy" content="'+policy+'">'+
-  '<meta name="viewport" content="width=device-width,initial-scale=1"><title>CyberGuard | Security Central</title>'+
+  '<meta name="viewport" content="width=device-width,initial-scale=1"><title>CyberGuard | Saved reports</title>'+
   '<style>'+style+'</style></head><body><div id="root"></div><script>'+js+'</script></body></html>');

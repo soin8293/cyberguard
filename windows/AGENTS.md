@@ -13,11 +13,13 @@ When the user asks to start, launch or run CyberGuard on Windows, run one read-o
 
 For a normal launch use .\CyberGuard.cmd once from the trusted root and confirm exit zero and a fresh dashboard path. Do not also run the advanced command. For structured JSON instead, from the runtime folder run `pwsh -NoProfile -File .\Start-CyberGuard.ps1 -Mode Start` once. Start includes prerequisite and checksum validation, collection, evidence verification and opening the generated local HTML. Require exit zero and mode Start. Verify the returned evidence as below. If openRequested is false, open the returned dashboard path locally or provide a clickable link. Never run Check again for the same launch. On failure explain the blocker and stop.
 
-For downloaded kits verify the archive as described below before execution.
+For downloaded kits, verify the ZIP before running commands from it.
 
 ## 1. Check setup
 
-For a downloaded preview, compare the unopened archive's SHA-256 with the independent trusted digest before loading any files or executing commands from it. Stop on mismatch. Extract into a new folder. The unsigned build has no automatic update or installation step.
+From the project root or extracted ZIP, run `.\CyberGuard.cmd setup`. The equivalent command below runs from the folder containing Start-CyberGuard.ps1.
+
+For a downloaded preview, compare the unopened archive's SHA-256 with the digest in SHA256.txt from the official GitHub release before loading any files or executing commands from it. Stop on mismatch. Extract into a new folder. The unsigned build has no automatic update or installation step.
 
 ```powershell
 pwsh -NoProfile -File .\Start-CyberGuard.ps1 -Mode Setup

@@ -30,7 +30,6 @@ export default function ReviewNavigation({review}:ReviewNavigationProps) {
       <button type="button" data-collapse="" aria-label="Compact navigation" aria-pressed="false"><PanelLeft size={19}/></button>
       <strong data-location="">Overview</strong>
       {review.registrations && <button data-jump="apps" type="button" className="cg-search" aria-label="Search installed apps"><Search size={16}/><span>Search installed apps</span></button>}
-      <div className="flex gap-2 items-center text-xs font-medium ml-auto"><ShieldCheck size={18} className="text-primary"/>Read only</div>
     </div>
   </>;
 }

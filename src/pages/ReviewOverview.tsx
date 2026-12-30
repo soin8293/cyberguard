@@ -117,13 +117,13 @@ export function FindingList({review,findings,interactive}:ReviewOverviewProps & 
   const shown=findings.slice(0,6);
   const total=findings.length;
   const levelNames=Object.keys(levels) as Array<keyof typeof levels>;
-  // Segments are exact shares, with a small gap between neighbours.
+  // Segment widths correspond to the share of reported findings.
   let start=0;
   const bars=levelNames.map(level=>({level,share:total?100*findings.filter(f=>f.level===level).length/total:0}))
     .filter(bar=>bar.share>0).map(({level,share})=>{
       const x=start;
       start+=share;
-      return {level,x,width:start<99.9?Math.max(share-.5,.2):share};
+      return {level,x,width:share};
     });
   const names=new Map(review.coverage.map(c=>[c.key,c.name]));
   return <section aria-labelledby="finding-heading" className="cg-block">
@@ -159,10 +159,10 @@ export function FindingList({review,findings,interactive}:ReviewOverviewProps & 
 
 export function FindingDialog() {
   return <dialog data-finding-dialog="" aria-label="Finding details" className="cg-dialog">
-    <form method="dialog">
-      <button className="min-h-11 text-sm font-semibold hover:underline">← Back to overview</button>
-      <button aria-label="Close finding" className="p-3"><X size={18} aria-hidden/></button>
-    </form>
+    <div className="cg-dialog-actions">
+      <button type="button" data-close-finding="" className="min-h-11 text-sm font-semibold hover:underline">← Back to overview</button>
+      <button type="button" data-close-finding="" aria-label="Close finding" className="p-3"><X size={18} aria-hidden/></button>
+    </div>
     <div data-finding-body="" className="break-words"/>
   </dialog>;
 }

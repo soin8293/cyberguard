@@ -1,6 +1,6 @@
 #requires -Version 7.5
 [CmdletBinding()]
-param([string]$ToolkitRoot=(Join-Path $PSScriptRoot '../../windows-agent-hardener'))
+param([string]$ToolkitRoot=(Join-Path $PSScriptRoot '../windows/Toolkit'))
 $ErrorActionPreference='Stop'
 $dist=Join-Path $PSScriptRoot '../agent-dist'
 $files=[ordered]@{}

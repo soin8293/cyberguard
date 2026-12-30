@@ -38,7 +38,7 @@ const routes=new Map<string,Route>([
   ["networkProfiles",["profiles","Settings → Network & internet → your active connection → Properties."]],
   ["firewallExplicitAdminPortAllows",["firewall","Search Start for Windows Defender Firewall with Advanced Security. Inspect Inbound Rules and their Protocols and Ports tabs."]],
   ["localAccounts",["users","Settings → Accounts → Other users. This list may omit built-in accounts."]],
-  ["tcpListeners",listeners],["udpBindings",listeners],["eventLogAvailability",logs],
+  ["tcpListeners",listeners],["udpBindings",["guide","Open PowerShell and run Get-NetUDPEndpoint to view local UDP endpoints. A local endpoint does not establish outside access."]],["eventLogAvailability",logs],
   ["windowsHotfixes",["updates","Settings → Windows Update → Update history. Installed hotfixes and update history may differ."]],
   ["osVolumeProtection",["encryption","Search Start for Device encryption or Manage BitLocker. Check the Windows drive status. Never share a recovery key."]],
   ["installed",["apps","Settings → Apps → Installed apps. Search for the app by name."]]

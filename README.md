@@ -1,58 +1,41 @@
 # CyberGuard for Windows
 
-CyberGuard turns a read-only Windows security check into an interactive dashboard. It shows which settings Windows reported, what needs review, and where evidence was unavailable.
+CyberGuard checks Windows security settings and installed apps and opens the results in a local dashboard. Use it alongside Windows Security, including Microsoft Defender, with an optional AI agent for follow-up.
 
-![CyberGuard overview with a check map, findings, and Windows protection readings](docs/images/overview.png)
+[Download the Windows preview](https://github.com/soin8293/cyberguard-visuals/releases) · [Verify the download](#verify-before-running) · [Agent guide](tools/agent-guide.md)
 
-*Example report generated from sample Windows data.*
+![CyberGuard dashboard showing the Windows check map, findings and protection readings](docs/images/overview.png)
 
-## What I built
+*Example report generated from sample data.*
 
-- A PowerShell launcher that checks prerequisites, collects a Windows snapshot, and opens the dashboard with one command.
-- A React and TypeScript report renderer that packages the results into a standalone HTML file for offline use.
-- An interactive map of 12 checks with direct links to evidence, findings, and Windows settings where supported.
-- Validation for imported evidence, with explicit handling for limited coverage and checks that could not establish a result.
+## What you can do
 
-## Try the Windows preview
+- Open any of the 12 checks on the map to see what Windows reported and where to look next.
+- Review findings and follow links to related Windows settings where supported. Use the directions when Windows opens a broader page or the browser blocks the link.
+- Use **Ask my agent about this item** to copy a question about one finding into a trusted AI assistant, or follow the directions yourself.
 
-1. On Windows, check that **PowerShell 7.5 or newer** and **Node.js 20 or newer** are installed. Windows PowerShell 5.1 alone cannot run this preview. In a terminal, check with `pwsh -Version` and `node --version`. If missing, install [Microsoft PowerShell](https://github.com/PowerShell/PowerShell/releases/latest) or [Node.js LTS](https://nodejs.org/en/download) and reopen Terminal.
-2. Download a trusted ZIP. For the standalone release compare its SHA-256 with the published digest before extraction. Choose **Extract All**. Keep the folder together.
-3. Open the folder containing **CyberGuard.cmd** in a regular, non-administrator PowerShell terminal. Run
+CyberGuard checks the PC when you run it. It leaves Windows settings alone, and it has no background monitoring, automatic fixes or account requirement. **Partial** means a check covered only part of an area. **Unknown** means the check could not establish the result. A finding is a reason to look closer. A report with no findings cannot establish that a PC is secure.
 
-~~~powershell
-.\CyberGuard.cmd
-~~~
+## Verify before running
 
-If policy blocks a downloaded script, stop and ask your administrator. Do not weaken Windows security. If your browser asks to open Windows Security, confirm only the page you chose. Use Directions if a page is unavailable. Windows links target the computer viewing the report.
+1. Use the [GitHub release page](https://github.com/soin8293/cyberguard-visuals/releases) to download `CyberGuard-Windows.zip` and `SHA256.txt` from the same release. In PowerShell, run `Get-FileHash .\CyberGuard-Windows.zip -Algorithm SHA256` before extracting. Compare the full hash with the ZIP's entry in `SHA256.txt`. Stop on a mismatch.
+2. Extract the entire ZIP into a new folder. The preview is unsigned. Use the official repository and release page as your source. Keep Windows execution policy in place.
+3. In a regular, non-administrator terminal in that folder, make sure PowerShell 7.5+ and Node.js 20+ are available with `pwsh -Version` and `node --version`.
+4. Run `.\CyberGuard.cmd setup` to verify prerequisites and bundled files, then run `.\CyberGuard.cmd` to collect results and open the report.
 
-- **Using an agent?** Open this folder in a trusted local agent with terminal access and say **Start CyberGuard**. It runs the same check. No need to paste a report.
-- **Check prerequisites only** with `.\CyberGuard.cmd setup`. This does not inspect device settings.
-- **Results** are private snapshots in a new folder under %LOCALAPPDATA%. The terminal prints the dashboard path. Open it manually if the browser did not appear. No automatic fixes or background monitoring.
-- **Partial** means limited scope. **Unknown** means a result was unavailable. Expand **How to check this** for manual steps or an optional agent request.
-- **Privacy** Keep reports private. Your agent provider may process information visible in chat or tools. CyberGuard never requires an upload.
+The launcher prints the path to the new report under `%LOCALAPPDATA%`. Reports can include installed apps and security settings. Keep them local unless you choose to share them. The report itself does not contact an AI service.
 
-## Folder guide
+## Source and review
 
-| Path | Purpose |
+| Start here | What it does |
 | --- | --- |
-| CyberGuard.cmd | Start here for a fresh Windows review |
-| [windows](windows/README.md) | Bundled runtime and saved-report viewer |
-| [START_HERE.md](START_HERE.md) | Developer build and project guide |
-| [src](src) and [tools](tools) | Source, packaging and tests |
-| [Agent guide](tools/agent-guide.md) | Verification and follow-up requests |
+| [CyberGuard.cmd](CyberGuard.cmd) | Entry point for setup and a Windows check |
+| [tools/windows](tools/windows) | PowerShell launcher, inventory collection and kit README |
+| [windows/Toolkit](windows/Toolkit) | Bundled Windows checks and evidence collection |
+| [src](src) and [tools/review.tsx](tools/review.tsx) | Validate the inputs and render the offline dashboard |
+| [Build guide](START_HERE.md) | Rebuild the viewer or kit and run tests |
+| [Security policy](SECURITY.md) | Report a security issue privately |
 
-The packaged Windows runtime runs independently of the development checkout. The source build can reuse the bundled Toolkit.
+![Finding details with an explanation, Windows directions and an optional assistant prompt](docs/images/finding.png)
 
-## Look closer
-
-Open a finding to see its context and suggested next steps.
-
-![CyberGuard finding details with an explanation and an optional assistant prompt](docs/images/finding.png)
-
-The dashboard reports a point-in-time snapshot. **Partial** means a check had limited scope. **Unknown** means the report could not establish a result. Windows may prompt before opening a Settings link. Directions are available in the report.
-
-## Build and test
-
-Run `npm.cmd ci` and `npm.cmd run test:review`. See the [build and packaging guide](START_HERE.md).
-
-CyberGuard uses the [Apache License 2.0](LICENSE). See the [third-party notices](windows/THIRD-PARTY.txt).
+[Apache License 2.0](LICENSE) · [Third-party notices](windows/THIRD-PARTY.txt)
