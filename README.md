@@ -2,7 +2,7 @@
 
 CyberGuard checks Windows security settings and installed apps and opens the results in a local dashboard. Use it alongside Windows Security, including Microsoft Defender, with an optional AI agent for follow-up.
 
-[Download the Windows preview](https://github.com/soin8293/cyberguard-visuals/releases) · [Verify the download](#verify-before-running) · [Agent guide](tools/agent-guide.md)
+[Download the Windows preview](https://github.com/soin8293/cyberguard/releases) · [Verify the download](#verify-before-running) · [Agent guide](tools/agent-guide.md)
 
 ![CyberGuard dashboard showing the Windows check map, findings and protection readings](docs/images/overview.png)
 
@@ -18,7 +18,7 @@ CyberGuard checks the PC when you run it. It leaves Windows settings alone, and 
 
 ## Verify before running
 
-1. Use the [GitHub release page](https://github.com/soin8293/cyberguard-visuals/releases) to download `CyberGuard-Windows.zip` and `SHA256.txt` from the same release. In PowerShell, run `Get-FileHash .\CyberGuard-Windows.zip -Algorithm SHA256` before extracting. Compare the full hash with the ZIP's entry in `SHA256.txt`. Stop on a mismatch.
+1. Use the [GitHub release page](https://github.com/soin8293/cyberguard/releases) to download `CyberGuard-Windows.zip` and `SHA256.txt` from the same release. In PowerShell, run `Get-FileHash .\CyberGuard-Windows.zip -Algorithm SHA256` before extracting. Compare the full hash with the ZIP's entry in `SHA256.txt`. Stop on a mismatch.
 2. Extract the entire ZIP into a new folder. The preview is unsigned. Use the official repository and release page as your source. Keep Windows execution policy in place.
 3. In a regular, non-administrator terminal in that folder, make sure PowerShell 7.5+ and Node.js 20+ are available with `pwsh -Version` and `node --version`.
 4. Run `.\CyberGuard.cmd setup` to verify prerequisites and bundled files, then run `.\CyberGuard.cmd` to collect results and open the report.
